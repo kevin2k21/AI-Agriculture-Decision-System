@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "requestId": "req-irrigation-001",
+    "status": "success",
+    "schemaVersion": "1.0.0",
+    "modelVersion": "irrigation-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "confidence": {
+    "score": 0.66,
+    "label": "MODERATE",
+    "drivers": [
+      "Weather forecast available",
+      "No measured field soil moisture sensor"
+    ]
+  },
+  "evidence": [
+    {
+      "sourceModule": "IRRIGATION_ADVISORY",
+      "feature": "rainfall_forecast",
+      "direction": "NEGATIVE",
+      "importance": 0.18,
+      "valueSnapshot": 86,
+      "narrativeHint": "Upcoming rainfall reduces immediate irrigation urgency.",
+      "sourceFields": [
+        "locationDerived.climate.forecastRainfallMm14d"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "NO_FIELD_SENSOR",
+      "message": "Advice is regional and not backed by on-field soil moisture sensors.",
+      "severity": "LOW",
+      "relatedFields": [
+        "signals.soilMoistureIndex"
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption": "Flood irrigation efficiency remains low to moderate.",
+      "impact": "Water depth recommendation is conservative.",
+      "confidencePenalty": 0.04
+    }
+  ],
+  "dataGaps": [],
+  "cropId": "groundnut",
+  "cropName": "Groundnut",
+  "cropStage": "pre_sowing",
+  "irrigationRecommendation": {
+    "recommendedAction": "Hold major irrigation until after the next rainfall update, then prepare a light establishment irrigation if rainfall underperforms.",
+    "nextIrrigationDate": "2026-07-21",
+    "recommendedWaterDepthMm": 22,
+    "recommendedFrequencyDays": 4,
+    "irrigationRisk": "MEDIUM"
+  },
+  "signals": {
+    "rainfallForecastMm": 86,
+    "referenceEvapotranspirationMmDay": 4.8,
+    "soilMoistureIndex": 0.58,
+    "waterReliability": {
+      "valueType": "STRING",
+      "value": "sometimes_unavailable",
+      "sourceType": "FARMER",
+      "sourceName": "smart-profile",
+      "sourceStatus": "AVAILABLE",
+      "confidence": 0.9,
+      "observedAt": null,
+      "retrievedAt": "2026-07-17T11:15:00Z",
+      "derivedFrom": [],
+      "notes": null
+    }
+  }
+}

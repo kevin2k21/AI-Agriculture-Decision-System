@@ -1,0 +1,140 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-outputs/allocation-engine-output.schema.json",
+  "title": "Allocation Engine Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "confidence",
+    "evidence",
+    "warnings",
+    "assumptions",
+    "dataGaps",
+    "cropId",
+    "cropName",
+    "availableQuantityKg",
+    "allocatedQuantityKg",
+    "allocationPlan",
+    "baselineComparison"
+  ],
+  "properties": {
+    "meta": {
+      "$ref": "../common.schema.json#/$defs/responseMeta"
+    },
+    "confidence": {
+      "$ref": "../common.schema.json#/$defs/confidenceBlock"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/evidenceItem"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/warningItem"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/assumptionItem"
+      }
+    },
+    "dataGaps": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/dataGapItem"
+      }
+    },
+    "cropId": {
+      "type": "string"
+    },
+    "cropName": {
+      "type": "string"
+    },
+    "availableQuantityKg": {
+      "type": "number"
+    },
+    "allocatedQuantityKg": {
+      "type": "number"
+    },
+    "allocationPlan": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "date",
+          "marketId",
+          "quantityKg",
+          "expectedPriceInrPerKg",
+          "transportCostInr",
+          "storageCostInr",
+          "expectedNetRevenueInr",
+          "rationalePoints"
+        ],
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "marketId": {
+            "type": "string"
+          },
+          "quantityKg": {
+            "type": "number"
+          },
+          "expectedPriceInrPerKg": {
+            "type": "number"
+          },
+          "transportCostInr": {
+            "type": "number"
+          },
+          "storageCostInr": {
+            "type": "number"
+          },
+          "expectedNetRevenueInr": {
+            "type": "number"
+          },
+          "rationalePoints": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "baselineComparison": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "baselineStrategy",
+        "baselineNetRevenueInr",
+        "optimizedNetRevenueInr",
+        "improvementInr",
+        "improvementPct"
+      ],
+      "properties": {
+        "baselineStrategy": {
+          "type": "string"
+        },
+        "baselineNetRevenueInr": {
+          "type": "number"
+        },
+        "optimizedNetRevenueInr": {
+          "type": "number"
+        },
+        "improvementInr": {
+          "type": "number"
+        },
+        "improvementPct": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

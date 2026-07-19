@@ -1,0 +1,22 @@
+{
+  "meta": {
+    "requestId": "req-yield-invalid-001",
+    "status": "error",
+    "schemaVersion": "1.0.0",
+    "serviceVersion": "yield-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "error": {
+    "code": "INVALID_CROP_ID",
+    "message": "The selected crop is not present in the supported crop catalog.",
+    "retryable": false,
+    "category": "VALIDATION",
+    "fieldErrors": [
+      {
+        "field": "selectedCrop.cropId",
+        "message": "Use a cropId from farmProfile.supportedCatalog.crops."
+      }
+    ],
+    "upstreamService": null
+  }
+}

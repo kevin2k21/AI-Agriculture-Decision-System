@@ -1,0 +1,19 @@
+{
+  "name": "ai-adss-contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:json": "node scripts/check-json.mjs",
+    "check:schemas": "node scripts/validate-contracts.mjs",
+    "check:types": "tsc --noEmit",
+    "fixtures:generate": "node scripts/generate-request-fixtures.mjs",
+    "test:contracts": "node --test integration-tests/contract-validation.test.mjs",
+    "validate": "npm run check:json && npm run check:schemas && npm run check:types && npm run test:contracts"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "typescript": "^5.8.3"
+  }
+}

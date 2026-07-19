@@ -1,0 +1,101 @@
+{
+  "meta": {
+    "requestId": "req-explain-001",
+    "status": "success",
+    "schemaVersion": "1.0.0",
+    "modelVersion": "explainability-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "confidence": {
+    "score": 0.81,
+    "label": "HIGH",
+    "drivers": [
+      "Most high-impact farmer inputs are available",
+      "The decision is supported by multiple modules"
+    ]
+  },
+  "evidence": [
+    {
+      "sourceModule": "EXPLAINABILITY_ENGINE",
+      "feature": "cross_module_alignment",
+      "direction": "POSITIVE",
+      "importance": 0.28,
+      "valueSnapshot": "groundnut_consensus",
+      "narrativeHint": "Crop, yield, and market modules all support groundnut as the strongest current option.",
+      "sourceFields": [
+        "cropRecommendation.recommendations[0]",
+        "yieldPrediction.prediction",
+        "marketIntelligence.marketForecasts"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "MARKET_DEMAND_PROXY",
+      "message": "Demand figures are estimated proxies, so allocation confidence is lower than crop recommendation confidence.",
+      "severity": "MEDIUM",
+      "relatedFields": [
+        "marketIntelligence.marketForecasts[].estimatedDemandKg"
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption": "Current logistics and market access remain stable through harvest.",
+      "impact": "A disruption in transport or storage would change the selling plan.",
+      "confidencePenalty": 0.04
+    }
+  ],
+  "dataGaps": [
+    {
+      "field": "optionalFarmerProfile.waterResources.flowRateLpm",
+      "reason": "Farmer does not know borewell flow rate.",
+      "impact": "Irrigation confidence remains moderate rather than high.",
+      "recommendedAction": "Measure approximate discharge rate before the first irrigation cycle."
+    }
+  ],
+  "finalRecommendation": {
+    "cropId": "groundnut",
+    "cropName": "Groundnut",
+    "summary": "Groundnut is the strongest crop option for this farm and season, and a split market sale strategy is expected to outperform selling everything at the nearest market on the first day.",
+    "actionPlan": [
+      "Prioritize groundnut for the current season.",
+      "Use a measured basal fertilizer plan anchored to the Soil Health Card.",
+      "Delay any heavy pre-sowing irrigation until the next forecast update.",
+      "Plan to split harvest across Kumbakonam and Thanjavur markets."
+    ]
+  },
+  "moduleSummaries": [
+    {
+      "moduleId": "CROP_RECOMMENDATION",
+      "confidenceLabel": "HIGH",
+      "topReasons": [
+        "Soil pH and texture are favorable.",
+        "Water compatibility is better than rice under current reliability."
+      ]
+    },
+    {
+      "moduleId": "YIELD_PREDICTION",
+      "confidenceLabel": "HIGH",
+      "topReasons": [
+        "District baseline is strong.",
+        "Past farm performance supports the estimate."
+      ]
+    },
+    {
+      "moduleId": "ALLOCATION_ENGINE",
+      "confidenceLabel": "MODERATE",
+      "topReasons": [
+        "A split strategy improves net revenue.",
+        "Demand remains partially estimated."
+      ]
+    }
+  ],
+  "contradictorySignals": [
+    "Groundnut is preferred for water compatibility, but flood irrigation efficiency is not ideal."
+  ],
+  "questionsToImproveConfidence": [
+    "What is the actual borewell discharge rate?",
+    "Can the farmer confirm market trip cost during harvest week?"
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/common.schema.json",
+  "title": "AI-ADSS Common Definitions",
+  "$defs": {
+    "fieldValue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "valueType",
+        "value",
+        "sourceType",
+        "sourceStatus",
+        "confidence"
+      ],
+      "properties": {
+        "valueType": {
+          "type": "string",
+          "enum": [
+            "STRING",
+            "NUMBER",
+            "BOOLEAN",
+            "DATE",
+            "STRING_ARRAY",
+            "NUMBER_ARRAY",
+            "OBJECT"
+          ]
+        },
+        "value": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "array",
+            "object",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceType": {
+          "type": "string",
+          "enum": [
+            "GPS",
+            "FARMER",
+            "SOIL_HEALTH_CARD",
+            "LAB_TEST",
+            "SENSOR",
+            "IMD_API",
+            "NASA_POWER",
+            "ERA5_LAND",
+            "SOILGRIDS",
+            "BHOOMI",
+            "DES",
+            "UPAG",
+            "AGMARKNET",
+            "ENAM",
+            "INDIA_WRIS",
+            "CGWB",
+            "MODEL",
+            "MANUAL_RULE",
+            "UNKNOWN"
+          ]
+        },
+        "sourceName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sourceStatus": {
+          "type": "string",
+          "enum": [
+            "AVAILABLE",
+            "ESTIMATED",
+            "FALLBACK_USED",
+            "UNAVAILABLE",
+            "PENDING_REFRESH"
+          ]
+        },
+        "confidence": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "observedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "retrievedAt": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date-time"
+        },
+        "derivedFrom": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "rangeNumber": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lower",
+        "expected",
+        "upper"
+      ],
+      "properties": {
+        "lower": {
+          "type": "number"
+        },
+        "expected": {
+          "type": "number"
+        },
+        "upper": {
+          "type": "number"
+        },
+        "unit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "moneyRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "currency",
+        "lower",
+        "expected",
+        "upper"
+      ],
+      "properties": {
+        "currency": {
+          "type": "string",
+          "const": "INR"
+        },
+        "lower": {
+          "type": "number"
+        },
+        "expected": {
+          "type": "number"
+        },
+        "upper": {
+          "type": "number"
+        }
+      }
+    },
+    "confidenceBlock": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "score",
+        "label"
+      ],
+      "properties": {
+        "score": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "label": {
+          "type": "string",
+          "enum": [
+            "VERY_LOW",
+            "LOW",
+            "MODERATE",
+            "HIGH",
+            "VERY_HIGH"
+          ]
+        },
+        "drivers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidenceItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "sourceModule",
+        "feature",
+        "direction",
+        "importance",
+        "narrativeHint"
+      ],
+      "properties": {
+        "sourceModule": {
+          "type": "string",
+          "enum": [
+            "CROP_RECOMMENDATION",
+            "YIELD_PREDICTION",
+            "MARKET_INTELLIGENCE",
+            "ALLOCATION_ENGINE",
+            "IRRIGATION_ADVISORY",
+            "FERTILIZER_ADVISORY",
+            "EXPLAINABILITY_ENGINE",
+            "CANONICAL_FARM_PROFILE"
+          ]
+        },
+        "feature": {
+          "type": "string"
+        },
+        "direction": {
+          "type": "string",
+          "enum": [
+            "POSITIVE",
+            "NEGATIVE",
+            "NEUTRAL",
+            "CONSTRAINT"
+          ]
+        },
+        "importance": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "valueSnapshot": {
+          "type": [
+            "string",
+            "number",
+            "boolean",
+            "object",
+            "array",
+            "null"
+          ]
+        },
+        "narrativeHint": {
+          "type": "string"
+        },
+        "sourceFields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "warningItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "message",
+        "severity"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "INFO",
+            "LOW",
+            "MEDIUM",
+            "HIGH"
+          ]
+        },
+        "relatedFields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "assumptionItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "assumption",
+        "impact"
+      ],
+      "properties": {
+        "assumption": {
+          "type": "string"
+        },
+        "impact": {
+          "type": "string"
+        },
+        "confidencePenalty": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "dataGapItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "reason",
+        "impact"
+      ],
+      "properties": {
+        "field": {
+          "type": "string"
+        },
+        "reason": {
+          "type": "string"
+        },
+        "impact": {
+          "type": "string"
+        },
+        "recommendedAction": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "responseMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "requestId",
+        "status",
+        "schemaVersion",
+        "modelVersion",
+        "generatedAt"
+      ],
+      "properties": {
+        "requestId": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "success",
+            "partial"
+          ]
+        },
+        "schemaVersion": {
+          "type": "string"
+        },
+        "modelVersion": {
+          "type": "string"
+        },
+        "generatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "cropRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cropId",
+        "cropName"
+      ],
+      "properties": {
+        "cropId": {
+          "type": "string"
+        },
+        "cropName": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "marketRef": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "marketId",
+        "marketName",
+        "district"
+      ],
+      "properties": {
+        "marketId": {
+          "type": "string"
+        },
+        "marketName": {
+          "type": "string"
+        },
+        "district": {
+          "type": "string"
+        },
+        "state": {
+          "type": "string"
+        },
+        "distanceKm": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

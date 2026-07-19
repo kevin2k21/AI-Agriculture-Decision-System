@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "requestId": "req-market-001",
+    "status": "success",
+    "schemaVersion": "1.0.0",
+    "modelVersion": "market-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "confidence": {
+    "score": 0.73,
+    "label": "MODERATE",
+    "drivers": [
+      "Current mandi prices available",
+      "Demand is estimated rather than directly observed"
+    ]
+  },
+  "evidence": [
+    {
+      "sourceModule": "MARKET_INTELLIGENCE",
+      "feature": "price_trend",
+      "direction": "POSITIVE",
+      "importance": 0.24,
+      "valueSnapshot": 64,
+      "narrativeHint": "Kumbakonam shows the strongest expected groundnut price at the harvest window.",
+      "sourceFields": [
+        "marketForecasts[1].forecastPriceInrPerKg"
+      ]
+    }
+  ],
+  "warnings": [
+    {
+      "code": "DEMAND_ESTIMATED",
+      "message": "Demand uses a proxy derived from arrivals and recent market behavior.",
+      "severity": "MEDIUM",
+      "relatedFields": [
+        "marketForecasts[].estimatedDemandKg"
+      ]
+    }
+  ],
+  "assumptions": [
+    {
+      "assumption": "Forecast window aligns with expected harvest timing.",
+      "impact": "Late harvest could shift the best market.",
+      "confidencePenalty": 0.05
+    }
+  ],
+  "dataGaps": [],
+  "cropId": "groundnut",
+  "cropName": "Groundnut",
+  "marketForecasts": [
+    {
+      "marketId": "tnj-regulated-market",
+      "marketName": "Thanjavur Regulated Market",
+      "district": "Thanjavur",
+      "distanceKm": 18,
+      "currentPriceInrPerKg": 61,
+      "forecastPriceInrPerKg": {
+        "lower": 59,
+        "expected": 62,
+        "upper": 65,
+        "unit": "INR/kg"
+      },
+      "arrivalsKg": 14200,
+      "estimatedDemandKg": 12000,
+      "freshnessHours": 10,
+      "confidenceScore": 0.76,
+      "recommendedSellDate": "2026-11-18"
+    },
+    {
+      "marketId": "kumbakonam-market",
+      "marketName": "Kumbakonam Market",
+      "district": "Thanjavur",
+      "distanceKm": 34,
+      "currentPriceInrPerKg": 62,
+      "forecastPriceInrPerKg": {
+        "lower": 61,
+        "expected": 64,
+        "upper": 66,
+        "unit": "INR/kg"
+      },
+      "arrivalsKg": 10800,
+      "estimatedDemandKg": 12500,
+      "freshnessHours": 10,
+      "confidenceScore": 0.74,
+      "recommendedSellDate": "2026-11-18"
+    }
+  ]
+}

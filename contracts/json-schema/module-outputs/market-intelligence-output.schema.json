@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-outputs/market-intelligence-output.schema.json",
+  "title": "Market Intelligence Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "confidence",
+    "evidence",
+    "warnings",
+    "assumptions",
+    "dataGaps",
+    "cropId",
+    "cropName",
+    "marketForecasts"
+  ],
+  "properties": {
+    "meta": {
+      "$ref": "../common.schema.json#/$defs/responseMeta"
+    },
+    "confidence": {
+      "$ref": "../common.schema.json#/$defs/confidenceBlock"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/evidenceItem"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/warningItem"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/assumptionItem"
+      }
+    },
+    "dataGaps": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/dataGapItem"
+      }
+    },
+    "cropId": {
+      "type": "string"
+    },
+    "cropName": {
+      "type": "string"
+    },
+    "marketForecasts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "marketId",
+          "marketName",
+          "district",
+          "distanceKm",
+          "currentPriceInrPerKg",
+          "forecastPriceInrPerKg",
+          "arrivalsKg",
+          "estimatedDemandKg",
+          "freshnessHours",
+          "confidenceScore",
+          "recommendedSellDate"
+        ],
+        "properties": {
+          "marketId": {
+            "type": "string"
+          },
+          "marketName": {
+            "type": "string"
+          },
+          "district": {
+            "type": "string"
+          },
+          "distanceKm": {
+            "type": "number"
+          },
+          "currentPriceInrPerKg": {
+            "type": "number"
+          },
+          "forecastPriceInrPerKg": {
+            "$ref": "../common.schema.json#/$defs/rangeNumber"
+          },
+          "arrivalsKg": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "estimatedDemandKg": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "freshnessHours": {
+            "type": "number"
+          },
+          "confidenceScore": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "recommendedSellDate": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

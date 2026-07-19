@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-inputs/crop-recommendation-input.schema.json",
+  "title": "Crop Recommendation Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "requestId",
+    "farmProfile"
+  ],
+  "properties": {
+    "requestId": {
+      "type": "string"
+    },
+    "farmProfile": {
+      "$ref": "../canonical-farm-profile.schema.json"
+    },
+    "candidateCropIds": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

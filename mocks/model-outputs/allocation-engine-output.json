@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "requestId": "req-allocation-001",
+    "status": "success",
+    "schemaVersion": "1.0.0",
+    "modelVersion": "allocation-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "confidence": {
+    "score": 0.71,
+    "label": "MODERATE",
+    "drivers": [
+      "Transport and storage inputs provided",
+      "Market demand is partially estimated"
+    ]
+  },
+  "evidence": [
+    {
+      "sourceModule": "ALLOCATION_ENGINE",
+      "feature": "price_distance_tradeoff",
+      "direction": "POSITIVE",
+      "importance": 0.26,
+      "valueSnapshot": "split_strategy",
+      "narrativeHint": "Splitting the harvest across two markets improves expected net revenue after transport costs.",
+      "sourceFields": [
+        "marketIntelligence.marketForecasts",
+        "optionalFarmerProfile.logistics.transportCapacityKg"
+      ]
+    }
+  ],
+  "warnings": [],
+  "assumptions": [
+    {
+      "assumption": "Storage losses are minimal within four days.",
+      "impact": "Longer holding time would reduce the net revenue estimate.",
+      "confidencePenalty": 0.03
+    }
+  ],
+  "dataGaps": [],
+  "cropId": "groundnut",
+  "cropName": "Groundnut",
+  "availableQuantityKg": 7050,
+  "allocatedQuantityKg": 7050,
+  "allocationPlan": [
+    {
+      "date": "2026-11-18",
+      "marketId": "kumbakonam-market",
+      "quantityKg": 3000,
+      "expectedPriceInrPerKg": 64,
+      "transportCostInr": 2800,
+      "storageCostInr": 600,
+      "expectedNetRevenueInr": 188600,
+      "rationalePoints": [
+        "Best forecast price on day one",
+        "Transport within available trip capacity"
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "marketId": "tnj-regulated-market",
+      "quantityKg": 4050,
+      "expectedPriceInrPerKg": 62,
+      "transportCostInr": 5600,
+      "storageCostInr": 900,
+      "expectedNetRevenueInr": 244600,
+      "rationalePoints": [
+        "Absorbs remaining quantity",
+        "Avoids overloading one market's estimated demand"
+      ]
+    }
+  ],
+  "baselineComparison": {
+    "baselineStrategy": "SELL_ALL_AT_NEAREST_MARKET_ON_FIRST_DAY",
+    "baselineNetRevenueInr": 421200,
+    "optimizedNetRevenueInr": 433200,
+    "improvementInr": 12000,
+    "improvementPct": 2.85
+  }
+}

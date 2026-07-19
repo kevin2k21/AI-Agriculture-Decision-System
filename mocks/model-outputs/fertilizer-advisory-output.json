@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "requestId": "req-fertilizer-001",
+    "status": "success",
+    "schemaVersion": "1.0.0",
+    "modelVersion": "fertilizer-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "confidence": {
+    "score": 0.77,
+    "label": "HIGH",
+    "drivers": [
+      "Soil Health Card available",
+      "Crop and stage known"
+    ]
+  },
+  "evidence": [
+    {
+      "sourceModule": "FERTILIZER_ADVISORY",
+      "feature": "soil_nitrogen",
+      "direction": "POSITIVE",
+      "importance": 0.22,
+      "valueSnapshot": 312,
+      "narrativeHint": "Measured nitrogen status supports a moderate starter recommendation instead of an aggressive correction.",
+      "sourceFields": [
+        "optionalFarmerProfile.soilHealthCard.nitrogenKgHa"
+      ]
+    }
+  ],
+  "warnings": [],
+  "assumptions": [
+    {
+      "assumption": "Guidance is stage-based and not a regulatory prescription.",
+      "impact": "Final dose should be confirmed by agronomist or local extension advice when possible.",
+      "confidencePenalty": 0.05
+    }
+  ],
+  "dataGaps": [],
+  "cropId": "groundnut",
+  "cropName": "Groundnut",
+  "cropStage": "pre_sowing",
+  "nutrientPlan": [
+    {
+      "nutrientId": "N",
+      "nutrientName": "Nitrogen",
+      "recommendedDoseKgHa": 12,
+      "confidenceScore": 0.8,
+      "rationale": "Starter nitrogen only because measured soil status is moderate."
+    },
+    {
+      "nutrientId": "P",
+      "nutrientName": "Phosphorus",
+      "recommendedDoseKgHa": 24,
+      "confidenceScore": 0.83,
+      "rationale": "Phosphorus supports early establishment and pegging."
+    }
+  ],
+  "productGuidance": [
+    {
+      "fertilizerName": "DAP",
+      "doseKgHa": 52,
+      "timingWindowDays": 3,
+      "applicationMethod": "basal_application_before_sowing"
+    }
+  ]
+}

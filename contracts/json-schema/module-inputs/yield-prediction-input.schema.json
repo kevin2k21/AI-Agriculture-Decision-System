@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-inputs/yield-prediction-input.schema.json",
+  "title": "Yield Prediction Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "requestId",
+    "farmProfile",
+    "selectedCrop"
+  ],
+  "properties": {
+    "requestId": {
+      "type": "string"
+    },
+    "farmProfile": {
+      "$ref": "../canonical-farm-profile.schema.json"
+    },
+    "selectedCrop": {
+      "$ref": "../common.schema.json#/$defs/cropRef"
+    }
+  }
+}

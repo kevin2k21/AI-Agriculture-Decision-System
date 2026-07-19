@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-inputs/irrigation-advisory-input.schema.json",
+  "title": "Irrigation Advisory Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "requestId",
+    "farmProfile",
+    "selectedCrop",
+    "cropStage"
+  ],
+  "properties": {
+    "requestId": {
+      "type": "string"
+    },
+    "farmProfile": {
+      "$ref": "../canonical-farm-profile.schema.json"
+    },
+    "selectedCrop": {
+      "$ref": "../common.schema.json#/$defs/cropRef"
+    },
+    "cropStage": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0.0",
+  "canonicalProfile": "contracts/json-schema/canonical-farm-profile.schema.json",
+  "sharedDefinitions": "contracts/json-schema/common.schema.json",
+  "serviceError": "contracts/json-schema/service-error-output.schema.json",
+  "moduleInputs": {
+    "cropRecommendation": "contracts/json-schema/module-inputs/crop-recommendation-input.schema.json",
+    "yieldPrediction": "contracts/json-schema/module-inputs/yield-prediction-input.schema.json",
+    "marketIntelligence": "contracts/json-schema/module-inputs/market-intelligence-input.schema.json",
+    "allocationEngine": "contracts/json-schema/module-inputs/allocation-engine-input.schema.json",
+    "irrigationAdvisory": "contracts/json-schema/module-inputs/irrigation-advisory-input.schema.json",
+    "fertilizerAdvisory": "contracts/json-schema/module-inputs/fertilizer-advisory-input.schema.json",
+    "explainabilityEngine": "contracts/json-schema/module-inputs/explainability-engine-input.schema.json"
+  },
+  "moduleOutputs": {
+    "cropRecommendation": "contracts/json-schema/module-outputs/crop-recommendation-output.schema.json",
+    "yieldPrediction": "contracts/json-schema/module-outputs/yield-prediction-output.schema.json",
+    "marketIntelligence": "contracts/json-schema/module-outputs/market-intelligence-output.schema.json",
+    "allocationEngine": "contracts/json-schema/module-outputs/allocation-engine-output.schema.json",
+    "irrigationAdvisory": "contracts/json-schema/module-outputs/irrigation-advisory-output.schema.json",
+    "fertilizerAdvisory": "contracts/json-schema/module-outputs/fertilizer-advisory-output.schema.json",
+    "explainabilityEngine": "contracts/json-schema/module-outputs/explainability-engine-output.schema.json"
+  }
+}

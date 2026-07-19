@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-outputs/crop-recommendation-output.schema.json",
+  "title": "Crop Recommendation Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "confidence",
+    "evidence",
+    "warnings",
+    "assumptions",
+    "dataGaps",
+    "recommendations"
+  ],
+  "properties": {
+    "meta": {
+      "$ref": "../common.schema.json#/$defs/responseMeta"
+    },
+    "confidence": {
+      "$ref": "../common.schema.json#/$defs/confidenceBlock"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/evidenceItem"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/warningItem"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/assumptionItem"
+      }
+    },
+    "dataGaps": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/dataGapItem"
+      }
+    },
+    "recommendations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "cropId",
+          "cropName",
+          "rank",
+          "totalScore",
+          "agronomicSuitability",
+          "profitabilityProxy",
+          "waterCompatibility",
+          "estimatedDurationDays",
+          "estimatedInvestmentInr",
+          "investmentBasis",
+          "riskLevel"
+        ],
+        "properties": {
+          "cropId": {
+            "type": "string"
+          },
+          "cropName": {
+            "type": "string"
+          },
+          "rank": {
+            "type": "integer"
+          },
+          "totalScore": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "agronomicSuitability": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "profitabilityProxy": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "waterCompatibility": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "estimatedDurationDays": {
+            "type": "number"
+          },
+        "estimatedInvestmentInr": {
+          "$ref": "../common.schema.json#/$defs/moneyRange"
+        },
+        "investmentBasis": {
+          "type": "string",
+          "enum": [
+            "PER_HECTARE",
+            "TOTAL_FARM"
+          ]
+        },
+          "riskLevel": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

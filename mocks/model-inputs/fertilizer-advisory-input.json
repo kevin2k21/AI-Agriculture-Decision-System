@@ -1,0 +1,1337 @@
+{
+  "requestId": "req-fertilizer-001",
+  "farmProfile": {
+    "profileId": "farm-thanjavur-smart-profile",
+    "schemaVersion": "1.0.0",
+    "createdAt": "2026-07-17T10:30:00Z",
+    "lastUpdatedAt": "2026-07-17T11:00:00Z",
+    "location": {
+      "latitude": 10.7867,
+      "longitude": 79.1378
+    },
+    "seasonContext": {
+      "observationDate": "2026-07-17",
+      "derivedSeason": {
+        "valueType": "STRING",
+        "value": "KHARIF",
+        "sourceType": "MANUAL_RULE",
+        "sourceName": "india-season-deriver",
+        "sourceStatus": "AVAILABLE",
+        "confidence": 0.88,
+        "observedAt": null,
+        "retrievedAt": "2026-07-17T11:00:00Z",
+        "derivedFrom": [
+          "location.latitude",
+          "location.longitude",
+          "seasonContext.observationDate"
+        ],
+        "notes": null
+      },
+      "seasonConfidence": {
+        "score": 0.88,
+        "label": "HIGH",
+        "drivers": [
+          "date",
+          "district crop calendar"
+        ]
+      },
+      "sowingWindow": {
+        "lower": 7,
+        "expected": 21,
+        "upper": 35,
+        "unit": "days_from_observation"
+      },
+      "harvestWindow": {
+        "lower": 90,
+        "expected": 115,
+        "upper": 140,
+        "unit": "days_from_observation"
+      }
+    },
+    "supportedCatalog": {
+      "crops": [
+        {
+          "cropId": "rice",
+          "cropName": "Rice"
+        },
+        {
+          "cropId": "groundnut",
+          "cropName": "Groundnut"
+        },
+        {
+          "cropId": "maize",
+          "cropName": "Maize"
+        }
+      ],
+      "markets": [
+        {
+          "marketId": "tnj-regulated-market",
+          "marketName": "Thanjavur Regulated Market",
+          "district": "Thanjavur",
+          "state": "Tamil Nadu",
+          "distanceKm": 18
+        },
+        {
+          "marketId": "kumbakonam-market",
+          "marketName": "Kumbakonam Market",
+          "district": "Thanjavur",
+          "state": "Tamil Nadu",
+          "distanceKm": 34
+        },
+        {
+          "marketId": "trichy-market",
+          "marketName": "Tiruchirappalli Market",
+          "district": "Tiruchirappalli",
+          "state": "Tamil Nadu",
+          "distanceKm": 62
+        }
+      ]
+    },
+    "locationDerived": {
+      "admin": {
+        "countryCode": {
+          "valueType": "STRING",
+          "value": "IN",
+          "sourceType": "GPS",
+          "sourceName": "reverse-geocoder",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.99,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "state": {
+          "valueType": "STRING",
+          "value": "Tamil Nadu",
+          "sourceType": "GPS",
+          "sourceName": "reverse-geocoder",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.98,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "district": {
+          "valueType": "STRING",
+          "value": "Thanjavur",
+          "sourceType": "GPS",
+          "sourceName": "reverse-geocoder",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.96,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "subDistrict": {
+          "valueType": "STRING",
+          "value": "Thanjavur Taluk",
+          "sourceType": "GPS",
+          "sourceName": "reverse-geocoder",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "village": {
+          "valueType": "STRING",
+          "value": "Demo Village",
+          "sourceType": "GPS",
+          "sourceName": "reverse-geocoder",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.76,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "postalCode": {
+          "valueType": "STRING",
+          "value": "613001",
+          "sourceType": "GPS",
+          "sourceName": "reverse-geocoder",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.74,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "timezone": {
+          "valueType": "STRING",
+          "value": "Asia/Kolkata",
+          "sourceType": "GPS",
+          "sourceName": "reverse-geocoder",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 1,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "agroClimaticZone": {
+          "valueType": "STRING",
+          "value": "Cauvery Delta Zone",
+          "sourceType": "BHOOMI",
+          "sourceName": "Tamil Nadu agro-climatic mapping",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.78,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "terrain": {
+        "elevationM": {
+          "valueType": "NUMBER",
+          "value": 58,
+          "unit": "m",
+          "sourceType": "BHOOMI",
+          "sourceName": "terrain-service",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.81,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "slopePercent": {
+          "valueType": "NUMBER",
+          "value": 1.8,
+          "unit": "%",
+          "sourceType": "BHOOMI",
+          "sourceName": "terrain-service",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.8,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "aspectDegrees": {
+          "valueType": "NUMBER",
+          "value": 132,
+          "unit": "degrees",
+          "sourceType": "BHOOMI",
+          "sourceName": "terrain-service",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.66,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "terrainClass": {
+          "valueType": "STRING",
+          "value": "nearly_level_plain",
+          "sourceType": "BHOOMI",
+          "sourceName": "terrain-service",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.84,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "drainageClass": {
+          "valueType": "STRING",
+          "value": "moderately_well_drained",
+          "sourceType": "BHOOMI",
+          "sourceName": "soil-terrain-overlay",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.63,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "floodRisk": {
+          "valueType": "STRING",
+          "value": "medium",
+          "sourceType": "BHOOMI",
+          "sourceName": "regional-flood-overlay",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.56,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "erosionRisk": {
+          "valueType": "STRING",
+          "value": "low",
+          "sourceType": "BHOOMI",
+          "sourceName": "regional-erosion-overlay",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.61,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "soilEstimate": {
+        "soilClass": {
+          "valueType": "STRING",
+          "value": "alluvial_clay_loam",
+          "sourceType": "SOILGRIDS",
+          "sourceName": "soilgrids-estimator",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.68,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "texture": {
+          "valueType": "STRING",
+          "value": "clay_loam",
+          "sourceType": "SOILGRIDS",
+          "sourceName": "soilgrids-estimator",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.68,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "ph": {
+          "valueType": "NUMBER",
+          "value": 6.5,
+          "unit": "pH",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.93,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [
+            "optionalFarmerProfile.soilHealthCard.ph"
+          ],
+          "notes": "Measured value replaces estimate."
+        },
+        "organicCarbonPct": {
+          "valueType": "NUMBER",
+          "value": 0.83,
+          "unit": "%",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [
+            "optionalFarmerProfile.soilHealthCard.organicCarbonPct"
+          ],
+          "notes": null
+        },
+        "nitrogenKgHa": {
+          "valueType": "NUMBER",
+          "value": 312,
+          "unit": "kg/ha",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.91,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [
+            "optionalFarmerProfile.soilHealthCard.nitrogenKgHa"
+          ],
+          "notes": null
+        },
+        "phosphorusKgHa": {
+          "valueType": "NUMBER",
+          "value": 28,
+          "unit": "kg/ha",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.89,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [
+            "optionalFarmerProfile.soilHealthCard.phosphorusKgHa"
+          ],
+          "notes": null
+        },
+        "potassiumKgHa": {
+          "valueType": "NUMBER",
+          "value": 246,
+          "unit": "kg/ha",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.89,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [
+            "optionalFarmerProfile.soilHealthCard.potassiumKgHa"
+          ],
+          "notes": null
+        },
+        "cationExchangeCapacity": {
+          "valueType": "NUMBER",
+          "value": 17.8,
+          "unit": "cmol(+)/kg",
+          "sourceType": "SOILGRIDS",
+          "sourceName": "soilgrids-estimator",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.55,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "bulkDensityGcc": {
+          "valueType": "NUMBER",
+          "value": 1.34,
+          "unit": "g/cc",
+          "sourceType": "SOILGRIDS",
+          "sourceName": "soilgrids-estimator",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.57,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "waterHoldingCapacityMmPerM": {
+          "valueType": "NUMBER",
+          "value": 165,
+          "unit": "mm/m",
+          "sourceType": "SOILGRIDS",
+          "sourceName": "soilgrids-estimator",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.49,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "salinity": {
+          "valueType": "STRING",
+          "value": "low",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.74,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": "Farmer reports no salinity issue."
+        },
+        "soilDepthCm": {
+          "valueType": "NUMBER",
+          "value": 120,
+          "unit": "cm",
+          "sourceType": "BHOOMI",
+          "sourceName": "soil-map",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.62,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "climate": {
+        "currentTemperatureC": {
+          "valueType": "NUMBER",
+          "value": 31.4,
+          "unit": "C",
+          "sourceType": "IMD_API",
+          "sourceName": "imd-nowcast",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.92,
+          "observedAt": "2026-07-17T09:30:00Z",
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "currentHumidityPct": {
+          "valueType": "NUMBER",
+          "value": 76,
+          "unit": "%",
+          "sourceType": "IMD_API",
+          "sourceName": "imd-nowcast",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.92,
+          "observedAt": "2026-07-17T09:30:00Z",
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "forecastRainfallMm14d": {
+          "valueType": "NUMBER",
+          "value": 86,
+          "unit": "mm",
+          "sourceType": "IMD_API",
+          "sourceName": "imd-forecast",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.73,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "forecastTemperatureC14d": {
+          "valueType": "NUMBER",
+          "value": 32,
+          "unit": "C",
+          "sourceType": "IMD_API",
+          "sourceName": "imd-forecast",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.73,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "historicalSeasonalRainfallMm": {
+          "valueType": "NUMBER",
+          "value": 412,
+          "unit": "mm",
+          "sourceType": "NASA_POWER",
+          "sourceName": "nasa-power-historical",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.86,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "historicalSeasonalTemperatureC": {
+          "valueType": "NUMBER",
+          "value": 29.2,
+          "unit": "C",
+          "sourceType": "NASA_POWER",
+          "sourceName": "nasa-power-historical",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.86,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "referenceEvapotranspirationMmDay": {
+          "valueType": "NUMBER",
+          "value": 4.8,
+          "unit": "mm/day",
+          "sourceType": "ERA5_LAND",
+          "sourceName": "era5-land-et0",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.69,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "seasonalOutlook": {
+          "valueType": "STRING",
+          "value": "near_normal_rainfall",
+          "sourceType": "IMD_API",
+          "sourceName": "imd-seasonal-outlook",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.64,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "regionalAgriculture": {
+        "dominantCrops": {
+          "valueType": "STRING_ARRAY",
+          "value": [
+            "rice",
+            "groundnut",
+            "maize"
+          ],
+          "sourceType": "DES",
+          "sourceName": "district-crop-statistics",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.87,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "districtYieldBaselines": {
+          "valueType": "OBJECT",
+          "value": {
+            "rice": 4650,
+            "groundnut": 2350,
+            "maize": 5200
+          },
+          "unit": "kg/ha",
+          "sourceType": "UPAG",
+          "sourceName": "district-yield-baseline",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.82,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "districtAreaProduction": {
+          "valueType": "OBJECT",
+          "value": {
+            "rice": {
+              "areaHa": 102300,
+              "productionTonnes": 476400
+            },
+            "groundnut": {
+              "areaHa": 12400,
+              "productionTonnes": 29140
+            },
+            "maize": {
+              "areaHa": 9100,
+              "productionTonnes": 47320
+            }
+          },
+          "sourceType": "DES",
+          "sourceName": "district-production-baseline",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.8,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "historicalCropRiskSignals": {
+          "valueType": "OBJECT",
+          "value": {
+            "rice": "flood_sensitive",
+            "groundnut": "rainfall_variability_sensitive",
+            "maize": "heat_stress_sensitive"
+          },
+          "sourceType": "UPAG",
+          "sourceName": "regional-crop-risk-rules",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.66,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "marketContext": {
+        "nearbyMarkets": {
+          "valueType": "OBJECT",
+          "value": [
+            {
+              "marketId": "tnj-regulated-market",
+              "marketName": "Thanjavur Regulated Market",
+              "district": "Thanjavur",
+              "state": "Tamil Nadu",
+              "distanceKm": 18
+            },
+            {
+              "marketId": "kumbakonam-market",
+              "marketName": "Kumbakonam Market",
+              "district": "Thanjavur",
+              "state": "Tamil Nadu",
+              "distanceKm": 34
+            },
+            {
+              "marketId": "trichy-market",
+              "marketName": "Tiruchirappalli Market",
+              "district": "Tiruchirappalli",
+              "state": "Tamil Nadu",
+              "distanceKm": 62
+            }
+          ],
+          "sourceType": "AGMARKNET",
+          "sourceName": "market-proximity-service",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "nearestWarehouseDistanceKm": {
+          "valueType": "NUMBER",
+          "value": 21,
+          "unit": "km",
+          "sourceType": "ENAM",
+          "sourceName": "market-infra-service",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.53,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "nearestColdStorageDistanceKm": {
+          "valueType": "NUMBER",
+          "value": 29,
+          "unit": "km",
+          "sourceType": "ENAM",
+          "sourceName": "market-infra-service",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.47,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "roadAccessibility": {
+          "valueType": "STRING",
+          "value": "good",
+          "sourceType": "BHOOMI",
+          "sourceName": "road-access-overlay",
+          "sourceStatus": "ESTIMATED",
+          "confidence": 0.72,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "waterContext": {
+        "groundwaterStatus": {
+          "valueType": "STRING",
+          "value": "semi_critical",
+          "sourceType": "CGWB",
+          "sourceName": "groundwater-status",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.74,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "surfaceWaterProximity": {
+          "valueType": "STRING",
+          "value": "cauvery_canal_network_within_service_area",
+          "sourceType": "INDIA_WRIS",
+          "sourceName": "surface-water-overlay",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.7,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": "Regional proximity only. Not proof of farm access."
+        },
+        "districtSoilMoistureIndex": {
+          "valueType": "NUMBER",
+          "value": 0.58,
+          "unit": "0_to_1",
+          "sourceType": "INDIA_WRIS",
+          "sourceName": "district-soil-moisture-feed",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.61,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "droughtSignal": {
+          "valueType": "STRING",
+          "value": "low",
+          "sourceType": "INDIA_WRIS",
+          "sourceName": "district-drought-signal",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.63,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "waterStressSignal": {
+          "valueType": "STRING",
+          "value": "moderate",
+          "sourceType": "CGWB",
+          "sourceName": "regional-water-stress",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.57,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      }
+    },
+    "optionalFarmerProfile": {
+      "farmDetails": {
+        "totalAreaHa": {
+          "valueType": "NUMBER",
+          "value": 3,
+          "unit": "ha",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "parcelCount": {
+          "valueType": "NUMBER",
+          "value": 1,
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.82,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "landTenure": {
+          "valueType": "STRING",
+          "value": "owned",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.86,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "cropPreferences": {
+        "willingCrops": {
+          "valueType": "STRING_ARRAY",
+          "value": [
+            "rice",
+            "groundnut",
+            "maize"
+          ],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.95,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "excludedCrops": {
+          "valueType": "STRING_ARRAY",
+          "value": [],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.95,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "seedAvailability": {
+          "valueType": "STRING_ARRAY",
+          "value": [
+            "groundnut",
+            "maize"
+          ],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.82,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "riskTolerance": {
+          "valueType": "STRING",
+          "value": "moderate",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.88,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "maxCropDurationDays": {
+          "valueType": "NUMBER",
+          "value": 125,
+          "unit": "days",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.84,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "soilHealthCard": {
+        "testDate": {
+          "valueType": "DATE",
+          "value": "2026-05-04",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.94,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "ph": {
+          "valueType": "NUMBER",
+          "value": 6.5,
+          "unit": "pH",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.94,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "ec": {
+          "valueType": "NUMBER",
+          "value": 0.32,
+          "unit": "dS/m",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.91,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "organicCarbonPct": {
+          "valueType": "NUMBER",
+          "value": 0.83,
+          "unit": "%",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "nitrogenKgHa": {
+          "valueType": "NUMBER",
+          "value": 312,
+          "unit": "kg/ha",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.91,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "phosphorusKgHa": {
+          "valueType": "NUMBER",
+          "value": 28,
+          "unit": "kg/ha",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.89,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "potassiumKgHa": {
+          "valueType": "NUMBER",
+          "value": 246,
+          "unit": "kg/ha",
+          "sourceType": "SOIL_HEALTH_CARD",
+          "sourceName": "farmer-soil-card",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.89,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "waterResources": {
+        "waterSourceType": {
+          "valueType": "STRING",
+          "value": "borewell",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.94,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "waterReliability": {
+          "valueType": "STRING",
+          "value": "sometimes_unavailable",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "irrigationMethod": {
+          "valueType": "STRING",
+          "value": "flood_irrigation",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "irrigationHoursPerDay": {
+          "valueType": "NUMBER",
+          "value": 5,
+          "unit": "hours/day",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.78,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "pumpRatingHp": {
+          "valueType": "NUMBER",
+          "value": 7.5,
+          "unit": "hp",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.72,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "flowRateLpm": {
+          "valueType": "NUMBER",
+          "value": null,
+          "unit": "lpm",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "UNAVAILABLE",
+          "confidence": null,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": "Farmer does not know flow rate."
+        }
+      },
+      "finance": {
+        "maxInvestmentInr": {
+          "valueType": "NUMBER",
+          "value": 150000,
+          "unit": "INR",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "targetIncomeInr": {
+          "valueType": "NUMBER",
+          "value": 220000,
+          "unit": "INR",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.82,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "creditAvailableInr": {
+          "valueType": "NUMBER",
+          "value": 50000,
+          "unit": "INR",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.76,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "resources": {
+        "laborAvailability": {
+          "valueType": "STRING",
+          "value": "moderate",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.84,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "familyLaborAvailability": {
+          "valueType": "BOOLEAN",
+          "value": true,
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.92,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "machineryAccess": {
+          "valueType": "STRING_ARRAY",
+          "value": [
+            "tractor",
+            "thresher"
+          ],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.84,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "logistics": {
+        "transportAvailable": {
+          "valueType": "BOOLEAN",
+          "value": true,
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.93,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "transportCapacityKg": {
+          "valueType": "NUMBER",
+          "value": 1500,
+          "unit": "kg",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.88,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "transportCostPerTripInr": {
+          "valueType": "NUMBER",
+          "value": 2800,
+          "unit": "INR",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.8,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "storageAvailable": {
+          "valueType": "BOOLEAN",
+          "value": true,
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.86,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "storageCapacityKg": {
+          "valueType": "NUMBER",
+          "value": 3000,
+          "unit": "kg",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.84,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "storageDurationDays": {
+          "valueType": "NUMBER",
+          "value": 4,
+          "unit": "days",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.82,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "farmHistory": {
+        "previousCrop": {
+          "valueType": "STRING",
+          "value": "rice",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.92,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "previousYieldKgHa": {
+          "valueType": "NUMBER",
+          "value": 4200,
+          "unit": "kg/ha",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.78,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "historicalYieldSeries": {
+          "valueType": "OBJECT",
+          "value": [
+            {
+              "season": "KHARIF_2024",
+              "cropId": "rice",
+              "yieldKgHa": 4100
+            },
+            {
+              "season": "KHARIF_2025",
+              "cropId": "rice",
+              "yieldKgHa": 4200
+            }
+          ],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.72,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "majorProblems": {
+          "valueType": "STRING_ARRAY",
+          "value": [
+            "water_variability"
+          ],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.8,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      },
+      "farmPractices": {
+        "fertilizerHistory": {
+          "valueType": "OBJECT",
+          "value": [
+            {
+              "season": "KHARIF_2025",
+              "product": "urea",
+              "doseKgHa": 130
+            }
+          ],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.7,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "irrigationHistory": {
+          "valueType": "OBJECT",
+          "value": [
+            {
+              "season": "KHARIF_2025",
+              "method": "flood_irrigation",
+              "approximateFrequencyDays": 8
+            }
+          ],
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.68,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        },
+        "cropStageObservation": {
+          "valueType": "STRING",
+          "value": "pre_sowing",
+          "sourceType": "FARMER",
+          "sourceName": "smart-profile",
+          "sourceStatus": "AVAILABLE",
+          "confidence": 0.9,
+          "observedAt": null,
+          "retrievedAt": "2026-07-17T11:00:00Z",
+          "derivedFrom": [],
+          "notes": null
+        }
+      }
+    },
+    "completeness": {
+      "overallScore": 0.88,
+      "cropRecommendationScore": 0.94,
+      "yieldPredictionScore": 0.85,
+      "marketIntelligenceScore": 0.89,
+      "allocationScore": 0.83,
+      "irrigationScore": 0.79,
+      "fertilizerScore": 0.86,
+      "explainabilityScore": 0.91,
+      "missingCompulsoryFields": [],
+      "missingOptionalFields": [
+        "optionalFarmerProfile.waterResources.flowRateLpm"
+      ]
+    }
+  },
+  "selectedCrop": {
+    "cropId": "groundnut",
+    "cropName": "Groundnut"
+  },
+  "cropStage": "pre_sowing",
+  "targetYieldKgHa": 2350
+}

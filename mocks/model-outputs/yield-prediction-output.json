@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "requestId": "req-yield-001",
+    "status": "success",
+    "schemaVersion": "1.0.0",
+    "modelVersion": "yield-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "confidence": {
+    "score": 0.79,
+    "label": "HIGH",
+    "drivers": [
+      "District yield baseline available",
+      "Farmer yield history available"
+    ]
+  },
+  "evidence": [
+    {
+      "sourceModule": "YIELD_PREDICTION",
+      "feature": "previous_yield",
+      "direction": "POSITIVE",
+      "importance": 0.19,
+      "valueSnapshot": 4200,
+      "narrativeHint": "Past farm performance supports a moderate upward adjustment.",
+      "sourceFields": [
+        "optionalFarmerProfile.farmHistory.previousYieldKgHa"
+      ]
+    }
+  ],
+  "warnings": [],
+  "assumptions": [
+    {
+      "assumption": "Yield uses district baseline adjusted by smart-profile inputs.",
+      "impact": "Output is not a plot-level laboratory estimate.",
+      "confidencePenalty": 0.08
+    }
+  ],
+  "dataGaps": [],
+  "cropId": "groundnut",
+  "cropName": "Groundnut",
+  "prediction": {
+    "yieldKgPerHa": {
+      "lower": 2100,
+      "expected": 2350,
+      "upper": 2590,
+      "unit": "kg/ha"
+    },
+    "totalYieldKg": {
+      "lower": 6300,
+      "expected": 7050,
+      "upper": 7770,
+      "unit": "kg"
+    }
+  },
+  "districtComparison": {
+    "districtAverageYieldKgHa": 2280,
+    "deltaPct": 3.07
+  }
+}

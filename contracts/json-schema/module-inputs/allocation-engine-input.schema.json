@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-inputs/allocation-engine-input.schema.json",
+  "title": "Allocation Engine Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "requestId",
+    "farmProfile",
+    "selectedCrop",
+    "yieldPrediction",
+    "marketIntelligence"
+  ],
+  "properties": {
+    "requestId": {
+      "type": "string"
+    },
+    "farmProfile": {
+      "$ref": "../canonical-farm-profile.schema.json"
+    },
+    "selectedCrop": {
+      "$ref": "../common.schema.json#/$defs/cropRef"
+    },
+    "yieldPrediction": {
+      "$ref": "../module-outputs/yield-prediction-output.schema.json"
+    },
+    "marketIntelligence": {
+      "$ref": "../module-outputs/market-intelligence-output.schema.json"
+    },
+    "householdReserveKg": {
+      "type": "number"
+    }
+  }
+}

@@ -1,0 +1,619 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/canonical-farm-profile.schema.json",
+  "title": "Canonical Farm Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "profileId",
+    "schemaVersion",
+    "createdAt",
+    "lastUpdatedAt",
+    "location",
+    "seasonContext",
+    "supportedCatalog",
+    "locationDerived",
+    "optionalFarmerProfile",
+    "completeness"
+  ],
+  "properties": {
+    "profileId": {
+      "type": "string"
+    },
+    "schemaVersion": {
+      "type": "string"
+    },
+    "createdAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "lastUpdatedAt": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "latitude",
+        "longitude"
+      ],
+      "properties": {
+        "latitude": {
+          "type": "number",
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": "number",
+          "minimum": -180,
+          "maximum": 180
+        }
+      }
+    },
+    "seasonContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "observationDate",
+        "derivedSeason",
+        "seasonConfidence",
+        "sowingWindow",
+        "harvestWindow"
+      ],
+      "properties": {
+        "observationDate": {
+          "type": "string",
+          "format": "date"
+        },
+        "derivedSeason": {
+          "$ref": "common.schema.json#/$defs/fieldValue"
+        },
+        "seasonConfidence": {
+          "$ref": "common.schema.json#/$defs/confidenceBlock"
+        },
+        "sowingWindow": {
+          "$ref": "common.schema.json#/$defs/rangeNumber"
+        },
+        "harvestWindow": {
+          "$ref": "common.schema.json#/$defs/rangeNumber"
+        }
+      }
+    },
+    "supportedCatalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "crops",
+        "markets"
+      ],
+      "properties": {
+        "crops": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/cropRef"
+          }
+        },
+        "markets": {
+          "type": "array",
+          "items": {
+            "$ref": "common.schema.json#/$defs/marketRef"
+          }
+        }
+      }
+    },
+    "locationDerived": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "admin",
+        "terrain",
+        "soilEstimate",
+        "climate",
+        "regionalAgriculture",
+        "marketContext",
+        "waterContext"
+      ],
+      "properties": {
+        "admin": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "countryCode",
+            "state",
+            "district",
+            "subDistrict",
+            "village",
+            "postalCode",
+            "timezone",
+            "agroClimaticZone"
+          ],
+          "properties": {
+            "countryCode": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "state": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "district": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "subDistrict": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "village": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "postalCode": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "timezone": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "agroClimaticZone": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "terrain": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "elevationM",
+            "slopePercent",
+            "aspectDegrees",
+            "terrainClass",
+            "drainageClass",
+            "floodRisk",
+            "erosionRisk"
+          ],
+          "properties": {
+            "elevationM": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "slopePercent": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "aspectDegrees": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "terrainClass": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "drainageClass": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "floodRisk": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "erosionRisk": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "soilEstimate": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "soilClass",
+            "texture",
+            "ph",
+            "organicCarbonPct",
+            "nitrogenKgHa",
+            "phosphorusKgHa",
+            "potassiumKgHa",
+            "cationExchangeCapacity",
+            "bulkDensityGcc",
+            "waterHoldingCapacityMmPerM",
+            "salinity",
+            "soilDepthCm"
+          ],
+          "properties": {
+            "soilClass": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "texture": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "ph": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "organicCarbonPct": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "nitrogenKgHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "phosphorusKgHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "potassiumKgHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "cationExchangeCapacity": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "bulkDensityGcc": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "waterHoldingCapacityMmPerM": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "salinity": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "soilDepthCm": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "climate": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "currentTemperatureC",
+            "currentHumidityPct",
+            "forecastRainfallMm14d",
+            "forecastTemperatureC14d",
+            "historicalSeasonalRainfallMm",
+            "historicalSeasonalTemperatureC",
+            "referenceEvapotranspirationMmDay",
+            "seasonalOutlook"
+          ],
+          "properties": {
+            "currentTemperatureC": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "currentHumidityPct": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "forecastRainfallMm14d": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "forecastTemperatureC14d": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "historicalSeasonalRainfallMm": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "historicalSeasonalTemperatureC": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "referenceEvapotranspirationMmDay": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "seasonalOutlook": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "regionalAgriculture": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "dominantCrops",
+            "districtYieldBaselines",
+            "districtAreaProduction",
+            "historicalCropRiskSignals"
+          ],
+          "properties": {
+            "dominantCrops": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "districtYieldBaselines": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "districtAreaProduction": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "historicalCropRiskSignals": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "marketContext": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "nearbyMarkets",
+            "nearestWarehouseDistanceKm",
+            "nearestColdStorageDistanceKm",
+            "roadAccessibility"
+          ],
+          "properties": {
+            "nearbyMarkets": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "nearestWarehouseDistanceKm": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "nearestColdStorageDistanceKm": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "roadAccessibility": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "waterContext": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "groundwaterStatus",
+            "surfaceWaterProximity",
+            "districtSoilMoistureIndex",
+            "droughtSignal",
+            "waterStressSignal"
+          ],
+          "properties": {
+            "groundwaterStatus": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "surfaceWaterProximity": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "districtSoilMoistureIndex": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "droughtSignal": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "waterStressSignal": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        }
+      }
+    },
+    "optionalFarmerProfile": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "farmDetails": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "totalAreaHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "parcelCount": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "landTenure": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "cropPreferences": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "willingCrops": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "excludedCrops": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "seedAvailability": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "riskTolerance": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "maxCropDurationDays": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "soilHealthCard": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "testDate": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "ph": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "ec": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "organicCarbonPct": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "nitrogenKgHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "phosphorusKgHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "potassiumKgHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "waterResources": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "waterSourceType": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "waterReliability": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "irrigationMethod": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "irrigationHoursPerDay": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "pumpRatingHp": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "flowRateLpm": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "finance": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "maxInvestmentInr": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "targetIncomeInr": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "creditAvailableInr": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "resources": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "laborAvailability": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "familyLaborAvailability": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "machineryAccess": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "logistics": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "transportAvailable": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "transportCapacityKg": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "transportCostPerTripInr": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "storageAvailable": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "storageCapacityKg": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "storageDurationDays": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "farmHistory": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "previousCrop": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "previousYieldKgHa": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "historicalYieldSeries": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "majorProblems": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        },
+        "farmPractices": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "fertilizerHistory": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "irrigationHistory": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            },
+            "cropStageObservation": {
+              "$ref": "common.schema.json#/$defs/fieldValue"
+            }
+          }
+        }
+      }
+    },
+    "completeness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "overallScore",
+        "cropRecommendationScore",
+        "yieldPredictionScore",
+        "marketIntelligenceScore",
+        "allocationScore",
+        "irrigationScore",
+        "fertilizerScore",
+        "explainabilityScore",
+        "missingCompulsoryFields",
+        "missingOptionalFields"
+      ],
+      "properties": {
+        "overallScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "cropRecommendationScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "yieldPredictionScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "marketIntelligenceScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "allocationScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "irrigationScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "fertilizerScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "explainabilityScore": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "missingCompulsoryFields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "missingOptionalFields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

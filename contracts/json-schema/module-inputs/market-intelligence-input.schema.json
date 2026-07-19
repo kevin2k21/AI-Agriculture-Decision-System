@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-inputs/market-intelligence-input.schema.json",
+  "title": "Market Intelligence Input",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "requestId",
+    "farmProfile",
+    "selectedCrop"
+  ],
+  "properties": {
+    "requestId": {
+      "type": "string"
+    },
+    "farmProfile": {
+      "$ref": "../canonical-farm-profile.schema.json"
+    },
+    "selectedCrop": {
+      "$ref": "../common.schema.json#/$defs/cropRef"
+    },
+    "expectedHarvestDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "predictedYieldKg": {
+      "type": [
+        "number",
+        "null"
+      ]
+    }
+  }
+}

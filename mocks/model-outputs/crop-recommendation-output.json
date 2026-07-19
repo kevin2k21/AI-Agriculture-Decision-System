@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "requestId": "req-crop-001",
+    "status": "success",
+    "schemaVersion": "1.0.0",
+    "modelVersion": "crop-mock-0.1.0",
+    "generatedAt": "2026-07-17T11:15:00Z"
+  },
+  "confidence": {
+    "score": 0.84,
+    "label": "HIGH",
+    "drivers": [
+      "Soil Health Card available",
+      "Current season derived confidently"
+    ]
+  },
+  "evidence": [
+    {
+      "sourceModule": "CROP_RECOMMENDATION",
+      "feature": "soil_ph",
+      "direction": "POSITIVE",
+      "importance": 0.21,
+      "valueSnapshot": 6.5,
+      "narrativeHint": "Soil pH is favorable for groundnut.",
+      "sourceFields": [
+        "locationDerived.soilEstimate.ph"
+      ]
+    }
+  ],
+  "warnings": [],
+  "assumptions": [
+    {
+      "assumption": "Investment proxy uses farmer-stated maximum budget.",
+      "impact": "Budget-heavy crops may be penalized.",
+      "confidencePenalty": 0.04
+    }
+  ],
+  "dataGaps": [],
+  "recommendations": [
+    {
+      "cropId": "groundnut",
+      "cropName": "Groundnut",
+      "rank": 1,
+      "totalScore": 0.87,
+      "agronomicSuitability": 0.89,
+      "profitabilityProxy": 0.81,
+      "waterCompatibility": 0.84,
+      "estimatedDurationDays": 115,
+      "estimatedInvestmentInr": {
+        "currency": "INR",
+        "lower": 56000,
+        "expected": 62000,
+        "upper": 70000
+      },
+      "investmentBasis": "TOTAL_FARM",
+      "riskLevel": "MEDIUM"
+    },
+    {
+      "cropId": "maize",
+      "cropName": "Maize",
+      "rank": 2,
+      "totalScore": 0.75,
+      "agronomicSuitability": 0.8,
+      "profitabilityProxy": 0.69,
+      "waterCompatibility": 0.71,
+      "estimatedDurationDays": 105,
+      "estimatedInvestmentInr": {
+        "currency": "INR",
+        "lower": 52000,
+        "expected": 58000,
+        "upper": 65000
+      },
+      "investmentBasis": "TOTAL_FARM",
+      "riskLevel": "MEDIUM"
+    }
+  ]
+}

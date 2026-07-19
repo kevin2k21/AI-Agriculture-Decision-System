@@ -1,0 +1,37 @@
+{
+  "farmProfiles": [
+    "mocks/farm-profiles/location-only.json",
+    "mocks/farm-profiles/smart-profile.json"
+  ],
+  "serviceError": "mocks/model-outputs/service-error-output.json",
+  "modules": {
+    "cropRecommendation": {
+      "input": "mocks/model-inputs/crop-recommendation-input.json",
+      "output": "mocks/model-outputs/crop-recommendation-output.json"
+    },
+    "yieldPrediction": {
+      "input": "mocks/model-inputs/yield-prediction-input.json",
+      "output": "mocks/model-outputs/yield-prediction-output.json"
+    },
+    "marketIntelligence": {
+      "input": "mocks/model-inputs/market-intelligence-input.json",
+      "output": "mocks/model-outputs/market-intelligence-output.json"
+    },
+    "allocationEngine": {
+      "input": "mocks/model-inputs/allocation-engine-input.json",
+      "output": "mocks/model-outputs/allocation-engine-output.json"
+    },
+    "irrigationAdvisory": {
+      "input": "mocks/model-inputs/irrigation-advisory-input.json",
+      "output": "mocks/model-outputs/irrigation-advisory-output.json"
+    },
+    "fertilizerAdvisory": {
+      "input": "mocks/model-inputs/fertilizer-advisory-input.json",
+      "output": "mocks/model-outputs/fertilizer-advisory-output.json"
+    },
+    "explainabilityEngine": {
+      "input": "mocks/model-inputs/explainability-engine-input.json",
+      "output": "mocks/model-outputs/explainability-engine-output.json"
+    }
+  }
+}

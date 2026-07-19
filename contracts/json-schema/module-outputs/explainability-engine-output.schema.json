@@ -1,0 +1,122 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ai-adss.local/schemas/module-outputs/explainability-engine-output.schema.json",
+  "title": "Explainability Engine Output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "meta",
+    "confidence",
+    "evidence",
+    "warnings",
+    "assumptions",
+    "dataGaps",
+    "finalRecommendation",
+    "moduleSummaries",
+    "contradictorySignals",
+    "questionsToImproveConfidence"
+  ],
+  "properties": {
+    "meta": {
+      "$ref": "../common.schema.json#/$defs/responseMeta"
+    },
+    "confidence": {
+      "$ref": "../common.schema.json#/$defs/confidenceBlock"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/evidenceItem"
+      }
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/warningItem"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/assumptionItem"
+      }
+    },
+    "dataGaps": {
+      "type": "array",
+      "items": {
+        "$ref": "../common.schema.json#/$defs/dataGapItem"
+      }
+    },
+    "finalRecommendation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "cropId",
+        "cropName",
+        "summary",
+        "actionPlan"
+      ],
+      "properties": {
+        "cropId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "cropName": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "summary": {
+          "type": "string"
+        },
+        "actionPlan": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "moduleSummaries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "moduleId",
+          "confidenceLabel",
+          "topReasons"
+        ],
+        "properties": {
+          "moduleId": {
+            "type": "string"
+          },
+          "confidenceLabel": {
+            "type": "string"
+          },
+          "topReasons": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "contradictorySignals": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "questionsToImproveConfidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}
