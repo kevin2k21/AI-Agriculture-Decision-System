@@ -8,7 +8,8 @@
     "check:schemas": "node scripts/validate-contracts.mjs",
     "check:types": "tsc --noEmit",
     "fixtures:generate": "node scripts/generate-request-fixtures.mjs",
-    "test:contracts": "node --test integration-tests/contract-validation.test.mjs",
+    "start:profile-enrichment": "node backend/farm-profile-enrichment/server.mjs",
+    "test:contracts": "node --test integration-tests/*.test.mjs",
     "validate": "npm run check:json && npm run check:schemas && npm run check:types && npm run test:contracts"
   },
   "devDependencies": {
