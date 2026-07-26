@@ -1,9 +1,13 @@
 {
-  "name": "ai-adss-contracts",
+  "name": "ai-agriculture-decision-system",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
     "check:json": "node scripts/check-json.mjs",
     "check:schemas": "node scripts/validate-contracts.mjs",
     "check:types": "tsc --noEmit",
@@ -12,9 +16,21 @@
     "test:contracts": "node --test integration-tests/*.test.mjs",
     "validate": "npm run check:json && npm run check:schemas && npm run check:types && npm run test:contracts"
   },
+  "dependencies": {
+    "next": "^16.2.12",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
   "devDependencies": {
     "ajv": "^8.17.1",
     "ajv-formats": "^3.0.1",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
     "typescript": "^5.8.3"
+  },
+  "overrides": {
+    "postcss": "^8.5.23",
+    "sharp": "^0.35.3"
   }
 }

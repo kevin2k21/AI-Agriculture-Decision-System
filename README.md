@@ -35,6 +35,7 @@ The system has seven contracted decision modules plus one shared Farm Profile an
 
 ## Repository Layout
 
+- `app/`: Next.js App Router frontend
 - `contracts/json-schema/`: machine-readable contracts
 - `contracts/types/`: TypeScript interfaces and shared types
 - `docs/datasets/`: dataset strategy and source mapping
@@ -52,6 +53,13 @@ The system has seven contracted decision modules plus one shared Farm Profile an
 - Irrigation and fertilizer: included as contract-only modules for now
 
 ## Quick Validation
+
+Install dependencies and start the Next.js development server:
+
+```bash
+npm install
+npm run dev
+```
 
 Install dependencies and run the complete contract suite after editing schemas, types, or fixtures:
 
