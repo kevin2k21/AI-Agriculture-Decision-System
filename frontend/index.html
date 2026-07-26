@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Agricultural Decision Support System | Hackathon AI Dashboard</title>
+  <meta name="description" content="State-of-the-art AI Decision Support System for precision agriculture, crop selection, yield prediction, market intelligence, and sustainable farming.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+
+  <!-- Custom Design System CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Light Effects -->
+  <div class="bg-glow-container" aria-hidden="true">
+    <div class="bg-glow-orb bg-glow-1"></div>
+    <div class="bg-glow-orb bg-glow-2"></div>
+  </div>
+
+  <div id="app-container">
+
+    <!-- 1. Header Navigation Bar -->
+    <header class="header-nav" id="main-header">
+      <div class="brand-section">
+        <div class="brand-icon-wrapper" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">AI Agriculture Support System</h1>
+          <span class="brand-subtitle">Autonomous Decision Engine & Market Revenue Optimizer</span>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <!-- Preset Selector -->
+        <div class="demo-preset-group" role="group" aria-label="Demo Presets">
+          <button class="btn-preset active" id="btn-preset-thanjavur" onclick="loadPreset('thanjavur')">
+            📍 Location-Only Demo
+          </button>
+          <button class="btn-preset" id="btn-preset-smart" onclick="loadPreset('smart')">
+            🧪 Smart Profile (Soil Card)
+          </button>
+        </div>
+
+        <!-- Action Tools -->
+        <button class="btn-action" id="btn-refresh-api" onclick="refreshAnalysis()" title="Re-evaluate Backend Models">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+          Refresh
+        </button>
+
+        <button class="btn-action" id="btn-download-json" onclick="downloadJSON()" title="Export Raw AI JSON Payload">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          JSON Payload
+        </button>
+
+        <button class="btn-action btn-action-primary" id="btn-export-pdf" onclick="openExportModal()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          Export Report
+        </button>
+
+        <!-- Light / Dark Theme Switcher -->
+        <button class="theme-toggle-btn" id="theme-toggle-btn" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- 2. Location & Coordinate Input Form -->
+    <section class="location-bar">
+      <div class="input-field-group">
+        <div class="input-wrapper">
+          <label for="input-latitude">Lat</label>
+          <input type="number" id="input-latitude" step="0.0001" value="10.7870">
+        </div>
+        <div class="input-wrapper">
+          <label for="input-longitude">Long</label>
+          <input type="number" id="input-longitude" step="0.0001" value="79.1378">
+        </div>
+        <div class="input-wrapper">
+          <label for="input-date">Date</label>
+          <input type="date" id="input-date" value="2026-07-17">
+        </div>
+        <button class="btn-action" onclick="fetchLiveProfile()">
+          Analyze Coordinates
+        </button>
+      </div>
+
+      <div class="api-status-badge" id="backend-status-indicator">
+        <span class="status-dot"></span>
+        <span id="backend-status-text">Backend Connected: /farm-profiles/enrich</span>
+      </div>
+    </section>
+
+    <!-- 3. Storytelling Hero Banner (20-Second Judge Presentation Focus) -->
+    <section class="story-hero-banner" id="story-hero-banner">
+      <div class="story-header-tag">
+        ✨ Top AI Recommendation • 20-Second Executive Summary
+      </div>
+
+      <div class="story-grid">
+        <!-- 1. What is the best crop & Why? -->
+        <div class="story-card-main">
+          <h2 class="story-crop-title" id="hero-crop-title">
+            Groundnut <span class="crop-badge-rank">Rank #1 AI Recommendation</span>
+          </h2>
+          <p class="story-crop-subtitle" id="hero-crop-subtitle">
+            Evaluated against current Kharif season, soil pH 6.5, historical rainfall, and regional market prices.
+          </p>
+
+          <div class="story-drivers-list" id="hero-driver-pills">
+            <span class="driver-pill positive">🌱 Soil pH Match 6.5</span>
+            <span class="driver-pill positive">📈 Price Peak Forecast</span>
+            <span class="driver-pill positive">💧 Water Need Compatible</span>
+          </div>
+        </div>
+
+        <!-- 2. Profit & Confidence Stats -->
+        <div class="story-stat-box">
+          <span class="story-stat-label">Projected Net Revenue</span>
+          <span class="story-stat-value" id="hero-net-revenue">₹1,87,200</span>
+          <span class="story-stat-delta" id="hero-revenue-delta">
+            ▲ +10.9% (+₹18,400) vs Direct Sale Baseline
+          </span>
+        </div>
+
+        <!-- 3. AI Risk & Next Action Step -->
+        <div class="story-action-card">
+          <div class="story-action-header">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            Recommended Next Step
+          </div>
+          <p class="story-action-step" id="hero-next-step">
+            Apply 54 kg/ha DAP basal dose during final land preparation and plan staggered market delivery.
+          </p>
+          <button class="btn-action btn-action-primary" style="width: 100%; justify-content: center;" onclick="switchTab('explainability')">
+            Inspect AI Evidence & Governance
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3.5. AI Decision Summary Section -->
+    <section class="card-panel" id="ai-decision-summary-section" style="margin-bottom: 1.25rem;">
+      <div class="card-panel-header">
+        <h3 class="panel-title">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+          AI Decision Summary
+        </h3>
+        <span class="panel-tag" style="background: rgba(139, 92, 246, 0.15); color: var(--violet-primary); border: 1px solid rgba(139, 92, 246, 0.3);">
+          ⚡ Generated by AI
+        </span>
+      </div>
+
+      <div class="ai-summary-grid">
+        <!-- Key Metrics Summary Row -->
+        <div class="ai-summary-metrics-row">
+          <div class="ai-summary-metric">
+            <span class="ai-summary-label">Recommended Crop</span>
+            <span class="ai-summary-val" id="summary-crop">Groundnut</span>
+          </div>
+          <div class="ai-summary-metric">
+            <span class="ai-summary-label">AI Confidence</span>
+            <span class="ai-summary-val" style="color: var(--amber-primary);" id="summary-confidence">84%</span>
+          </div>
+          <div class="ai-summary-metric">
+            <span class="ai-summary-label">Expected Profit</span>
+            <span class="ai-summary-val" style="color: var(--emerald-primary);" id="summary-profit">₹1,87,200</span>
+          </div>
+          <div class="ai-summary-metric">
+            <span class="ai-summary-label">Expected Yield</span>
+            <span class="ai-summary-val" id="summary-yield">4,200 kg/ha</span>
+          </div>
+          <div class="ai-summary-metric">
+            <span class="ai-summary-label">Sustainability Score</span>
+            <span class="ai-summary-val" style="color: var(--violet-primary);" id="summary-sustain">88 / 100</span>
+          </div>
+          <div class="ai-summary-metric">
+            <span class="ai-summary-label">Risk Level</span>
+            <span class="ai-summary-val" style="color: var(--emerald-primary);" id="summary-risk">LOW RISK</span>
+          </div>
+        </div>
+
+        <!-- Drivers & Next Action Details Row -->
+        <div class="ai-summary-details-row">
+          <div class="ai-summary-box">
+            <h4 class="ai-summary-subheading">Top 3 Reasons for Recommendation</h4>
+            <ul class="ai-reasons-list" id="summary-reasons-list">
+              <li>🌱 Soil pH Match 6.5</li>
+              <li>📈 Price Peak Forecast</li>
+              <li>💧 Water Need Compatible</li>
+            </ul>
+          </div>
+          <div class="ai-summary-box">
+            <h4 class="ai-summary-subheading">Immediate Next Action</h4>
+            <p class="ai-action-text" id="summary-next-action">
+              Apply 54 kg/ha DAP basal dose during final land preparation and plan staggered market delivery.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Animated KPI Counter Cards Grid & Farm Health Score -->
+    <section class="kpi-grid">
+      <!-- KPI 1: Predicted Yield -->
+      <article class="kpi-card">
+        <div class="kpi-icon-header">
+          <span class="kpi-title">Predicted Yield</span>
+          <div class="kpi-icon-bg kpi-icon-emerald">🌾</div>
+        </div>
+        <div class="kpi-value" id="kpi-yield-val">4,200 kg/ha</div>
+        <div class="kpi-subtext" id="kpi-yield-sub">Total Farm: 8,400 kg (+6.3% vs district)</div>
+      </article>
+
+      <!-- KPI 2: Estimated Revenue -->
+      <article class="kpi-card">
+        <div class="kpi-icon-header">
+          <span class="kpi-title">Estimated Revenue</span>
+          <div class="kpi-icon-bg kpi-icon-cyan">💰</div>
+        </div>
+        <div class="kpi-value" id="kpi-revenue-val">₹1,87,200</div>
+        <div class="kpi-subtext" id="kpi-revenue-sub">+₹18,400 net profit optimization</div>
+      </article>
+
+      <!-- KPI 3: AI Confidence -->
+      <article class="kpi-card">
+        <div class="kpi-icon-header">
+          <span class="kpi-title">AI Confidence</span>
+          <div class="kpi-icon-bg kpi-icon-amber">🎯</div>
+        </div>
+        <div class="kpi-value" id="kpi-confidence-val">84%</div>
+        <div class="kpi-subtext" id="kpi-confidence-sub">HIGH • Soil Health Card Verified</div>
+      </article>
+
+      <!-- KPI 4: Sustainability Score -->
+      <article class="kpi-card">
+        <div class="kpi-icon-header">
+          <span class="kpi-title">Sustainability</span>
+          <div class="kpi-icon-bg kpi-icon-violet">🍃</div>
+        </div>
+        <div class="kpi-value" id="kpi-sustain-val">88 / 100</div>
+        <div class="kpi-subtext">Optimal Soil & Water Match</div>
+      </article>
+
+      <!-- KPI 5: Risk Level -->
+      <article class="kpi-card">
+        <div class="kpi-icon-header">
+          <span class="kpi-title">Risk Level</span>
+          <div class="kpi-icon-bg kpi-icon-rose">🛡️</div>
+        </div>
+        <div class="kpi-value" style="color: var(--emerald-primary);" id="kpi-risk-val">LOW RISK</div>
+        <div class="kpi-subtext">Score: 24/100 (Safe Profile)</div>
+      </article>
+
+      <!-- KPI 6: Overall Farm Health Score Gauge (Span 2) -->
+      <article class="health-score-container">
+        <div class="health-gauge-circle">
+          <svg class="health-gauge-svg" viewBox="0 0 100 100">
+            <circle class="health-gauge-bg" cx="50" cy="50" r="40"/>
+            <circle class="health-gauge-meter" id="health-meter-circle" cx="50" cy="50" r="40"/>
+          </svg>
+          <div class="health-gauge-value" id="health-meter-text">86</div>
+        </div>
+        <div class="health-details">
+          <h4>Overall Farm Health Index</h4>
+          <p id="health-meter-desc">Soil pH (6.5), water availability, and historical climate parameters are in optimal range for Kharif cultivation.</p>
+        </div>
+      </article>
+    </section>
+
+    <!-- 5. Main Visual Charts Grid -->
+    <section class="dashboard-grid-2col">
+      <!-- 5-Axis Radar Chart -->
+      <article class="card-panel">
+        <div class="card-panel-header">
+          <h3 class="panel-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 19 21 12 17 5 21 12 2"/></svg>
+            Farm Agronomic Spectrum (5-Axis Radar)
+          </h3>
+          <span class="panel-tag">Multi-Vector Analysis</span>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="radarChart"></canvas>
+        </div>
+      </article>
+
+      <!-- Profit Strategy Comparison Chart -->
+      <article class="card-panel">
+        <div class="card-panel-header">
+          <h3 class="panel-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            Net Profit Strategy Comparison
+          </h3>
+          <span class="panel-tag" style="color: var(--emerald-primary);">+10.9% Optimization Gain</span>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="profitChart"></canvas>
+        </div>
+      </article>
+    </section>
+
+    <!-- 6. Farming Progress Timeline & Weather Strip -->
+    <section class="dashboard-grid-2col" style="margin-bottom: 1.25rem;">
+      <!-- Sowing-to-Harvest Timeline -->
+      <article class="card-panel">
+        <div class="card-panel-header">
+          <h3 class="panel-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            Sowing-to-Harvest Crop Schedule
+          </h3>
+          <span class="panel-tag">115-Day Duration</span>
+        </div>
+        <div class="timeline-track">
+          <div class="timeline-step-card active">
+            <div class="step-number-badge">1</div>
+            <div class="step-stage-name">Sowing & Basal</div>
+            <div class="step-day-range">Days 0 – 15</div>
+            <div class="step-description">DAP 54 kg/ha basal dose broadcasting during land prep.</div>
+          </div>
+          <div class="timeline-step-card">
+            <div class="step-number-badge">2</div>
+            <div class="step-stage-name">Vegetative</div>
+            <div class="step-day-range">Days 15 – 45</div>
+            <div class="step-description">First irrigation cycle (40 mm) & weed management.</div>
+          </div>
+          <div class="timeline-step-card">
+            <div class="step-number-badge">3</div>
+            <div class="step-stage-name">Flowering & Pegging</div>
+            <div class="step-day-range">Days 45 – 85</div>
+            <div class="step-description">Gypsum application & moisture stress prevention.</div>
+          </div>
+          <div class="timeline-step-card">
+            <div class="step-number-badge">4</div>
+            <div class="step-stage-name">Harvest & Sale</div>
+            <div class="step-day-range">Days 85 – 115</div>
+            <div class="step-description">Staggered delivery between Thanjavur & Kumbakonam.</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 14-Day Weather Forecast Strip -->
+      <article class="card-panel">
+        <div class="card-panel-header">
+          <h3 class="panel-title">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M175 19a6 6 0 0 0-9-5 4 4 0 0 0-7.5-1.5A5 5 0 0 0 8 19h10z"/></svg>
+            14-Day Operational Weather Outlook
+          </h3>
+          <span class="panel-tag">Forecast Rainfall: 12.5 mm</span>
+        </div>
+        <div class="weather-strip" id="weather-strip-container">
+          <!-- Dynamic JS weather cards populated here -->
+        </div>
+      </article>
+    </section>
+
+    <!-- 7. Tabbed Microservice Advisory Views -->
+    <nav class="tabs-navigation-bar" role="tablist">
+      <button class="tab-btn active" onclick="switchTab('crop-rec')" role="tab">🌾 Crop Recommendation</button>
+      <button class="tab-btn" onclick="switchTab('yield-pred')" role="tab">📈 Yield Prediction</button>
+      <button class="tab-btn" onclick="switchTab('market-intel')" role="tab">🏬 Market Intelligence</button>
+      <button class="tab-btn" onclick="switchTab('allocation')" role="tab">🚚 Allocation Engine</button>
+      <button class="tab-btn" onclick="switchTab('irrigation')" role="tab">💧 Irrigation Advisory</button>
+      <button class="tab-btn" onclick="switchTab('fertilizer')" role="tab">🧪 Fertilizer Advisory</button>
+      <button class="tab-btn" onclick="switchTab('explainability')" role="tab">🔍 Explainability & Governance</button>
+    </nav>
+
+    <!-- TAB 1: Crop Recommendation -->
+    <div class="tab-pane active" id="tab-crop-rec">
+      <div class="crop-cards-grid" id="crop-cards-container">
+        <!-- Rendered via JS -->
+      </div>
+    </div>
+
+    <!-- TAB 2: Yield Prediction -->
+    <div class="tab-pane" id="tab-yield-pred">
+      <div class="card-panel">
+        <div class="card-panel-header">
+          <h3 class="panel-title">Yield Range & District Comparison</h3>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="yieldChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 3: Market Intelligence -->
+    <div class="tab-pane" id="tab-market-intel">
+      <div class="card-panel">
+        <div class="card-panel-header">
+          <h3 class="panel-title">Nearby Mandi Price & Demand Forecast</h3>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="marketChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 4: Allocation Engine -->
+    <div class="tab-pane" id="tab-allocation">
+      <div class="card-panel">
+        <div class="card-panel-header">
+          <h3 class="panel-title">Staggered Delivery & Net Income Optimization</h3>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="allocationChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- TAB 5: Irrigation Advisory -->
+    <div class="tab-pane" id="tab-irrigation">
+      <div class="card-panel">
+        <h3 class="panel-title" style="margin-bottom: 1rem;">Water Stress & Irrigation Schedule</h3>
+        <div id="irrigation-content-box"></div>
+      </div>
+    </div>
+
+    <!-- TAB 6: Fertilizer Advisory -->
+    <div class="tab-pane" id="tab-fertilizer">
+      <div class="card-panel">
+        <h3 class="panel-title" style="margin-bottom: 1rem;">Soil Health Card & Targeted N-P-K Dosage</h3>
+        <div id="fertilizer-content-box"></div>
+      </div>
+    </div>
+
+    <!-- TAB 7: Explainability & Governance -->
+    <div class="tab-pane" id="tab-explainability">
+      <div class="dashboard-grid-2col">
+        <div class="card-panel">
+          <h3 class="panel-title" style="margin-bottom: 1rem;">Supporting Evidence Features</h3>
+          <div class="evidence-list" id="evidence-list-box"></div>
+        </div>
+        <div class="card-panel">
+          <h3 class="panel-title" style="margin-bottom: 1rem;">Data Gaps & Actionable Recommendations</h3>
+          <div id="datagaps-list-box"></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- PDF Export Modal -->
+  <div class="modal-overlay" id="export-modal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title">Export Agronomist PDF Report</h3>
+        <button class="close-modal-btn" onclick="closeExportModal()">✕</button>
+      </div>
+      <p style="font-size: 0.9rem; color: var(--text-secondary); margin-bottom: 1.25rem;">
+        Generating executive advisory report for <strong>Groundnut (Kharif Season)</strong> containing canonical farm profile metrics, yield estimates, and market allocation plans.
+      </p>
+      <div class="btn-action btn-action-primary" style="justify-content: center;" onclick="triggerSimulatedPDFDownload()">
+        Download Official PDF Report
+      </div>
+    </div>
+  </div>
+
+  <!-- Application Logic JavaScript -->
+  <script src="app.js"></script>
+</body>
+</html>
