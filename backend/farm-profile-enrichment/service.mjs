@@ -1,18 +1,14 @@
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
-import { fileURLToPath } from "node:url";
 import {
   createContractValidator,
   formatValidationErrors,
   schemaIdForPath
 } from "../../scripts/lib/contract-validator.mjs";
+import {
+  EnrichmentPipeline,
+  UnsupportedEnrichmentLocationError
+} from "./adapters.mjs";
 
-const DEFAULT_SNAPSHOT_PATH = fileURLToPath(
-  new URL("../../mocks/farm-profiles/location-only.json", import.meta.url)
-);
-
-const THANJAVUR_CENTRE = { latitude: 10.7867, longitude: 79.1378 };
-const MAX_SUPPORTED_DISTANCE_KM = 75;
 const contractValidator = createContractValidator().getSchema(
   schemaIdForPath("contracts/json-schema/canonical-farm-profile.schema.json")
 );
@@ -99,29 +95,9 @@ export class UnsupportedLocationError extends Error {
   }
 }
 
-export class SnapshotDistrictAdapter {
-  constructor({ snapshotPath = DEFAULT_SNAPSHOT_PATH } = {}) {
-    this.snapshot = JSON.parse(readFileSync(snapshotPath, "utf8"));
-  }
-
-  supports(location) {
-    return haversineDistanceKm(location, THANJAVUR_CENTRE) <= MAX_SUPPORTED_DISTANCE_KM;
-  }
-
-  async enrich(location) {
-    if (!this.supports(location)) {
-      throw new UnsupportedLocationError(
-        "The thin MVP currently supports locations within 75 km of Thanjavur, Tamil Nadu."
-      );
-    }
-
-    return structuredClone(this.snapshot);
-  }
-}
-
 export class FarmProfileEnrichmentService {
   constructor({
-    adapter = new SnapshotDistrictAdapter(),
+    adapter = new EnrichmentPipeline(),
     clock = () => new Date()
   } = {}) {
     this.adapter = adapter;
@@ -135,19 +111,36 @@ export class FarmProfileEnrichmentService {
       latitude: request.latitude,
       longitude: request.longitude
     };
-    const profile = await this.adapter.enrich(location);
     const now = this.clock().toISOString();
+    let enrichment;
+    try {
+      enrichment = await this.adapter.enrich({
+        location,
+        observationDate: request.observationDate,
+        retrievedAt: now
+      });
+    } catch (error) {
+      if (error instanceof UnsupportedEnrichmentLocationError) {
+        throw new UnsupportedLocationError(error.message);
+      }
+      throw error;
+    }
 
-    profile.profileId = stableProfileId(location);
-    profile.createdAt = now;
-    profile.lastUpdatedAt = now;
-    profile.location = location;
-    profile.seasonContext = buildSeasonContext(request.observationDate, now);
-    profile.optionalFarmerProfile = structuredClone(
-      request.optionalFarmerProfile ?? {}
-    );
+    const profile = {
+      profileId: stableProfileId(location),
+      schemaVersion: enrichment.schemaVersion,
+      createdAt: now,
+      lastUpdatedAt: now,
+      location,
+      seasonContext: buildSeasonContext(request.observationDate, now),
+      supportedCatalog: enrichment.supportedCatalog,
+      locationDerived: enrichment.locationDerived,
+      optionalFarmerProfile: structuredClone(
+        request.optionalFarmerProfile ?? {}
+      ),
+      completeness: {}
+    };
 
-    refreshRetrievalTimes(profile.locationDerived, now);
     applyMeasuredSoilOverrides(profile, now);
     profile.completeness = calculateCompleteness(profile);
 
@@ -305,7 +298,12 @@ function calculateCompleteness(profile) {
   const scores = Object.fromEntries(
     Object.entries(MODULE_FIELDS).map(([name, paths]) => [
       name,
-      round(paths.filter((path) => hasValue(getAtPath(profile, path))).length / paths.length)
+      round(
+        paths.reduce(
+          (total, path) => total + fieldQuality(getAtPath(profile, path)),
+          0
+        ) / paths.length
+      )
     ])
   );
 
@@ -349,6 +347,20 @@ function hasValue(value) {
   return value !== undefined && value !== null;
 }
 
+function fieldQuality(value) {
+  if (!isAvailableFieldValue(value)) return 0;
+
+  const statusWeight = {
+    AVAILABLE: 1,
+    ESTIMATED: 0.7,
+    FALLBACK_USED: 0.4,
+    PENDING_REFRESH: 0.2,
+    UNAVAILABLE: 0
+  }[value.sourceStatus] ?? 0;
+  const confidence = value.confidence ?? 0.5;
+  return statusWeight * confidence;
+}
+
 function isFieldValue(value) {
   return Boolean(
     value &&
@@ -361,29 +373,6 @@ function isFieldValue(value) {
 
 function isAvailableFieldValue(value) {
   return isFieldValue(value) && value.value !== null;
-}
-
-function refreshRetrievalTimes(value, retrievedAt) {
-  if (!value || typeof value !== "object") return;
-  if (isFieldValue(value)) {
-    value.retrievedAt = retrievedAt;
-    return;
-  }
-  for (const child of Object.values(value)) {
-    refreshRetrievalTimes(child, retrievedAt);
-  }
-}
-
-function haversineDistanceKm(left, right) {
-  const radians = (degrees) => (degrees * Math.PI) / 180;
-  const deltaLatitude = radians(right.latitude - left.latitude);
-  const deltaLongitude = radians(right.longitude - left.longitude);
-  const a =
-    Math.sin(deltaLatitude / 2) ** 2 +
-    Math.cos(radians(left.latitude)) *
-      Math.cos(radians(right.latitude)) *
-      Math.sin(deltaLongitude / 2) ** 2;
-  return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
 function round(value) {

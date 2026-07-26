@@ -9,6 +9,10 @@ import {
   InvalidProfileRequestError,
   UnsupportedLocationError
 } from "../backend/farm-profile-enrichment/service.mjs";
+import {
+  EnrichmentPipeline,
+  createDefaultSourceAdapters
+} from "../backend/farm-profile-enrichment/adapters.mjs";
 import { createFarmProfileServer } from "../backend/farm-profile-enrichment/server.mjs";
 
 const FIXED_TIME = new Date("2026-07-26T08:30:00.000Z");
@@ -33,7 +37,7 @@ test("creates a contract-valid location-only profile", async () => {
   assert.equal(profile.locationDerived.admin.district.value, "Thanjavur");
   assert.equal(profile.seasonContext.derivedSeason.value, "KHARIF");
   assert.equal(profile.optionalFarmerProfile instanceof Object, true);
-  assert.ok(profile.completeness.cropRecommendationScore >= 0.8);
+  assert.ok(profile.completeness.cropRecommendationScore >= 0.5);
   assert.ok(
     profile.completeness.missingCompulsoryFields.includes(
       "locationDerived.soilEstimate.phosphorusKgHa"
@@ -89,6 +93,54 @@ test("measured Soil Health Card values override the spatial estimate", async () 
   assert.deepEqual(profile.locationDerived.soilEstimate.ph.derivedFrom, [
     "optionalFarmerProfile.soilHealthCard.ph"
   ]);
+});
+
+test("returns a contract-valid partial profile when one adapter fails", async () => {
+  const adapters = createDefaultSourceAdapters().map((adapter) =>
+    adapter.name === "climate"
+      ? {
+          name: "climate",
+          sections: ["climate"],
+          enrich: async () => {
+            throw new Error("forecast provider unavailable");
+          }
+        }
+      : adapter
+  );
+  const partialService = new FarmProfileEnrichmentService({
+    adapter: new EnrichmentPipeline({ adapters }),
+    clock: () => FIXED_TIME
+  });
+
+  const profile = await partialService.createProfile({
+    latitude: 10.7867,
+    longitude: 79.1378,
+    observationDate: "2026-07-26"
+  });
+
+  assert.equal(
+    profile.locationDerived.climate.currentTemperatureC.sourceStatus,
+    "UNAVAILABLE"
+  );
+  assert.match(
+    profile.locationDerived.climate.currentTemperatureC.notes,
+    /forecast provider unavailable/
+  );
+  const completeProfile = await service.createProfile({
+    latitude: 10.7867,
+    longitude: 79.1378,
+    observationDate: "2026-07-26"
+  });
+  assert.ok(
+    profile.completeness.cropRecommendationScore <
+      completeProfile.completeness.cropRecommendationScore
+  );
+
+  const ajv = createContractValidator();
+  const validate = ajv.getSchema(
+    schemaIdForPath("contracts/json-schema/canonical-farm-profile.schema.json")
+  );
+  assert.equal(validate(profile), true, JSON.stringify(validate.errors, null, 2));
 });
 
 test("rejects invalid and unsupported requests", async () => {

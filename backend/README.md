@@ -14,19 +14,20 @@ Data-enrichment specification: `docs/models/farm-profile-data-enrichment.md`.
 
 The first implementation is under `backend/farm-profile-enrichment/`. It provides:
 
-- a replaceable district adapter boundary
-- a pinned Thanjavur snapshot for deterministic development
+- a composable source-adapter pipeline
+- versioned Thanjavur boundary, land, climate, agriculture, market, and water extracts
 - latitude/longitude and observation-date validation
 - Tamil Nadu season derivation
 - stable profile IDs
 - Soil Health Card precedence over spatial soil estimates
+- timeout/failure isolation with contract-valid partial profiles
 - module-specific completeness scores and missing-field lists
 - `POST /farm-profiles/enrich`
 
-The snapshot adapter intentionally supports only locations within 75 km of
-Thanjavur. It is a development baseline, not a live-data claim. Replace it with
-boundary, soil, weather, crop-statistics, and market adapters as those datasets
-are integrated.
+The initial adapters intentionally support only locations within 75 km of
+Thanjavur. Pinned source extracts make development deterministic and are not
+live-data claims. Each adapter can be replaced independently by a live boundary,
+soil, weather, crop-statistics, market, or water connector.
 
 Run the service:
 
