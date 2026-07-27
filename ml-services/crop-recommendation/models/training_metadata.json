@@ -1,0 +1,175 @@
+{
+  "catboost_version": "1.2.10",
+  "categorical_features": [
+    "State",
+    "District",
+    "Season",
+    "Crop"
+  ],
+  "dataset_size": {
+    "test_rows": 87,
+    "total_rows": 87180,
+    "train_rows": 82284,
+    "validation_rows": 4809
+  },
+  "feature_names": [
+    "State",
+    "District",
+    "Season",
+    "Crop",
+    "Rainfall",
+    "Temperature",
+    "SoilPH",
+    "OrganicCarbon",
+    "Clay",
+    "Sand",
+    "Area",
+    "MinPH",
+    "MaxPH",
+    "MinRain",
+    "MaxRain",
+    "MinTemp",
+    "MaxTemp",
+    "Duration",
+    "PHDistance",
+    "RainDistance",
+    "TempDistance",
+    "AreaLog"
+  ],
+  "git_hash": null,
+  "metrics": {
+    "test": {
+      "accuracy": 0.6551724137931034,
+      "confusion_matrix": [
+        [
+          30,
+          1
+        ],
+        [
+          29,
+          27
+        ]
+      ],
+      "f1": 0.6428571428571429,
+      "precision": 0.9642857142857143,
+      "recall": 0.48214285714285715,
+      "roc_auc": 0.8986175115207373
+    },
+    "validation": {
+      "accuracy": 0.7895612393428987,
+      "confusion_matrix": [
+        [
+          1283,
+          202
+        ],
+        [
+          810,
+          2514
+        ]
+      ],
+      "f1": 0.8324503311258278,
+      "precision": 0.9256259204712813,
+      "recall": 0.7563176895306859,
+      "roc_auc": 0.8933691102764509
+    }
+  },
+  "model_path": "models/crop_model.cbm",
+  "preprocessing_pipeline": "models/preprocessing_pipeline.json",
+  "split_strategy": {
+    "fallback_used": false,
+    "requested": {
+      "test": ">=2020",
+      "train": "<=2018",
+      "validation": "2019"
+    },
+    "used": {
+      "test": ">=2020",
+      "train": "<=2018",
+      "validation": "2019"
+    }
+  },
+  "task_type": "CPU",
+  "top_features": [
+    {
+      "feature": "Crop",
+      "importance": 19.728369466210992
+    },
+    {
+      "feature": "District",
+      "importance": 15.12171092418256
+    },
+    {
+      "feature": "Season",
+      "importance": 13.194830060797177
+    },
+    {
+      "feature": "State",
+      "importance": 8.983601276862949
+    },
+    {
+      "feature": "AreaLog",
+      "importance": 8.804690411395308
+    },
+    {
+      "feature": "Area",
+      "importance": 8.391268687630939
+    },
+    {
+      "feature": "Rainfall",
+      "importance": 5.3273874099361835
+    },
+    {
+      "feature": "RainDistance",
+      "importance": 3.65319607201612
+    },
+    {
+      "feature": "TempDistance",
+      "importance": 2.464619511111513
+    },
+    {
+      "feature": "Temperature",
+      "importance": 2.3259383097849877
+    },
+    {
+      "feature": "OrganicCarbon",
+      "importance": 2.280099486283533
+    },
+    {
+      "feature": "Sand",
+      "importance": 1.480667116230156
+    },
+    {
+      "feature": "MinRain",
+      "importance": 1.4016331850219705
+    },
+    {
+      "feature": "MaxRain",
+      "importance": 1.3055836264862886
+    },
+    {
+      "feature": "Clay",
+      "importance": 1.2509523239404243
+    },
+    {
+      "feature": "MaxPH",
+      "importance": 0.9063598529381217
+    },
+    {
+      "feature": "MinTemp",
+      "importance": 0.8986038160024967
+    },
+    {
+      "feature": "MinPH",
+      "importance": 0.8302053026121659
+    },
+    {
+      "feature": "SoilPH",
+      "importance": 0.6986316406343361
+    },
+    {
+      "feature": "MaxTemp",
+      "importance": 0.5959406142272204
+    }
+  ],
+  "training_date": "2026-07-26T19:24:59+00:00"
+}

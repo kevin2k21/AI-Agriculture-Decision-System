@@ -1,0 +1,791 @@
+State,District,state_key,district_key,latitude,longitude,SoilPH,OrganicCarbon,Clay,Sand
+Andhra Pradesh,KADAPA,andhra pradesh,kadapa,14.5395752,78.6582332,7.2,223.0,359.0,355.0
+Andhra Pradesh,CHITTOOR,andhra pradesh,chittoor,13.325036,79.6480611,6.9,272.0,343.0,380.0
+Andaman and Nicobar Islands,NORTH AND MIDDLE ANDAMAN,andaman and nicobar islands,north and middle andaman,12.6112387,92.8316541,5.6,381.0,337.0,377.0
+Andhra Pradesh,SRIKAKULAM,andhra pradesh,srikakulam,18.622438,84.1443764,6.3,331.0,301.0,403.0
+Andhra Pradesh,ADILABAD,andhra pradesh,adilabad,15.9240905,80.1863809,7.1,244.0,327.0,343.0
+Andhra Pradesh,KRISHNA,andhra pradesh,krishna,16.2135466,81.0277844,6.6,310.0,324.0,329.0
+Andhra Pradesh,MAHBUBNAGAR,andhra pradesh,mahbubnagar,14.4110136,78.9746385,7.1,257.0,352.0,370.0
+Andhra Pradesh,PRAKASAM,andhra pradesh,prakasam,15.5641955,80.0066786,7.1,296.0,307.0,361.0
+Andhra Pradesh,EAST GODAVARI,andhra pradesh,east godavari,16.9956639,81.7154378,6.7,349.0,283.0,376.0
+Andhra Pradesh,RANGAREDDI,andhra pradesh,rangareddi,15.9240905,80.1863809,7.1,244.0,327.0,343.0
+Andaman and Nicobar Islands,NICOBARS,andaman and nicobar islands,nicobars,12.6112387,92.8316541,5.6,381.0,337.0,377.0
+Andhra Pradesh,VIZIANAGARAM,andhra pradesh,vizianagaram,18.2760018,83.4662692,6.2,269.0,291.0,383.0
+Andaman and Nicobar Islands,SOUTH ANDAMANS,andaman and nicobar islands,south andamans,12.6112387,92.8316541,5.6,381.0,337.0,377.0
+Andhra Pradesh,GUNTUR,andhra pradesh,guntur,16.2853547,80.5686143,6.5,293.0,316.0,355.0
+Andhra Pradesh,KHAMMAM,andhra pradesh,khammam,17.0747048,81.3621547,6.5,255.0,276.0,387.0
+Andhra Pradesh,WEST GODAVARI,andhra pradesh,west godavari,16.6443029,81.5885247,6.7,303.0,286.0,372.0
+Andhra Pradesh,SPSR NELLORE,andhra pradesh,spsr nellore,14.557001,79.7234781,6.7,284.0,318.0,370.0
+Andhra Pradesh,MEDAK,andhra pradesh,medak,15.9240905,80.1863809,7.1,244.0,327.0,343.0
+Andhra Pradesh,KARIMNAGAR,andhra pradesh,karimnagar,15.9240905,80.1863809,7.1,244.0,327.0,343.0
+Andhra Pradesh,NIZAMABAD,andhra pradesh,nizamabad,18.3019069,84.0237423,6.6,301.0,293.0,336.0
+Andhra Pradesh,NALGONDA,andhra pradesh,nalgonda,15.9240905,80.1863809,7.1,244.0,327.0,343.0
+Arunachal Pradesh,CHANGLANG,arunachal pradesh,changlang,27.1398402,95.7382485,5.5,435.0,322.0,417.0
+Andhra Pradesh,ANANTAPUR,andhra pradesh,anantapur,15.161059,77.3913642,7.1,217.0,325.0,449.0
+Andhra Pradesh,KURNOOL,andhra pradesh,kurnool,15.5478804,77.554259,7.2,199.0,285.0,495.0
+Andhra Pradesh,VISAKHAPATANAM,andhra pradesh,visakhapatanam,15.9240905,80.1863809,7.1,244.0,327.0,343.0
+Andhra Pradesh,WARANGAL,andhra pradesh,warangal,15.9240905,80.1863809,7.1,244.0,327.0,343.0
+Assam,DARRANG,assam,darrang,26.75,92.5,5.4,270.0,291.0,337.0
+Arunachal Pradesh,TIRAP,arunachal pradesh,tirap,27.03016895,95.49791754505584,5.2,499.0,310.0,430.0
+Assam,BARPETA,assam,barpeta,26.34142215,91.01674328474073,5.6,315.0,277.0,367.0
+Assam,BONGAIGAON,assam,bongaigaon,26.4800126,90.5580387,,,,
+Arunachal Pradesh,TAWANG,arunachal pradesh,tawang,27.63898945,91.81892483748828,6.1,513.0,180.0,493.0
+Assam,DHUBRI,assam,dhubri,26.01894625,89.94188952461522,,,,
+Assam,HAILAKANDI,assam,hailakandi,24.68845365,92.57381528240944,5.2,329.0,256.0,397.0
+Assam,GOALPARA,assam,goalpara,26.1783623,90.6226683,,,,
+Assam,DIBRUGARH,assam,dibrugarh,27.4844597,94.9019447,,,,
+Assam,KARIMGANJ,assam,karimganj,24.8483482,92.33221292310328,5.4,362.0,260.0,465.0
+Assam,CACHAR,assam,cachar,24.758639950000003,92.8816647576822,5.5,302.0,274.0,374.0
+Assam,KOKRAJHAR,assam,kokrajhar,26.58687695,90.29293105124796,5.3,293.0,259.0,403.0
+Assam,GOLAGHAT,assam,golaghat,26.40490095,94.03209112120626,5.5,314.0,263.0,371.0
+Assam,NAGAON,assam,nagaon,26.30414915,92.71605974430346,5.5,263.0,311.0,349.0
+Assam,LAKHIMPUR,assam,lakhimpur,27.98506015,80.75384538357649,6.8,274.0,221.0,393.0
+Assam,NALBARI,assam,nalbari,26.42386165,91.4512275462117,5.3,278.0,267.0,340.0
+Assam,SIVASAGAR,assam,sivasagar,26.9834936,94.6394226,,,,
+Assam,TINSUKIA,assam,tinsukia,27.52016575,95.5306347312879,5.2,385.0,264.0,418.0
+Assam,KAMRUP,assam,kamrup,26.13526375,91.8616706252462,5.4,318.0,252.0,376.0
+Bihar,ARARIA,bihar,araria,26.26498795,87.37162648106798,6.4,265.0,211.0,366.0
+Bihar,ARWAL,bihar,arwal,25.18077715,84.65920203021554,7.4,227.0,285.0,259.0
+Bihar,AURANGABAD,bihar,aurangabad,19.877263,75.3390241,,,,
+Bihar,BANKA,bihar,banka,24.8655681,86.87278642295597,6.6,236.0,248.0,347.0
+Arunachal Pradesh,LOHIT,arunachal pradesh,lohit,28.03501615,96.17135154220676,5.3,477.0,301.0,408.0
+Assam,DHEMAJI,assam,dhemaji,27.4668315,94.51786508708852,5.5,377.0,291.0,439.0
+Bihar,BEGUSARAI,bihar,begusarai,25.5127194,86.09057109140021,7.0,227.0,293.0,281.0
+Bihar,BHAGALPUR,bihar,bhagalpur,25.28669805,87.13225355111148,,,,
+Bihar,BHOJPUR,bihar,bhojpur,25.25,84.25,7.5,246.0,291.0,290.0
+Bihar,BUXAR,bihar,buxar,25.5620715,84.01567204651289,7.4,214.0,303.0,278.0
+Bihar,DARBHANGA,bihar,darbhanga,26.08314325,86.03257096612822,7.0,255.0,295.0,297.0
+Assam,SONITPUR,assam,sonitpur,26.76777075,92.70140885850532,5.3,299.0,308.0,334.0
+Bihar,KATIHAR,bihar,katihar,25.56090035,87.64765353997149,6.7,259.0,282.0,280.0
+Bihar,GAYA,bihar,gaya,24.7964355,85.0079563,,,,
+Bihar,LAKHISARAI,bihar,lakhisarai,25.1677029,86.05935924304018,7.1,228.0,265.0,282.0
+Assam,JORHAT,assam,jorhat,26.7577925,94.2079645,,,,
+Bihar,GOPALGANJ,bihar,gopalganj,26.4207265,84.37406407415165,7.1,229.0,272.0,332.0
+Bihar,MUZAFFARPUR,bihar,muzaffarpur,26.1486581,85.34001282479626,6.9,239.0,255.0,319.0
+Bihar,KHAGARIA,bihar,khagaria,25.4916868,86.69910848212217,6.9,245.0,287.0,310.0
+Bihar,NALANDA,bihar,nalanda,25.1364914,85.44365464855682,7.3,223.0,261.0,290.0
+Bihar,NAWADA,bihar,nawada,24.818124,85.5185562336921,7.1,222.0,295.0,261.0
+Bihar,KISHANGANJ,bihar,kishanganj,26.29863795,87.95314810923409,6.0,302.0,250.0,343.0
+Bihar,PATNA,bihar,patna,25.6093239,85.1235252,,,,
+Bihar,ROHTAS,bihar,rohtas,24.93928775,84.01945448852067,7.2,214.0,311.0,288.0
+Bihar,JEHANABAD,bihar,jehanabad,25.15247135,85.00687848982191,7.4,205.0,254.0,305.0
+Bihar,SHEOHAR,bihar,sheohar,26.49436945,85.27280559513999,6.8,245.0,309.0,285.0
+Bihar,SAMASTIPUR,bihar,samastipur,25.7744929,85.86626813370123,,,,
+Bihar,SIWAN,bihar,siwan,26.1310043,84.39125660595198,7.2,214.0,301.0,319.0
+Bihar,MADHUBANI,bihar,madhubani,26.350072,86.22914688962271,6.8,252.0,291.0,303.0
+Bihar,MADHEPURA,bihar,madhepura,25.9259562,86.82042961035677,6.8,256.0,261.0,302.0
+Bihar,SUPAUL,bihar,supaul,26.2768118,86.79658662614811,6.8,253.0,273.0,315.0
+Bihar,VAISHALI,bihar,vaishali,25.75,85.416667,7.0,235.0,285.0,325.0
+Bihar,JAMUI,bihar,jamui,24.96785205,86.17351147289283,7.0,230.0,291.0,263.0
+Bihar,MUNGER,bihar,munger,25.22081165,86.51720367235285,6.1,275.0,238.0,388.0
+Bihar,SARAN,bihar,saran,25.90835495,84.78074760594323,7.0,223.0,248.0,329.0
+Bihar,SHEIKHPURA,bihar,sheikhpura,25.12635425,85.81510620944194,7.1,212.0,255.0,281.0
+Chhattisgarh,BASTAR,chhattisgarh,bastar,19.11912825,81.82918648971713,6.4,246.0,283.0,378.0
+Chhattisgarh,DURG,chhattisgarh,durg,21.19903535,81.3979545573657,,,,
+Bihar,PURNIA,bihar,purnia,25.7773601,87.4731227,,,,
+Chandigarh,CHANDIGARH,chandigarh,chandigarh,30.7194022,76.7646552,,,,
+Chhattisgarh,JASHPUR,chhattisgarh,jashpur,22.76678355,83.95304518953317,6.6,279.0,368.0,244.0
+Chhattisgarh,BILASPUR,chhattisgarh,bilaspur,28.8680526,79.29838501460121,6.9,285.0,251.0,357.0
+Chhattisgarh,RAIPUR,chhattisgarh,raipur,21.2379469,81.6336833,,,,
+Chhattisgarh,RAJNANDGAON,chhattisgarh,rajnandgaon,20.9727404,80.69155548263583,7.0,202.0,390.0,259.0
+Chhattisgarh,DHAMTARI,chhattisgarh,dhamtari,20.7083903,81.5485253,,,,
+Chhattisgarh,RAIGARH,chhattisgarh,raigarh,22.5,83.5,6.8,236.0,387.0,242.0
+Chhattisgarh,SURGUJA,chhattisgarh,surguja,22.94941835,83.1655491457949,7.2,225.0,447.0,195.0
+Chhattisgarh,KORBA,chhattisgarh,korba,22.51976955,82.62951462416818,,,,
+Gujarat,AMRELI,gujarat,amreli,20.866667,70.75,6.9,215.0,353.0,330.0
+Gujarat,BHAVNAGAR,gujarat,bhavnagar,21.7718836,72.1416449,,,,
+Gujarat,JAMNAGAR,gujarat,jamnagar,22.4732415,70.0552102,7.0,191.0,309.0,368.0
+Gujarat,ANAND,gujarat,anand,22.5584995,72.9625629,,,,
+Gujarat,JUNAGADH,gujarat,junagadh,21.5174104,70.4642754,,,,
+Gujarat,KHEDA,gujarat,kheda,22.75,72.833333,7.2,192.0,346.0,337.0
+Gujarat,RAJKOT,gujarat,rajkot,22.3051991,70.8028335,,,,
+Bihar,SAHARSA,bihar,saharsa,25.83264165,86.61489283342814,7.0,253.0,295.0,325.0
+Bihar,SITAMARHI,bihar,sitamarhi,26.5876547,85.5056744,6.9,239.0,234.0,290.0
+Gujarat,NAVSARI,gujarat,navsari,20.952407,72.9323831,,,,
+Gujarat,PORBANDAR,gujarat,porbandar,21.6409,69.611,,,,
+Gujarat,SURENDRANAGAR,gujarat,surendranagar,22.75,71.666667,7.4,195.0,317.0,374.0
+Gujarat,VADODARA,gujarat,vadodara,22.2973142,73.1942567,,,,
+Gujarat,VALSAD,gujarat,valsad,20.4324018,73.1411715553577,7.0,285.0,393.0,346.0
+Gujarat,BHARUCH,gujarat,bharuch,21.75,73.0,7.2,208.0,393.0,293.0
+Gujarat,DANG,gujarat,dang,28.8610884,75.9872589,7.7,166.0,209.0,506.0
+Gujarat,GANDHINAGAR,gujarat,gandhinagar,23.2232877,72.6492267,7.4,184.0,302.0,319.0
+Gujarat,NARMADA,gujarat,narmada,22.6737188,77.5795269,,,,
+Gujarat,SURAT,gujarat,surat,21.1864607,72.8081281,,,,
+Gujarat,PATAN,gujarat,patan,23.77405735,71.68373465668734,7.4,166.0,189.0,418.0
+Haryana,BHIWANI,haryana,bhiwani,28.7931703,76.1391283,,,,
+Haryana,HISAR,haryana,hisar,29.168807,75.7461103,7.7,182.0,190.0,503.0
+Haryana,KAITHAL,haryana,kaithal,29.74477075,76.35092772284784,8.5,215.0,254.0,399.0
+Haryana,KARNAL,haryana,karnal,29.6803266,76.9896254,,,,
+Haryana,KURUKSHETRA,haryana,kurukshetra,29.9693747,76.8482787,,,,
+Haryana,PANIPAT,haryana,panipat,29.3912753,76.9771675,,,,
+Haryana,SIRSA,haryana,sirsa,29.583333,75.083333,7.9,170.0,195.0,510.0
+Haryana,AMBALA,haryana,ambala,30.3843674,76.770421,,,,
+Haryana,FARIDABAD,haryana,faridabad,28.402837,77.3085626,,,,
+Haryana,FATEHABAD,haryana,fatehabad,27.02766825,78.2074341134146,8.3,202.0,242.0,425.0
+Haryana,JHAJJAR,haryana,jhajjar,28.5336844,76.68981212035648,7.9,188.0,259.0,423.0
+Haryana,MAHENDRAGARH,haryana,mahendragarh,28.25,76.166667,7.8,158.0,255.0,442.0
+Haryana,PANCHKULA,haryana,panchkula,30.616216450000003,77.04197804321875,6.8,306.0,240.0,405.0
+Haryana,REWARI,haryana,rewari,28.1956468,76.6165179,,,,
+Haryana,SONIPAT,haryana,sonipat,29.0033144,77.0167323,,,,
+Haryana,YAMUNANAGAR,haryana,yamunanagar,30.2112003,77.28638972360895,7.0,337.0,230.0,397.0
+Haryana,JIND,haryana,jind,29.5,76.25,7.8,185.0,199.0,431.0
+Haryana,ROHTAK,haryana,rohtak,28.9010899,76.5801935,,,,
+Himachal Pradesh,CHAMBA,himachal pradesh,chamba,32.5,76.5,6.2,470.0,191.0,430.0
+Himachal Pradesh,HAMIRPUR,himachal pradesh,hamirpur,25.75,80.0,7.5,200.0,275.0,375.0
+Himachal Pradesh,KANGRA,himachal pradesh,kangra,32.166667,76.25,6.2,384.0,281.0,392.0
+Himachal Pradesh,KULLU,himachal pradesh,kullu,32.00186325,77.37899639741332,6.0,456.0,285.0,421.0
+Himachal Pradesh,MANDI,himachal pradesh,mandi,33.868829899999994,74.31880472886633,6.1,499.0,261.0,305.0
+Himachal Pradesh,SHIMLA,himachal pradesh,shimla,31.1041526,77.1709729,6.2,508.0,258.0,372.0
+Himachal Pradesh,SIRMAUR,himachal pradesh,sirmaur,30.75,77.5,5.6,470.0,254.0,392.0
+Himachal Pradesh,UNA,himachal pradesh,una,31.583333,76.25,6.7,319.0,203.0,481.0
+Himachal Pradesh,BILASPUR,himachal pradesh,bilaspur,28.8680526,79.29838501460121,6.9,285.0,251.0,357.0
+Himachal Pradesh,SOLAN,himachal pradesh,solan,30.92589585,77.08200509063624,6.3,410.0,233.0,396.0
+Himachal Pradesh,KINNAUR,himachal pradesh,kinnaur,31.586346,78.3968441,6.5,447.0,175.0,473.0
+Jammu and Kashmir,JAMMU,jammu and kashmir,jammu,32.7185614,74.8580917,,,,
+Jammu and Kashmir,ANANTNAG,jammu and kashmir,anantnag,33.746109950000005,75.18544753143254,6.3,403.0,257.0,279.0
+Jammu and Kashmir,BARAMULLA,jammu and kashmir,baramulla,34.205005650000004,74.36221081111597,6.9,415.0,288.0,256.0
+Jammu and Kashmir,DODA,jammu and kashmir,doda,33.1774307,75.56752281893789,6.2,492.0,237.0,341.0
+Jammu and Kashmir,KATHUA,jammu and kashmir,kathua,32.583333,75.5,6.2,377.0,272.0,404.0
+Jammu and Kashmir,KUPWARA,jammu and kashmir,kupwara,34.6110236,74.238478667319,6.2,473.0,278.0,316.0
+Jammu and Kashmir,PULWAMA,jammu and kashmir,pulwama,33.89829355,74.89634093792017,6.5,411.0,272.0,198.0
+Jammu and Kashmir,SRINAGAR,jammu and kashmir,srinagar,34.0747444,74.8204443,,,,
+Jammu and Kashmir,UDHAMPUR,jammu and kashmir,udhampur,33.0,75.166667,6.0,445.0,283.0,320.0
+Jharkhand,BOKARO,jharkhand,bokaro,23.69912795,85.99106894165021,6.6,236.0,347.0,283.0
+Jharkhand,CHATRA,jharkhand,chatra,24.20162495,84.87817691941733,6.9,229.0,327.0,218.0
+Jharkhand,DEOGHAR,jharkhand,deoghar,24.4766423,86.60673245386945,6.4,254.0,262.0,386.0
+Jharkhand,DHANBAD,jharkhand,dhanbad,23.7952809,86.4309638,,,,
+Jharkhand,DUMKA,jharkhand,dumka,24.2538512,87.30064714192224,5.7,244.0,185.0,361.0
+Jharkhand,GARHWA,jharkhand,garhwa,24.15529035,83.82522584408349,7.2,203.0,385.0,204.0
+Jharkhand,GIRIDIH,jharkhand,giridih,24.25,85.916667,6.7,202.0,330.0,313.0
+Jharkhand,GODDA,jharkhand,godda,24.74334305,87.29285061796858,6.1,247.0,234.0,446.0
+Jharkhand,GUMLA,jharkhand,gumla,23.0916741,84.5738480719802,6.5,273.0,401.0,259.0
+Chhattisgarh,MAHASAMUND,chhattisgarh,mahasamund,21.1882332,82.48484762499999,7.2,236.0,369.0,224.0
+Jharkhand,JAMTARA,jharkhand,jamtara,23.9232867,86.77353493891458,6.3,243.0,292.0,357.0
+Jharkhand,KODERMA,jharkhand,koderma,24.4931239,85.55608107203881,6.2,229.0,303.0,312.0
+Jharkhand,LATEHAR,jharkhand,latehar,23.74186545,84.51301366522105,6.6,226.0,395.0,203.0
+Jharkhand,LOHARDAGA,jharkhand,lohardaga,23.46920055,84.73568423071751,6.7,266.0,364.0,289.0
+Jharkhand,PAKUR,jharkhand,pakur,24.6379064,87.8556962,,,,
+Jharkhand,PALAMU,jharkhand,palamu,23.916667,84.083333,6.4,231.0,388.0,196.0
+Jharkhand,RANCHI,jharkhand,ranchi,23.3700354,85.3250132,,,,
+Jharkhand,SIMDEGA,jharkhand,simdega,22.6664325,84.5502679119221,6.3,258.0,386.0,267.0
+Karnataka,BIDAR,karnataka,bidar,18.083333,77.333333,7.3,202.0,368.0,322.0
+Karnataka,CHITRADURGA,karnataka,chitradurga,14.2266443,76.4005122,,,,
+Karnataka,DHARWAD,karnataka,dharwad,15.4540505,75.0066516,6.5,249.0,297.0,454.0
+Karnataka,GADAG,karnataka,gadag,15.4263647,75.6300786,,,,
+Karnataka,HASSAN,karnataka,hassan,13.0070817,76.0992703,,,,
+Karnataka,HAVERI,karnataka,haveri,14.7874825,75.3996731,,,,
+Karnataka,KODAGU,karnataka,kodagu,12.3822808,75.66523533586208,5.5,435.0,321.0,426.0
+Karnataka,KOLAR,karnataka,kolar,13.1369996,78.1339606,,,,
+Karnataka,KOPPAL,karnataka,koppal,15.3484144,76.1547421,,,,
+Karnataka,MANDYA,karnataka,mandya,12.5238888,76.8961961,,,,
+Karnataka,RAICHUR,karnataka,raichur,16.083333,77.166667,7.2,206.0,374.0,319.0
+Karnataka,UDUPI,karnataka,udupi,13.3419169,74.7473232,,,,
+Kerala,ALAPPUZHA,kerala,alappuzha,9.48818445,76.4126940376799,5.7,448.0,321.0,281.0
+Kerala,ERNAKULAM,kerala,ernakulam,10.0383947,76.5074145180173,5.3,354.0,305.0,390.0
+Kerala,IDUKKI,kerala,idukki,9.8497872,76.9797914,5.3,380.0,315.0,379.0
+Kerala,KANNUR,kerala,kannur,11.8762254,75.3738043,,,,
+Kerala,KASARAGOD,kerala,kasaragod,12.42171305,75.19044977266321,5.6,333.0,327.0,504.0
+Kerala,KOLLAM,kerala,kollam,8.8879509,76.5955013,,,,
+Kerala,KOTTAYAM,kerala,kottayam,9.62857045,76.6455250291479,5.3,341.0,308.0,408.0
+Kerala,KOZHIKODE,kerala,kozhikode,11.2446144,75.7759372,,,,
+Kerala,MALAPPURAM,kerala,malappuram,11.10684475,76.10995510466662,5.6,307.0,260.0,474.0
+Kerala,PALAKKAD,kerala,palakkad,10.7691989,76.6512469,,,,
+Kerala,PATHANAMTHITTA,kerala,pathanamthitta,9.283404399999998,76.96066275907359,5.1,425.0,329.0,364.0
+Kerala,THIRUVANANTHAPURAM,kerala,thiruvananthapuram,8.5058909,76.9570481,,,,
+Kerala,THRISSUR,kerala,thrissur,10.5256264,76.2132542,,,,
+Kerala,WAYANAD,kerala,wayanad,11.715219,76.12690294658198,5.6,356.0,330.0,413.0
+Madhya Pradesh,JHABUA,madhya pradesh,jhabua,22.88585225,74.72513368804519,7.2,180.0,426.0,245.0
+Madhya Pradesh,ANUPPUR,madhya pradesh,anuppur,23.03525965,81.3884438474638,7.2,203.0,369.0,231.0
+Madhya Pradesh,ASHOKNAGAR,madhya pradesh,ashoknagar,24.576189,77.7302895,,,,
+Madhya Pradesh,BALAGHAT,madhya pradesh,balaghat,21.966667,80.333333,6.2,283.0,428.0,202.0
+Madhya Pradesh,BARWANI,madhya pradesh,barwani,21.75194325,74.89175175338488,7.3,177.0,471.0,239.0
+Madhya Pradesh,BETUL,madhya pradesh,betul,21.8796162,77.87568124563079,7.3,196.0,445.0,183.0
+Madhya Pradesh,BHIND,madhya pradesh,bhind,26.5,78.75,8.0,221.0,271.0,426.0
+Madhya Pradesh,BHOPAL,madhya pradesh,bhopal,23.2584857,77.401989,,,,
+Madhya Pradesh,BURHANPUR,madhya pradesh,burhanpur,26.2697215,82.99442536730413,7.5,222.0,205.0,265.0
+Madhya Pradesh,CHHATARPUR,madhya pradesh,chhatarpur,24.75,79.75,7.3,185.0,319.0,343.0
+Madhya Pradesh,CHHINDWARA,madhya pradesh,chhindwara,22.13983105,78.80964495467987,7.2,209.0,458.0,183.0
+Madhya Pradesh,DAMOH,madhya pradesh,damoh,23.75,79.583333,7.5,175.0,404.0,169.0
+Madhya Pradesh,DATIA,madhya pradesh,datia,25.75,78.5,7.5,185.0,267.0,396.0
+Madhya Pradesh,DEWAS,madhya pradesh,dewas,23.0,76.166667,7.5,190.0,444.0,143.0
+Madhya Pradesh,DHAR,madhya pradesh,dhar,22.5,75.25,7.4,197.0,474.0,195.0
+Madhya Pradesh,DINDORI,madhya pradesh,dindori,20.25527235,73.80730056332233,7.1,207.0,479.0,212.0
+Madhya Pradesh,GUNA,madhya pradesh,guna,24.5,77.5,7.2,170.0,308.0,354.0
+Madhya Pradesh,GWALIOR,madhya pradesh,gwalior,26.2037247,78.1573628,,,,
+Madhya Pradesh,HARDA,madhya pradesh,harda,22.3388828,77.0929933,,,,
+Madhya Pradesh,HOSHANGABAD,madhya pradesh,hoshangabad,22.6001502,77.92664521413192,7.1,198.0,389.0,206.0
+Madhya Pradesh,INDORE,madhya pradesh,indore,22.7203616,75.8681996,,,,
+Madhya Pradesh,JABALPUR,madhya pradesh,jabalpur,23.1608938,79.9497702,,,,
+Madhya Pradesh,KATNI,madhya pradesh,katni,23.8339621,80.392456,,,,
+Madhya Pradesh,KHANDWA,madhya pradesh,khandwa,21.9778642,76.5688282326971,7.5,175.0,398.0,330.0
+Madhya Pradesh,KHARGONE,madhya pradesh,khargone,21.8187743,75.6064577,,,,
+Madhya Pradesh,MANDLA,madhya pradesh,mandla,22.68536625,80.58150561711888,7.1,220.0,411.0,161.0
+Madhya Pradesh,MANDSAUR,madhya pradesh,mandsaur,24.2651306,75.38718193725012,,,,
+Madhya Pradesh,MORENA,madhya pradesh,morena,26.166667,77.5,7.4,203.0,287.0,428.0
+Madhya Pradesh,NARSINGHPUR,madhya pradesh,narsinghpur,22.9467047,79.1980228,,,,
+Madhya Pradesh,NEEMUCH,madhya pradesh,neemuch,24.63044655,75.18339614635457,7.3,168.0,350.0,324.0
+Madhya Pradesh,PANNA,madhya pradesh,panna,24.5,80.25,7.5,184.0,375.0,181.0
+Madhya Pradesh,RAISEN,madhya pradesh,raisen,23.25,78.083333,6.3,218.0,422.0,259.0
+Madhya Pradesh,RAJGARH,madhya pradesh,rajgarh,23.87167135,76.7748902040889,7.5,172.0,366.0,290.0
+Madhya Pradesh,RATLAM,madhya pradesh,ratlam,23.501957750000003,74.95284518680097,7.4,165.0,437.0,195.0
+Madhya Pradesh,REWA,madhya pradesh,rewa,24.75926685,81.65500021078341,7.3,178.0,387.0,269.0
+Madhya Pradesh,SAGAR,madhya pradesh,sagar,23.80961225,78.75911360578634,7.1,179.0,399.0,223.0
+Madhya Pradesh,SATNA,madhya pradesh,satna,24.5,81.0,7.4,180.0,312.0,259.0
+Madhya Pradesh,SEHORE,madhya pradesh,sehore,23.1156882,77.06623939176504,7.3,193.0,421.0,221.0
+Madhya Pradesh,SEONI,madhya pradesh,seoni,22.2758789,79.721044651047,7.1,196.0,377.0,169.0
+Madhya Pradesh,SHAHDOL,madhya pradesh,shahdol,23.3002343,81.364771,7.2,201.0,434.0,203.0
+Madhya Pradesh,SHAJAPUR,madhya pradesh,shajapur,23.37074105,76.62051527475785,7.5,172.0,393.0,230.0
+Madhya Pradesh,SHEOPUR,madhya pradesh,sheopur,25.6656611,76.6954843,,,,
+Madhya Pradesh,SHIVPURI,madhya pradesh,shivpuri,25.37524125,77.82811932629714,7.0,192.0,279.0,386.0
+Madhya Pradesh,SIDHI,madhya pradesh,sidhi,24.25,82.0,7.3,176.0,377.0,235.0
+Madhya Pradesh,TIKAMGARH,madhya pradesh,tikamgarh,24.85450275,79.04698123882801,7.3,166.0,253.0,332.0
+Madhya Pradesh,UJJAIN,madhya pradesh,ujjain,23.174597,75.7851423,,,,
+Madhya Pradesh,UMARIA,madhya pradesh,umaria,23.64319305,80.94239522009255,6.8,227.0,380.0,226.0
+Madhya Pradesh,VIDISHA,madhya pradesh,vidisha,23.916667,78.0,7.5,183.0,320.0,224.0
+Maharashtra,AHMEDNAGAR,maharashtra,ahmednagar,19.162772500000003,74.85802430085195,7.1,231.0,409.0,330.0
+Maharashtra,AKOLA,maharashtra,akola,20.7618624,77.19217162524623,7.5,183.0,455.0,273.0
+Maharashtra,AMRAVATI,maharashtra,amravati,21.15454115,77.64429617998744,7.5,200.0,447.0,210.0
+Maharashtra,AURANGABAD,maharashtra,aurangabad,19.877263,75.3390241,,,,
+Maharashtra,BEED,maharashtra,beed,18.9904059,75.7542291,,,,
+Maharashtra,BHANDARA,maharashtra,bhandara,27.7187414,77.2219884,7.9,187.0,273.0,440.0
+Maharashtra,BULDHANA,maharashtra,buldhana,20.583333,76.416667,7.2,188.0,461.0,266.0
+Maharashtra,CHANDRAPUR,maharashtra,chandrapur,26.21231825,91.89620684881584,5.2,316.0,317.0,312.0
+Maharashtra,DHULE,maharashtra,dhule,21.13050145,74.47891180551228,7.3,188.0,351.0,327.0
+Maharashtra,GADCHIROLI,maharashtra,gadchiroli,19.75907035,80.16228072580182,6.1,238.0,339.0,277.0
+Maharashtra,GONDIA,maharashtra,gondia,21.455228,80.1962729,,,,
+Maharashtra,HINGOLI,maharashtra,hingoli,19.54140965,77.17376601317515,6.9,187.0,445.0,279.0
+Maharashtra,JALGAON,maharashtra,jalgaon,20.84351185,75.52592658756026,7.5,174.0,398.0,321.0
+Maharashtra,JALNA,maharashtra,jalna,19.9182328,75.8686246900443,7.3,185.0,472.0,208.0
+Maharashtra,KOLHAPUR,maharashtra,kolhapur,16.7028412,74.2405329,,,,
+Maharashtra,LATUR,maharashtra,latur,18.35146855,76.7551212230513,7.3,195.0,382.0,315.0
+Maharashtra,NAGPUR,maharashtra,nagpur,21.1498134,79.0820556,,,,
+Maharashtra,NANDED,maharashtra,nanded,19.09400875,77.48319215130235,7.2,187.0,399.0,286.0
+Maharashtra,NANDURBAR,maharashtra,nandurbar,21.36599895,74.28400358178766,7.0,168.0,372.0,327.0
+Maharashtra,NASHIK,maharashtra,nashik,20.0112475,73.7902364,,,,
+Maharashtra,OSMANABAD,maharashtra,osmanabad,18.16984395,76.11796321159572,7.3,176.0,349.0,316.0
+Maharashtra,PARBHANI,maharashtra,parbhani,19.29031365,76.60290343431203,7.3,179.0,415.0,280.0
+Maharashtra,PUNE,maharashtra,pune,18.521428,73.8544541,,,,
+Maharashtra,RAIGAD,maharashtra,raigad,18.4928092,73.13807095426539,5.9,334.0,319.0,387.0
+Maharashtra,RATNAGIRI,maharashtra,ratnagiri,17.282607900000002,73.4569787039826,6.2,315.0,373.0,335.0
+Maharashtra,SANGLI,maharashtra,sangli,16.8502534,74.5948885,,,,
+Maharashtra,SATARA,maharashtra,satara,17.63612885,74.29827807601782,6.9,236.0,438.0,341.0
+Maharashtra,SINDHUDURG,maharashtra,sindhudurg,16.135719299999998,73.65220860183584,6.2,350.0,340.0,344.0
+Maharashtra,SOLAPUR,maharashtra,solapur,17.84990665,75.27632027348457,7.2,192.0,513.0,249.0
+Maharashtra,THANE,maharashtra,thane,19.1943294,72.9701779,,,,
+Maharashtra,WARDHA,maharashtra,wardha,20.82562315,78.61314549522919,7.3,192.0,395.0,207.0
+Maharashtra,WASHIM,maharashtra,washim,20.28792095,77.23606281061035,7.2,186.0,528.0,234.0
+Maharashtra,YAVATMAL,maharashtra,yavatmal,20.15,78.35,7.0,209.0,429.0,272.0
+Manipur,CHANDEL,manipur,chandel,24.3197442,94.0210988225432,5.3,437.0,265.0,342.0
+Manipur,CHURACHANDPUR,manipur,churachandpur,24.378704,93.69700149533944,5.6,382.0,303.0,304.0
+Manipur,SENAPATI,manipur,senapati,25.380439600000003,94.0569854178655,5.9,394.0,279.0,307.0
+Manipur,TAMENGLONG,manipur,tamenglong,24.9354013,93.56791112289724,5.0,528.0,318.0,350.0
+Manipur,THOUBAL,manipur,thoubal,24.624587,94.04247928402684,5.6,348.0,292.0,317.0
+Manipur,UKHRUL,manipur,ukhrul,25.10926685,94.38239281654197,5.4,404.0,317.0,293.0
+Manipur,BISHNUPUR,manipur,bishnupur,24.56246365,93.8012483746545,,,,
+Jharkhand,HAZARIBAGH,jharkhand,hazaribagh,23.9675151,85.43884568595615,6.4,287.0,291.0,307.0
+Mizoram,AIZAWL,mizoram,aizawl,23.7414092,92.7209297,,,,
+Mizoram,CHAMPHAI,mizoram,champhai,23.69082385,93.34839119913778,5.4,338.0,308.0,274.0
+Mizoram,KOLASIB,mizoram,kolasib,24.18947525,92.7133181281124,5.2,386.0,308.0,335.0
+Mizoram,LUNGLEI,mizoram,lunglei,22.898553,92.75192291719874,5.3,463.0,340.0,381.0
+Mizoram,MAMIT,mizoram,mamit,23.75590845,92.45173568830636,5.3,383.0,259.0,315.0
+Mizoram,SAIHA,mizoram,saiha,22.4995518,92.97798988717028,5.3,408.0,320.0,341.0
+Nagaland,DIMAPUR,nagaland,dimapur,25.9135914,93.7283707,,,,
+Nagaland,KOHIMA,nagaland,kohima,25.75,94.166667,5.3,395.0,314.0,334.0
+Nagaland,MOKOKCHUNG,nagaland,mokokchung,26.4795861,94.51052754768271,5.1,386.0,300.0,369.0
+Nagaland,MON,nagaland,mon,26.75,94.833333,5.0,411.0,304.0,408.0
+Nagaland,PHEK,nagaland,phek,25.75,94.5,5.3,398.0,346.0,256.0
+Nagaland,TUENSANG,nagaland,tuensang,26.1685055,94.85819821659116,5.4,428.0,284.0,336.0
+Nagaland,ZUNHEBOTO,nagaland,zunheboto,26.0,94.5,5.1,463.0,317.0,309.0
+Odisha,BALANGIR,odisha,balangir,20.75,83.25,6.9,226.0,360.0,292.0
+Odisha,BARGARH,odisha,bargarh,21.3474637,83.65427922282043,,,,
+Odisha,BHADRAK,odisha,bhadrak,21.0633288,86.5053731,6.5,329.0,380.0,254.0
+Odisha,BOUDH,odisha,boudh,20.8415619,84.3213321,,,,
+Odisha,CUTTACK,odisha,cuttack,20.4686,85.8792,,,,
+Odisha,DEOGARH,odisha,deogarh,21.5370786,84.7301184,6.3,281.0,361.0,343.0
+Odisha,DHENKANAL,odisha,dhenkanal,20.75,85.5,6.3,290.0,337.0,338.0
+Odisha,GAJAPATI,odisha,gajapati,19.19557415,84.19297736346317,5.5,406.0,277.0,360.0
+Nagaland,WOKHA,nagaland,wokha,26.166667,94.25,5.2,383.0,318.0,325.0
+Odisha,GANJAM,odisha,ganjam,19.5,84.5,5.7,369.0,289.0,401.0
+Odisha,JHARSUGUDA,odisha,jharsuguda,21.87705125,84.00905063735019,,,,
+Odisha,KALAHANDI,odisha,kalahandi,19.75,83.0,6.0,264.0,288.0,435.0
+Odisha,KANDHAMAL,odisha,kandhamal,20.13069385,84.07904760590154,6.1,318.0,326.0,355.0
+Odisha,KENDRAPARA,odisha,kendrapara,20.50040085,86.43170622796478,6.6,329.0,367.0,190.0
+Odisha,KENDUJHAR,odisha,kendujhar,21.5892323,85.66878413736906,6.0,245.0,326.0,379.0
+Odisha,KHORDHA,odisha,khordha,20.22564715,85.56059465125232,6.2,298.0,314.0,355.0
+Odisha,KORAPUT,odisha,koraput,18.7232023,82.60811827787269,5.6,311.0,248.0,401.0
+Odisha,MALKANGIRI,odisha,malkangiri,18.35835435,81.89823748747048,6.5,272.0,229.0,437.0
+Odisha,MAYURBHANJ,odisha,mayurbhanj,21.75,86.5,6.0,356.0,290.0,358.0
+Odisha,NAYAGARH,odisha,nayagarh,20.1160666,85.11195643843573,6.0,283.0,323.0,370.0
+Odisha,NUAPADA,odisha,nuapada,20.76909975,82.51862845874122,6.9,230.0,407.0,283.0
+Odisha,PURI,odisha,puri,19.8076083,85.8252538,,,,
+Odisha,RAYAGADA,odisha,rayagada,18.96599855,84.19287455014992,5.8,400.0,258.0,404.0
+Odisha,SAMBALPUR,odisha,sambalpur,21.4,83.883333,6.9,290.0,336.0,214.0
+Odisha,SUNDARGARH,odisha,sundargarh,22.25,84.5,6.5,291.0,368.0,262.0
+Puducherry,KARAIKAL,puducherry,karaikal,10.91571,79.8375761,,,,
+Puducherry,MAHE,puducherry,mahe,11.7021978,75.5364701,,,,
+Puducherry,YANAM,puducherry,yanam,16.7333666,82.2145164,,,,
+Punjab,BATHINDA,punjab,bathinda,30.17911535,75.04710156312628,7.9,205.0,235.0,432.0
+Punjab,HOSHIARPUR,punjab,hoshiarpur,31.60857425,75.84644246890946,7.0,259.0,210.0,450.0
+Punjab,FARIDKOT,punjab,faridkot,30.60092505,74.79477422840449,7.9,185.0,234.0,433.0
+Punjab,MANSA,punjab,mansa,29.8769971,75.4889866137018,7.9,177.0,206.0,474.0
+Punjab,RUPNAGAR,punjab,rupnagar,31.09168085,76.5272673916138,7.2,277.0,232.0,346.0
+Punjab,SANGRUR,punjab,sangrur,30.2093363,75.8184224340909,8.0,178.0,260.0,363.0
+Punjab,LUDHIANA,punjab,ludhiana,30.9090157,75.851601,,,,
+Punjab,AMRITSAR,punjab,amritsar,31.6343083,74.8736788,,,,
+Punjab,GURDASPUR,punjab,gurdaspur,31.9042299,75.22738141098935,7.8,238.0,257.0,342.0
+Punjab,KAPURTHALA,punjab,kapurthala,31.38524095,75.30552273989395,7.9,220.0,271.0,411.0
+Punjab,JALANDHAR,punjab,jalandhar,31.29201065,75.56805772253911,,,,
+Punjab,MOGA,punjab,moga,30.7839866,75.16057422541162,7.9,170.0,250.0,421.0
+Punjab,PATIALA,punjab,patiala,30.2090874,76.3398720856221,8.1,211.0,377.0,216.0
+Rajasthan,ALWAR,rajasthan,alwar,27.63907705,76.6144524902045,7.6,178.0,237.0,451.0
+Rajasthan,AJMER,rajasthan,ajmer,26.4691,74.639,,,,
+Rajasthan,BANSWARA,rajasthan,banswara,23.4930788,74.34840231310622,7.2,171.0,279.0,347.0
+Rajasthan,BARAN,rajasthan,baran,24.9171512,76.69640322489136,7.1,172.0,264.0,439.0
+Rajasthan,BARMER,rajasthan,barmer,25.5819034,71.61966242777196,7.9,125.0,237.0,502.0
+Rajasthan,BHARATPUR,rajasthan,bharatpur,27.26521245,77.36912554739122,7.8,187.0,271.0,465.0
+Rajasthan,BHILWARA,rajasthan,bhilwara,25.48877345,74.69961283584024,7.4,180.0,264.0,395.0
+Rajasthan,BIKANER,rajasthan,bikaner,28.0159286,73.3171367,,,,
+Rajasthan,BUNDI,rajasthan,bundi,25.5,75.833333,7.2,182.0,253.0,468.0
+Rajasthan,CHITTORGARH,rajasthan,chittorgarh,24.718026,74.47214697200876,7.4,175.0,340.0,356.0
+Rajasthan,CHURU,rajasthan,churu,28.2061443,74.69190729963461,7.9,162.0,253.0,509.0
+Rajasthan,DAUSA,rajasthan,dausa,26.80486585,76.44374569929329,7.3,190.0,229.0,500.0
+Rajasthan,DHOLPUR,rajasthan,dholpur,26.7009896,77.8967857,,,,
+Rajasthan,DUNGARPUR,rajasthan,dungarpur,23.666667,73.75,7.3,191.0,278.0,405.0
+Rajasthan,GANGANAGAR,rajasthan,ganganagar,23.7497214,91.87663495294916,5.4,327.0,259.0,358.0
+Rajasthan,JAIPUR,rajasthan,jaipur,26.916194,75.820349,,,,
+Rajasthan,JAISALMER,rajasthan,jaisalmer,27.02801615,70.7785056232077,8.0,105.0,276.0,553.0
+Rajasthan,JALORE,rajasthan,jalore,25.3476006,72.6260916,,,,
+Rajasthan,JHALAWAR,rajasthan,jhalawar,24.3132368,76.52223626123003,7.3,169.0,292.0,371.0
+Rajasthan,JHUNJHUNU,rajasthan,jhunjhunu,28.1287995,75.3992581,,,,
+Rajasthan,JODHPUR,rajasthan,jodhpur,26.2967719,73.0351433,,,,
+Rajasthan,KARAULI,rajasthan,karauli,26.51668105,77.05772976517363,7.3,179.0,260.0,502.0
+Rajasthan,KOTA,rajasthan,kota,25.1968256,76.00089330885552,7.3,179.0,292.0,357.0
+Rajasthan,NAGAUR,rajasthan,nagaur,27.0607859,74.17667537582712,7.6,154.0,249.0,601.0
+Rajasthan,PALI,rajasthan,pali,25.6040908,73.41560878556902,7.3,159.0,251.0,507.0
+Rajasthan,RAJSAMAND,rajasthan,rajsamand,25.29131615,73.8244924740361,7.4,158.0,346.0,369.0
+Rajasthan,SIKAR,rajasthan,sikar,27.662826000000003,75.02792628691331,7.5,155.0,243.0,484.0
+Rajasthan,SIROHI,rajasthan,sirohi,24.8114047,72.83002573160249,7.4,177.0,243.0,397.0
+Rajasthan,TONK,rajasthan,tonk,26.12214725,75.66375373932236,7.4,185.0,249.0,451.0
+Rajasthan,UDAIPUR,rajasthan,udaipur,24.578721,73.6862571,,,,
+Tamil Nadu,COIMBATORE,tamil nadu,coimbatore,11.0018115,76.9628425,,,,
+Rajasthan,HANUMANGARH,rajasthan,hanumangarh,29.36720015,74.29836365065901,7.9,174.0,210.0,586.0
+Tamil Nadu,CUDDALORE,tamil nadu,cuddalore,11.74269375,79.75030644171935,6.8,325.0,322.0,312.0
+Tamil Nadu,DHARMAPURI,tamil nadu,dharmapuri,12.09680475,78.19304301026716,6.8,263.0,337.0,368.0
+Tamil Nadu,DINDIGUL,tamil nadu,dindigul,10.3303299,78.0673979084697,7.0,306.0,287.0,420.0
+Tamil Nadu,KARUR,tamil nadu,karur,10.9301522,78.08485454572889,7.3,255.0,317.0,354.0
+Tamil Nadu,KRISHNAGIRI,tamil nadu,krishnagiri,12.5188835,78.2206536,,,,
+Tamil Nadu,MADURAI,tamil nadu,madurai,9.9261153,78.1140983,,,,
+Tamil Nadu,ERODE,tamil nadu,erode,11.3692044,77.67662686841793,7.0,257.0,302.0,361.0
+Tamil Nadu,NAMAKKAL,tamil nadu,namakkal,11.2191319,78.23739801779963,7.0,273.0,312.0,396.0
+Tamil Nadu,NAGAPATTINAM,tamil nadu,nagapattinam,10.8056276,79.824659783024,6.9,348.0,331.0,327.0
+Tamil Nadu,PERAMBALUR,tamil nadu,perambalur,11.2287716,78.81825554962782,7.1,287.0,351.0,365.0
+Tamil Nadu,PUDUKKOTTAI,tamil nadu,pudukkottai,10.5,78.833333,7.5,279.0,335.0,378.0
+Tamil Nadu,RAMANATHAPURAM,tamil nadu,ramanathapuram,9.3895523,78.85907071521498,7.2,344.0,334.0,326.0
+Tamil Nadu,SIVAGANGA,tamil nadu,sivaganga,9.851231,78.53047154820716,7.1,303.0,288.0,385.0
+Tamil Nadu,THANJAVUR,tamil nadu,thanjavur,10.7860267,79.1381497,7.4,299.0,349.0,355.0
+Tamil Nadu,SALEM,tamil nadu,salem,11.6612012,78.1602498,,,,
+Tamil Nadu,THENI,tamil nadu,theni,9.969664300000002,77.47420048524822,6.8,291.0,329.0,418.0
+Tamil Nadu,THIRUVALLUR,tamil nadu,thiruvallur,13.13014755,79.92435386254967,7.0,298.0,325.0,374.0
+Tamil Nadu,THIRUVARUR,tamil nadu,thiruvarur,10.73618605,79.63318659437627,6.7,317.0,302.0,346.0
+Tamil Nadu,TIRUCHIRAPPALLI,tamil nadu,tiruchirappalli,10.804973,78.6870296,,,,
+Tamil Nadu,TIRUNELVELI,tamil nadu,tirunelveli,8.8082342,77.8114843,7.0,266.0,329.0,388.0
+Tamil Nadu,VELLORE,tamil nadu,vellore,12.7948109,79.0006410968549,6.1,305.0,310.0,386.0
+Tamil Nadu,VIRUDHUNAGAR,tamil nadu,virudhunagar,9.5208936,77.8784563961865,7.5,279.0,347.0,389.0
+Tamil Nadu,TIRUVANNAMALAI,tamil nadu,tiruvannamalai,12.22721295,79.07015554906167,,,,
+Uttar Pradesh,AGRA,uttar pradesh,agra,27.1752554,78.0098161,,,,
+Tripura,DHALAI,tripura,dhalai,23.8253158,91.9732226716333,5.4,359.0,268.0,346.0
+Uttar Pradesh,ALIGARH,uttar pradesh,aligarh,27.87698975,78.13729027600994,8.5,207.0,209.0,496.0
+Uttar Pradesh,AMROHA,uttar pradesh,amroha,28.9233969,78.48831693262684,6.9,257.0,233.0,394.0
+Uttar Pradesh,AURAIYA,uttar pradesh,auraiya,26.65573395,79.51504701181831,7.5,236.0,235.0,423.0
+Uttar Pradesh,AZAMGARH,uttar pradesh,azamgarh,26.02269675,83.02887343114848,7.6,205.0,285.0,270.0
+Uttar Pradesh,BAHRAICH,uttar pradesh,bahraich,27.7336958,81.47732127661058,6.8,252.0,230.0,374.0
+Uttar Pradesh,BALRAMPUR,uttar pradesh,balrampur,27.4504805,82.39541774073132,7.1,228.0,201.0,357.0
+Uttar Pradesh,BANDA,uttar pradesh,banda,25.5008211,80.499762,7.2,207.0,239.0,359.0
+Uttar Pradesh,BARABANKI,uttar pradesh,barabanki,26.93823105,81.38609761204991,7.1,236.0,262.0,362.0
+Uttar Pradesh,BAREILLY,uttar pradesh,bareilly,28.457876,79.40557093743058,7.0,275.0,245.0,383.0
+Uttar Pradesh,BALLIA,uttar pradesh,ballia,25.87793255,84.11995931460379,7.3,206.0,262.0,297.0
+Uttar Pradesh,BIJNOR,uttar pradesh,bijnor,29.40604895,78.48087839917878,6.7,320.0,254.0,405.0
+Uttar Pradesh,BASTI,uttar pradesh,basti,27.25,83.0,7.0,224.0,285.0,296.0
+Uttar Pradesh,BULANDSHAHR,uttar pradesh,bulandshahr,28.38886085,77.97479772598118,8.4,222.0,276.0,385.0
+Uttar Pradesh,BUDAUN,uttar pradesh,budaun,28.06831165,79.04607312079293,7.6,243.0,182.0,394.0
+Uttar Pradesh,CHANDAULI,uttar pradesh,chandauli,25.1265777,83.2496557733391,7.5,222.0,334.0,260.0
+Uttar Pradesh,CHITRAKOOT,uttar pradesh,chitrakoot,25.2195207,81.102282425,7.2,200.0,237.0,412.0
+Uttar Pradesh,DEORIA,uttar pradesh,deoria,26.42384715,83.76273169028727,7.0,230.0,250.0,316.0
+Uttar Pradesh,ETAH,uttar pradesh,etah,27.5541146,78.60078640304634,8.9,212.0,220.0,471.0
+Uttar Pradesh,ETAWAH,uttar pradesh,etawah,26.718324350000003,79.09025375025163,8.6,222.0,218.0,401.0
+Uttar Pradesh,FARRUKHABAD,uttar pradesh,farrukhabad,27.43719385,79.48912946503123,8.0,243.0,188.0,401.0
+Uttar Pradesh,FATEHPUR,uttar pradesh,fatehpur,25.8435395,80.91800397088501,7.2,225.0,174.0,281.0
+Uttar Pradesh,FIROZABAD,uttar pradesh,firozabad,27.17736635,78.38991197951182,,,,
+Uttar Pradesh,GHAZIPUR,uttar pradesh,ghazipur,25.603508400000003,83.50745404887138,7.0,227.0,296.0,275.0
+Uttar Pradesh,GONDA,uttar pradesh,gonda,27.1096669,81.9183291218813,7.1,257.0,253.0,342.0
+Uttar Pradesh,HAMIRPUR,uttar pradesh,hamirpur,25.75,80.0,7.5,200.0,275.0,375.0
+Uttar Pradesh,HARDOI,uttar pradesh,hardoi,27.33857665,80.0975264641719,7.4,246.0,243.0,327.0
+Uttar Pradesh,GORAKHPUR,uttar pradesh,gorakhpur,26.67132865,83.36458284327038,7.3,220.0,265.0,306.0
+Uttar Pradesh,JALAUN,uttar pradesh,jalaun,26.105546,79.42765264782076,7.6,188.0,202.0,393.0
+Uttar Pradesh,JAUNPUR,uttar pradesh,jaunpur,25.7955927,82.48834097504385,7.3,202.0,279.0,301.0
+Uttar Pradesh,JHANSI,uttar pradesh,jhansi,25.53103115,78.65268901605349,7.4,198.0,230.0,436.0
+Uttar Pradesh,KAUSHAMBI,uttar pradesh,kaushambi,25.53609455,81.44672838764605,7.2,204.0,197.0,360.0
+Uttar Pradesh,LALITPUR,uttar pradesh,lalitpur,24.70038485,78.51866758648349,7.5,182.0,261.0,318.0
+Uttar Pradesh,LUCKNOW,uttar pradesh,lucknow,26.8381,80.9346001,,,,
+Uttar Pradesh,MAHARAJGANJ,uttar pradesh,maharajganj,27.09254225,83.56696261338257,6.8,246.0,277.0,314.0
+Uttar Pradesh,MAHOBA,uttar pradesh,mahoba,25.36176885,79.70499475331877,,,,
+Uttar Pradesh,MAINPURI,uttar pradesh,mainpuri,27.2098219,79.04813700847944,9.0,223.0,201.0,485.0
+Uttar Pradesh,MAU,uttar pradesh,mau,26.0376878,83.49793418499047,,,,
+Uttar Pradesh,MIRZAPUR,uttar pradesh,mirzapur,24.9356347,82.64770129811649,7.3,194.0,366.0,316.0
+Uttar Pradesh,KANNAUJ,uttar pradesh,kannauj,26.9996974,79.68861212775874,7.6,234.0,234.0,423.0
+Uttar Pradesh,MORADABAD,uttar pradesh,moradabad,28.8638424,78.80577833091104,7.1,281.0,256.0,363.0
+Uttar Pradesh,PILIBHIT,uttar pradesh,pilibhit,28.49520765,80.10754080018077,6.9,274.0,243.0,383.0
+Uttar Pradesh,PRATAPGARH,uttar pradesh,pratapgarh,25.75,81.75,7.2,200.0,215.0,328.0
+Uttar Pradesh,RAMPUR,uttar pradesh,rampur,28.79406825,79.1859304458554,7.0,255.0,230.0,354.0
+Uttar Pradesh,SAHARANPUR,uttar pradesh,saharanpur,29.9880774,77.5081299470512,6.8,308.0,239.0,401.0
+Uttar Pradesh,MUZAFFARNAGAR,uttar pradesh,muzaffarnagar,29.44800635,77.74068502568672,7.3,252.0,240.0,384.0
+Uttar Pradesh,SHAHJAHANPUR,uttar pradesh,shahjahanpur,27.91263315,79.74656294869826,7.2,280.0,181.0,384.0
+Uttar Pradesh,SITAPUR,uttar pradesh,sitapur,27.5046392,80.82946583420815,7.0,208.0,252.0,390.0
+Uttar Pradesh,SONBHADRA,uttar pradesh,sonbhadra,24.38657525,83.07863061278505,7.4,221.0,373.0,202.0
+Uttar Pradesh,SULTANPUR,uttar pradesh,sultanpur,26.24251085,82.29616931685918,7.5,203.0,281.0,338.0
+Uttar Pradesh,UNNAO,uttar pradesh,unnao,26.57550365,80.61376177782856,7.4,218.0,277.0,352.0
+Uttar Pradesh,BAGHPAT,uttar pradesh,baghpat,28.97240405,77.33315284938224,7.8,202.0,228.0,401.0
+Uttar Pradesh,GHAZIABAD,uttar pradesh,ghaziabad,28.711241,77.4445372,8.1,198.0,200.0,452.0
+Uttar Pradesh,VARANASI,uttar pradesh,varanasi,25.3356491,83.0076292,,,,
+Uttar Pradesh,HATHRAS,uttar pradesh,hathras,27.57324325,78.11173866751716,8.6,208.0,248.0,466.0
+Uttar Pradesh,MATHURA,uttar pradesh,mathura,27.633333,77.583333,7.8,189.0,257.0,424.0
+Uttar Pradesh,MEERUT,uttar pradesh,meerut,28.916667,77.683333,7.5,231.0,200.0,395.0
+Uttarakhand,BAGESHWAR,uttarakhand,bageshwar,30.0086722,79.9302967950447,6.1,451.0,213.0,343.0
+Uttarakhand,ALMORA,uttarakhand,almora,29.703095,79.43317023326716,6.1,373.0,221.0,315.0
+Uttarakhand,CHAMPAWAT,uttarakhand,champawat,29.23631315,80.10172076512075,6.0,396.0,244.0,309.0
+Uttarakhand,DEHRADUN,uttarakhand,dehradun,30.3255646,78.0436813,,,,
+Uttarakhand,HARIDWAR,uttarakhand,haridwar,29.9384473,78.1452985,,,,
+Uttarakhand,CHAMOLI,uttarakhand,chamoli,30.4996323,79.61879245944404,5.9,464.0,246.0,375.0
+Uttarakhand,NAINITAL,uttarakhand,nainital,29.2031392,79.4176945,6.2,345.0,213.0,348.0
+Uttarakhand,PITHORAGARH,uttarakhand,pithoragarh,30.12666775,80.48338013734374,,,,
+West Bengal,BANKURA,west bengal,bankura,23.13195425,87.20739720367507,6.1,240.0,235.0,518.0
+West Bengal,BIRBHUM,west bengal,birbhum,24.0,87.583333,6.1,292.0,246.0,369.0
+West Bengal,DARJEELING,west bengal,darjeeling,26.8349002,88.30714958252707,5.3,376.0,251.0,384.0
+West Bengal,HOOGHLY,west bengal,hooghly,22.9052114,88.3760639,,,,
+West Bengal,HOWRAH,west bengal,howrah,22.5882216,88.323139,,,,
+West Bengal,JALPAIGURI,west bengal,jalpaiguri,26.62648365,88.73407701468993,5.8,348.0,254.0,352.0
+West Bengal,MURSHIDABAD,west bengal,murshidabad,24.1745993,88.2721335,,,,
+West Bengal,NADIA,west bengal,nadia,23.48454125,88.55676307470536,6.7,306.0,385.0,132.0
+Arunachal Pradesh,ANJAW,arunachal pradesh,anjaw,28.1114301,96.82699963398372,6.1,595.0,225.0,440.0
+West Bengal,PURULIA,west bengal,purulia,23.29614645,86.34210770023,6.5,241.0,333.0,301.0
+Assam,BAKSA,assam,baksa,26.62781825,91.46148578057333,5.3,293.0,286.0,377.0
+Assam,CHIRANG,assam,chirang,26.6464231,90.62415698729876,5.4,322.0,289.0,426.0
+Chhattisgarh,BIJAPUR,chhattisgarh,bijapur,18.76904135,80.74151192966231,5.9,254.0,313.0,416.0
+Chhattisgarh,NARAYANPUR,chhattisgarh,narayanpur,26.96392335,93.8255857358558,5.6,363.0,258.0,438.0
+Mizoram,LAWNGTLAI,mizoram,lawngtlai,22.34596495,92.8119536068969,5.5,405.0,251.0,381.0
+Assam,UDALGURI,assam,udalguri,26.776480300000003,92.10537533897156,5.5,299.0,264.0,410.0
+Mizoram,SERCHHIP,mizoram,serchhip,23.3858923,92.930598908176,5.4,420.0,311.0,281.0
+Gujarat,TAPI,gujarat,tapi,21.1787195,75.44245,,,,
+Haryana,PALWAL,haryana,palwal,28.12502575,77.35831300773046,8.5,190.0,237.0,471.0
+Jammu and Kashmir,SAMBA,jammu and kashmir,samba,32.57591175,75.12034455530063,7.2,323.0,222.0,362.0
+Jammu and Kashmir,BANDIPORA,jammu and kashmir,bandipora,34.4563234,75.18344578242946,6.4,444.0,192.0,370.0
+Jammu and Kashmir,REASI,jammu and kashmir,reasi,33.069103150000004,74.8378698208889,6.1,359.0,219.0,404.0
+Jammu and Kashmir,KISHTWAR,jammu and kashmir,kishtwar,33.2761171,75.8169238781403,6.2,479.0,200.0,353.0
+Jammu and Kashmir,KULGAM,jammu and kashmir,kulgam,33.669800550000005,75.01480232217389,6.2,407.0,279.0,249.0
+Jammu and Kashmir,RAMBAN,jammu and kashmir,ramban,33.211637100000004,75.20509890752818,6.1,462.0,230.0,367.0
+Jharkhand,KHUNTI,jharkhand,khunti,23.10018105,85.3454593617985,6.5,277.0,327.0,320.0
+Jammu and Kashmir,GANDERBAL,jammu and kashmir,ganderbal,34.193425500000004,74.83434976826678,6.5,460.0,240.0,189.0
+Jharkhand,RAMGARH,jharkhand,ramgarh,23.59877595,85.53691564663127,6.5,266.0,372.0,260.0
+Karnataka,RAMANAGARA,karnataka,ramanagara,15.422047,74.4900863,6.4,299.0,287.0,424.0
+Madhya Pradesh,SINGRAULI,madhya pradesh,singrauli,24.1974432,82.6661453,,,,
+Madhya Pradesh,ALIRAJPUR,madhya pradesh,alirajpur,22.28593955,74.35468608752092,7.4,183.0,376.0,330.0
+Nagaland,KIPHIRE,nagaland,kiphire,25.81551155,94.84166400470303,5.3,364.0,272.0,317.0
+Nagaland,LONGLENG,nagaland,longleng,26.49031725,94.77214247303138,5.2,434.0,294.0,368.0
+Nagaland,PEREN,nagaland,peren,25.47907705,93.72563659313208,5.1,491.0,329.0,305.0
+Punjab,BARNALA,punjab,barnala,30.3704685,75.504017418548,8.0,164.0,244.0,422.0
+Rajasthan,PRATAPGARH,rajasthan,pratapgarh,25.75,81.75,7.2,200.0,215.0,328.0
+Tamil Nadu,ARIYALUR,tamil nadu,ariyalur,11.07603595,79.11745538182738,7.3,294.0,357.0,357.0
+Tamil Nadu,TIRUPPUR,tamil nadu,tiruppur,10.78322705,77.52604780096844,7.1,231.0,291.0,445.0
+Uttar Pradesh,KASGANJ,uttar pradesh,kasganj,27.88384605,78.63489003747873,8.8,220.0,191.0,410.0
+Chhattisgarh,KONDAGAON,chhattisgarh,kondagaon,19.5885769,81.6628742,,,,
+Chhattisgarh,BALOD,chhattisgarh,balod,20.73218365,81.14335738365043,6.5,201.0,355.0,327.0
+Chhattisgarh,SUKMA,chhattisgarh,sukma,18.26654225,81.29252341475065,5.9,299.0,284.0,400.0
+Chhattisgarh,BALRAMPUR,chhattisgarh,balrampur,27.4504805,82.39541774073132,7.1,228.0,201.0,357.0
+Chhattisgarh,MUNGELI,chhattisgarh,mungeli,22.0661098,81.6874282,,,,
+Karnataka,YADGIR,karnataka,yadgir,16.7689044,77.1380381,,,,
+Chhattisgarh,SURAJPUR,chhattisgarh,surajpur,23.35151515,82.97290272665015,7.4,220.0,412.0,147.0
+Maharashtra,PALGHAR,maharashtra,palghar,19.68086385,72.82537342511341,6.0,316.0,346.0,351.0
+Punjab,PATHANKOT,punjab,pathankot,32.301710400000005,75.65864246622084,6.7,317.0,241.0,376.0
+Punjab,FAZILKA,punjab,fazilka,30.3360996,74.11794319222481,7.9,165.0,227.0,495.0
+Tripura,GOMATI,tripura,gomati,23.4613369,91.60718003817723,5.5,311.0,274.0,363.0
+Tripura,KHOWAI,tripura,khowai,24.04673835,91.62320953646798,5.5,311.0,305.0,340.0
+Uttar Pradesh,AMETHI,uttar pradesh,amethi,26.34738315,81.6238783207884,7.4,226.0,281.0,316.0
+Uttar Pradesh,SAMBHAL,uttar pradesh,sambhal,28.61875255,78.55087405404804,7.3,234.0,231.0,442.0
+Uttar Pradesh,SHAMLI,uttar pradesh,shamli,29.5008816,77.34838258540861,7.4,230.0,214.0,409.0
+Uttar Pradesh,HAPUR,uttar pradesh,hapur,28.7406125,77.83542556519009,7.4,242.0,201.0,410.0
+Arunachal Pradesh,LONGDING,arunachal pradesh,longding,26.879454600000003,95.3155652456941,5.3,450.0,292.0,412.0
+Arunachal Pradesh,NAMSAI,arunachal pradesh,namsai,27.71403055,96.01597093953018,5.0,415.0,320.0,388.0
+Arunachal Pradesh,SIANG,arunachal pradesh,siang,28.477492,94.81655728795752,5.3,392.0,296.0,374.0
+Gujarat,BOTAD,gujarat,botad,22.1686,71.6685,,,,
+Gujarat,ARAVALLI,gujarat,aravalli,16.6299629,81.6057455,6.8,302.0,305.0,356.0
+Gujarat,MAHISAGAR,gujarat,mahisagar,23.1916967,73.6626352964019,7.3,183.0,217.0,355.0
+Gujarat,MORBI,gujarat,morbi,22.8176662,70.8345928,,,,
+Telangana,ADILABAD,telangana,adilabad,19.5,78.5,7.0,203.0,390.0,260.0
+Telangana,KHAMMAM,telangana,khammam,17.5,80.333333,6.7,236.0,297.0,406.0
+Telangana,KARIMNAGAR,telangana,karimnagar,18.4346438,79.1322648,,,,
+Telangana,MEDAK,telangana,medak,17.9375095,78.21174498510584,7.1,214.0,326.0,416.0
+Telangana,NIZAMABAD,telangana,nizamabad,26.055317950000003,82.99313867937335,7.6,209.0,261.0,292.0
+Telangana,WARANGAL,telangana,warangal,18.02625695,79.46444493996634,7.0,192.0,321.0,395.0
+West Bengal,ALIPURDUAR,west bengal,alipurduar,26.4851573,89.5246926,,,,
+Telangana,NALGONDA,telangana,nalgonda,16.8579636,79.21749353315548,6.9,218.0,316.0,371.0
+Tamil Nadu,CHENNAI,tamil nadu,chennai,13.0801721,80.2838331,,,,
+Arunachal Pradesh,KAMLE,arunachal pradesh,kamle,27.7312325,94.0964663257624,5.1,443.0,282.0,360.0
+Telangana,BHADRADRI,telangana,bhadradri,17.71534525,80.57149761778712,6.6,234.0,246.0,436.0
+Telangana,JAYASHANKAR,telangana,jayashankar,18.5159872,79.96939659792528,6.4,225.0,314.0,349.0
+Telangana,MANCHERIAL,telangana,mancherial,18.8761795,79.4449696,,,,
+Telangana,MULUGU,telangana,mulugu,18.1932372,79.9413676,6.9,231.0,269.0,367.0
+Telangana,KAMAREDDY,telangana,kamareddy,18.316551,78.05393808043348,7.3,215.0,283.0,453.0
+Telangana,SANGAREDDY,telangana,sangareddy,17.86859205,77.8228199507381,,,,
+Telangana,NIRMAL,telangana,nirmal,19.091520950000003,78.39660898429065,7.1,196.0,373.0,277.0
+Telangana,PEDDAPALLI,telangana,peddapalli,18.62065305,79.49501710882896,7.0,252.0,362.0,305.0
+Telangana,RAJANNA,telangana,rajanna,18.452116,78.76455837158737,7.1,190.0,370.0,308.0
+Telangana,SIDDIPET,telangana,siddipet,18.005585099999998,78.89611304969961,7.1,209.0,356.0,381.0
+Telangana,YADADRI,telangana,yadadri,17.42819665,79.09049097612105,7.0,189.0,360.0,393.0
+Telangana,VIKARABAD,telangana,vikarabad,17.2702855,77.74529700637382,7.0,193.0,337.0,376.0
+Telangana,JOGULAMBA,telangana,jogulamba,16.0999202,77.73415835077523,7.0,184.0,347.0,346.0
+Telangana,MAHABUBABAD,telangana,mahabubabad,17.7138983,80.04134252767227,6.2,316.0,290.0,416.0
+Telangana,NAGARKURNOOL,telangana,nagarkurnool,16.415762649999998,78.68304333132829,6.9,185.0,308.0,366.0
+Telangana,SURYAPET,telangana,suryapet,17.08001385,79.7925329742427,6.9,210.0,297.0,393.0
+Telangana,WANAPARTHY,telangana,wanaparthy,16.285294399999998,77.98644727021286,6.9,190.0,303.0,405.0
+Telangana,MEDCHAL,telangana,medchal,17.53498345,78.52463873502381,6.3,189.0,261.0,582.0
+West Bengal,JHARGRAM,west bengal,jhargram,22.3770636,87.04867177362203,6.1,255.0,285.0,403.0
+West Bengal,KALIMPONG,west bengal,kalimpong,27.07169,88.4729,5.9,372.0,261.0,369.0
+Assam,BISWANATH,assam,biswanath,26.7773957,93.25694367444687,5.2,335.0,300.0,363.0
+Assam,HOJAI,assam,hojai,26.009390850000003,92.84879014262606,,,,
+Assam,MAJULI,assam,majuli,27.02195285,94.32742302965544,5.5,368.0,292.0,434.0
+Karnataka,BAGALKOTE,karnataka,bagalkote,16.28998085,75.58255865030114,7.5,194.0,232.0,559.0
+Assam,CHARAIDEO,assam,charaideo,27.06971635,95.0642629838966,5.5,370.0,249.0,438.0
+Karnataka,BALLARI,karnataka,ballari,15.2485413,76.8323648,7.0,200.0,305.0,433.0
+Karnataka,BELAGAVI,karnataka,belagavi,15.8572666,74.5069343,6.2,274.0,322.0,432.0
+Karnataka,CHAMARAJANAGARA,karnataka,chamarajanagara,11.9238058,76.9393558,,,,
+Karnataka,CHIKKABALLAPURA,karnataka,chikkaballapura,13.4358702,77.7312434,,,,
+Karnataka,CHIKKAMAGALURU,karnataka,chikkamagaluru,13.5,75.5,5.6,330.0,308.0,405.0
+Karnataka,MYSURU,karnataka,mysuru,12.3051828,76.6553609,,,,
+Karnataka,SHIVAMOGGA,karnataka,shivamogga,13.9311723,75.569737,,,,
+Karnataka,TUMAKURU,karnataka,tumakuru,13.3400771,77.1006208,,,,
+Karnataka,KALABURAGI,karnataka,kalaburagi,17.166667,77.083333,7.2,186.0,377.0,372.0
+Karnataka,VIJAYAPURA,karnataka,vijayapura,16.666667,75.916667,7.5,208.0,302.0,421.0
+Madhya Pradesh,NIWARI,madhya pradesh,niwari,25.3124704,78.66785016924982,7.4,180.0,225.0,511.0
+Tamil Nadu,CHENGALPATTU,tamil nadu,chengalpattu,12.76657415,79.99931906821485,6.6,289.0,324.0,380.0
+Tamil Nadu,KALLAKURICHI,tamil nadu,kallakurichi,11.79468465,79.03882106200822,7.2,276.0,342.0,351.0
+Tamil Nadu,RANIPET,tamil nadu,ranipet,12.9272641,79.3330076,,,,
+Tamil Nadu,TENKASI,tamil nadu,tenkasi,9.09407535,77.47583689833286,6.6,333.0,319.0,417.0
+Tamil Nadu,TIRUPATHUR,tamil nadu,tirupathur,12.4533064,78.55290857022919,6.8,263.0,284.0,387.0
+Maharashtra,MUMBAI,maharashtra,mumbai,19.13095765,72.88593095460952,,,,
+Arunachal Pradesh,DIBANG VALLEY,arunachal pradesh,dibang valley,28.8291044,95.9554096,5.5,363.0,206.0,490.0
+Arunachal Pradesh,EAST KAMENG,arunachal pradesh,east kameng,27.557781,93.0753012,5.1,388.0,353.0,271.0
+Arunachal Pradesh,EAST SIANG,arunachal pradesh,east siang,28.0742219,95.4178149,5.4,374.0,310.0,430.0
+Arunachal Pradesh,KURUNG KUMEY,arunachal pradesh,kurung kumey,27.9863677,93.1578347,5.5,334.0,305.0,301.0
+Arunachal Pradesh,LOWER DIBANG VALLEY,arunachal pradesh,lower dibang valley,28.2149563,95.878774,5.2,453.0,329.0,358.0
+Arunachal Pradesh,LOWER SUBANSIRI,arunachal pradesh,lower subansiri,27.6059753,93.8669707,5.3,400.0,320.0,353.0
+Arunachal Pradesh,PAPUM PARE,arunachal pradesh,papum pare,27.2863667,93.6187716,5.2,396.0,316.0,307.0
+Arunachal Pradesh,UPPER SIANG,arunachal pradesh,upper siang,28.7312046,95.0377315,5.5,346.0,212.0,425.0
+Arunachal Pradesh,UPPER SUBANSIRI,arunachal pradesh,upper subansiri,28.2596054,94.0938106,5.2,374.0,299.0,336.0
+Arunachal Pradesh,WEST KAMENG,arunachal pradesh,west kameng,27.2986936,92.4741211,5.3,369.0,364.0,260.0
+Arunachal Pradesh,WEST SIANG,arunachal pradesh,west siang,28.1970922,94.48407,5.4,382.0,287.0,353.0
+Assam,KARBI ANGLONG,assam,karbi anglong,26.0712781,93.4552969,5.3,427.0,357.0,318.0
+Assam,DIMA HASAO,assam,dima hasao,25.4003625,93.0752292,5.2,382.0,314.0,309.0
+Assam,MARIGAON,assam,marigaon,26.290712,92.2922184,5.6,273.0,274.0,357.0
+Bihar,KAIMUR (BHABUA),bihar,kaimur (bhabua),25.0398678,83.6085775,,,,
+Bihar,PASHCHIM CHAMPARAN,bihar,pashchim champaran,27.0,84.5,6.7,278.0,260.0,336.0
+Bihar,PURBI CHAMPARAN,bihar,purbi champaran,26.6465969,84.9091552,6.9,235.0,237.0,285.0
+Chhattisgarh,DANTEWADA,chhattisgarh,dantewada,18.8640648,81.3833947,6.0,258.0,281.0,380.0
+Chhattisgarh,JANJGIR-CHAMPA,chhattisgarh,janjgir-champa,21.986403,82.5536606,7.3,245.0,408.0,191.0
+Chhattisgarh,KABIRDHAM,chhattisgarh,kabirdham,22.1150085,81.2446944,7.3,202.0,378.0,191.0
+Chhattisgarh,KANKER,chhattisgarh,kanker,20.0915,80.677242,6.6,218.0,375.0,292.0
+Dadra and Nagar Haveli,DADRA AND NAGAR HAVELI,dadra and nagar haveli,dadra and nagar haveli,20.233792,73.0495173,6.7,262.0,405.0,335.0
+Daman and Diu,Daman and Diu,daman and diu,daman and diu,20.7182902,70.9853917,,,,
+Delhi,Delhi,delhi,delhi,28.6223066,77.2394313,,,,
+Goa,Goa,goa,goa,15.4578141,73.8466296,6.3,314.0,372.0,378.0
+Gujarat,BANAS KANTHA,gujarat,banas kantha,24.25,72.5,7.4,177.0,208.0,422.0
+Gujarat,DOHAD,gujarat,dohad,22.3850051,71.745261,7.3,183.0,332.0,383.0
+Gujarat,KACHCHH,gujarat,kachchh,23.1138171,69.588651,6.9,169.0,276.0,481.0
+Gujarat,MAHESANA,gujarat,mahesana,23.5705467,72.4568752,7.3,192.0,244.0,388.0
+Gujarat,PANCH MAHALS,gujarat,panch mahals,23.0,74.0,7.0,176.0,292.0,394.0
+Gujarat,SABAR KANTHA,gujarat,sabar kantha,23.5,73.25,7.5,200.0,284.0,368.0
+Gujarat,AHMADABAD,gujarat,ahmadabad,23.416667,72.916667,7.4,202.0,278.0,340.0
+Haryana,GURGAON,haryana,gurgaon,28.4600912,77.0332843,,,,
+Himachal Pradesh,LAHUL AND SPITI,himachal pradesh,lahul and spiti,31.9292352,77.1828462,5.9,473.0,295.0,430.0
+Jammu and Kashmir,BADGAM,jammu and kashmir,badgam,34.0024323,74.793251,,,,
+Jammu and Kashmir,POONCH,jammu and kashmir,poonch,33.702939,74.2499015,6.3,441.0,293.0,349.0
+Jammu and Kashmir,RAJAURI,jammu and kashmir,rajauri,33.25,74.25,6.3,371.0,241.0,350.0
+Jammu and Kashmir,LEH LADAKH,jammu and kashmir,leh ladakh,33.6649297,75.1629584,6.2,387.0,257.0,259.0
+Chhattisgarh,KOREA,chhattisgarh,korea,23.2382999,82.3906588,,,,
+Jammu and Kashmir,KARGIL,jammu and kashmir,kargil,32.7045476,74.871206,,,,
+Jharkhand,EAST SINGHBUM,jharkhand,east singhbum,23.4559809,85.2557301,6.5,271.0,360.0,295.0
+Jharkhand,SAHEBGANJ,jharkhand,sahebganj,25.0320437,87.691764,6.2,325.0,203.0,472.0
+Jharkhand,SARAIKELA KHARSAWAN,jharkhand,saraikela kharsawan,22.7464225,85.9168929,6.3,275.0,373.0,311.0
+Jharkhand,WEST SINGHBHUM,jharkhand,west singhbhum,22.4282857,85.5317483,6.1,296.0,389.0,347.0
+Karnataka,BAGALKOT,karnataka,bagalkot,16.8084044,75.7175058,,,,
+Karnataka,BANGALORE RURAL,karnataka,bangalore rural,13.0010872,77.3361225,6.5,242.0,222.0,554.0
+Karnataka,BELGAUM,karnataka,belgaum,15.8751144,74.5295354,6.3,262.0,300.0,443.0
+Karnataka,BELLARY,karnataka,bellary,15.1481913,76.9349293,,,,
+Karnataka,BENGALURU URBAN,karnataka,bengaluru urban,12.9461554,77.5503844,,,,
+Karnataka,BIJAPUR,karnataka,bijapur,16.814415,75.8933856,7.2,211.0,287.0,404.0
+Karnataka,CHAMARAJANAGAR,karnataka,chamarajanagar,11.9544201,77.1069086,6.4,331.0,292.0,435.0
+Karnataka,CHIKMAGALUR,karnataka,chikmagalur,13.3245255,75.7722995,,,,
+Karnataka,DAKSHIN KANNAD,karnataka,dakshin kannad,14.9562045,75.7896741,7.8,191.0,356.0,308.0
+Karnataka,DAVANGERE,karnataka,davangere,14.4612202,75.9182815,,,,
+Karnataka,GULBARGA,karnataka,gulbarga,17.166667,77.083333,7.2,186.0,377.0,372.0
+Karnataka,MYSORE,karnataka,mysore,12.3227206,76.6245615,,,,
+Karnataka,SHIMOGA,karnataka,shimoga,14.0556503,75.2380553,6.2,296.0,306.0,433.0
+Karnataka,TUMKUR,karnataka,tumkur,13.4999406,77.0002445,7.1,198.0,326.0,479.0
+Karnataka,UTTAR KANNAD,karnataka,uttar kannad,14.9562045,75.7896741,7.8,191.0,356.0,308.0
+Manipur,IMPHAL EAST,manipur,imphal east,24.8326698,94.0168859,5.5,356.0,293.0,318.0
+Manipur,IMPHAL WEST,manipur,imphal west,24.7590802,93.8617365,5.6,361.0,307.0,316.0
+Meghalaya,EAST GARO HILLS,meghalaya,east garo hills,25.6184946,90.6342162,5.0,403.0,279.0,376.0
+Meghalaya,SOUTH GARO HILLS,meghalaya,south garo hills,25.347969,90.5657773,5.1,393.0,265.0,401.0
+Meghalaya,WEST GARO HILLS,meghalaya,west garo hills,25.6065343,90.2038335,4.8,368.0,279.0,399.0
+Meghalaya,EAST KHASI HILLS,meghalaya,east khasi hills,25.4023736,91.8317178,5.1,470.0,326.0,336.0
+Meghalaya,RI BHOI,meghalaya,ri bhoi,25.8764026,91.8567574,5.1,388.0,297.0,412.0
+Meghalaya,EAST JAINTIA HILLS,meghalaya,east jaintia hills,25.2515761,92.4840501,4.9,415.0,332.0,382.0
+Odisha,ANUGUL,odisha,anugul,20.8444035,85.1137498,6.3,251.0,302.0,485.0
+Odisha,BALESHWAR,odisha,baleshwar,21.5197916,86.8790638,6.4,365.0,344.0,306.0
+Odisha,JAGATSINGHAPUR,odisha,jagatsinghapur,20.1801473,86.3414874,6.6,328.0,387.0,235.0
+Odisha,JAJAPUR,odisha,jajapur,20.9027962,86.1539076,6.3,293.0,398.0,281.0
+Odisha,NABARANGPUR,odisha,nabarangpur,19.2288319,82.5668344,6.2,244.0,296.0,406.0
+Meghalaya,WEST KHASI HILLS,meghalaya,west khasi hills,25.5814429,91.0851094,4.9,450.0,279.0,415.0
+Odisha,SONEPUR,odisha,sonepur,20.8431294,83.9063454,6.8,242.0,325.0,302.0
+Puducherry,PONDICHERRY,puducherry,pondicherry,12.032854,79.8584147,6.6,294.0,292.0,371.0
+Punjab,FIROZEPUR,punjab,firozepur,30.9293211,75.5004841,7.9,183.0,235.0,427.0
+Punjab,FATEHGARH SAHIB,punjab,fatehgarh sahib,30.6634042,76.3803,7.7,244.0,360.0,296.0
+Punjab,NAWANSHAHR,punjab,nawanshahr,31.126969,76.1598988,7.6,233.0,246.0,458.0
+Rajasthan,SAWAI MADHOPUR,rajasthan,sawai madhopur,26.2290186,76.3043561,7.4,189.0,265.0,480.0
+Sikkim,EAST DISTRICT,sikkim,east district,27.5858069,88.1101127,,,,
+Punjab,MUKTSAR,punjab,muktsar,30.4655896,74.5209526,7.8,162.0,232.0,475.0
+Sikkim,NORTH DISTRICT,sikkim,north district,27.666667,88.5,7.0,341.0,167.0,510.0
+Sikkim,SOUTH DISTRICT,sikkim,south district,27.333333,88.416667,5.3,435.0,232.0,386.0
+Sikkim,WEST DISTRICT,sikkim,west district,27.9820852,88.6848163,,,,
+Tamil Nadu,KANCHIPURAM,tamil nadu,kanchipuram,12.9647163,79.9839686,,,,
+Tamil Nadu,KANNIYAKUMARI,tamil nadu,kanniyakumari,8.3279814,77.3541173,5.6,392.0,353.0,382.0
+Tamil Nadu,VILLUPURAM,tamil nadu,villupuram,11.3972643,79.6956744,,,,
+Tamil Nadu,THE NILGIRIS,tamil nadu,the nilgiris,11.4,76.7,6.3,438.0,306.0,364.0
+Tamil Nadu,THOOTHUKUDI,tamil nadu,thoothukudi,8.8457035,77.9938178,7.7,273.0,330.0,425.0
+Tripura,NORTH TRIPURA,tripura,north tripura,24.0921476,92.2451214,5.3,325.0,294.0,355.0
+Tripura,SOUTH TRIPURA,tripura,south tripura,23.1708278,91.638817,5.4,303.0,320.0,325.0
+Tripura,WEST TRIPURA,tripura,west tripura,23.9153329,91.3879341,5.4,284.0,329.0,305.0
+Uttar Pradesh,ALLAHABAD,uttar pradesh,allahabad,25.4741716,81.8495397,,,,
+Uttar Pradesh,AMBEDKAR NAGAR,uttar pradesh,ambedkar nagar,26.4045941,82.6065154,7.6,214.0,212.0,258.0
+Uttar Pradesh,KANPUR DEHAT,uttar pradesh,kanpur dehat,26.4585639,79.8548052,7.4,199.0,199.0,376.0
+Uttar Pradesh,KANPUR NAGAR,uttar pradesh,kanpur nagar,26.4410107,80.2652803,,,,
+Uttar Pradesh,KHERI,uttar pradesh,kheri,28.116667,80.716667,6.9,277.0,253.0,375.0
+Uttar Pradesh,KUSHI NAGAR,uttar pradesh,kushi nagar,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,RAE BARELI,uttar pradesh,rae bareli,26.25,81.25,7.4,198.0,252.0,353.0
+Uttar Pradesh,SANT KABEER NAGAR,uttar pradesh,sant kabeer nagar,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,SIDDHARTH NAGAR,uttar pradesh,siddharth nagar,27.2752892,83.0675485,7.1,241.0,260.0,302.0
+Uttar Pradesh,SHRAVASTI,uttar pradesh,shravasti,27.5083429,82.0263569,,,,
+Uttar Pradesh,FAIZABAD,uttar pradesh,faizabad,26.75,82.0,7.2,234.0,262.0,317.0
+Uttar Pradesh,GAUTAM BUDDHA NAGAR,uttar pradesh,gautam buddha nagar,28.368716,77.5970121,8.5,218.0,266.0,410.0
+Uttar Pradesh,SANT RAVIDAS NAGAR,uttar pradesh,sant ravidas nagar,25.3574077,82.5002953,7.3,203.0,272.0,313.0
+Uttarakhand,PAURI GARHWAL,uttarakhand,pauri garhwal,29.8473168,78.7070479,6.1,405.0,234.0,359.0
+Uttarakhand,RUDRA PRAYAG,uttarakhand,rudra prayag,30.0417376,79.089691,5.8,545.0,248.0,384.0
+Uttarakhand,TEHRI GARHWAL,uttarakhand,tehri garhwal,30.4658181,78.4837349,5.7,451.0,248.0,336.0
+Uttarakhand,UDAM SINGH NAGAR,uttarakhand,udam singh nagar,30.0417376,79.089691,5.8,545.0,248.0,384.0
+Uttarakhand,UTTAR KASHI,uttarakhand,uttar kashi,30.0417376,79.089691,5.8,545.0,248.0,384.0
+West Bengal,24 PARAGANAS NORTH,west bengal,24 paraganas north,22.9964948,87.6855882,6.6,271.0,306.0,271.0
+West Bengal,24 PARAGANAS SOUTH,west bengal,24 paraganas south,22.9964948,87.6855882,6.6,271.0,306.0,271.0
+West Bengal,DINAJPUR DAKSHIN,west bengal,dinajpur dakshin,25.502348,88.7695362,6.3,340.0,355.0,244.0
+West Bengal,COOCHBEHAR,west bengal,coochbehar,26.340623,89.4812163,5.6,308.0,227.0,455.0
+West Bengal,MALDAH,west bengal,maldah,25.0977098,88.1261713,6.4,271.0,349.0,278.0
+West Bengal,DINAJPUR UTTAR,west bengal,dinajpur uttar,26.2579196,88.1842512,,,,
+West Bengal,MEDINIPUR WEST,west bengal,medinipur west,22.4258406,87.3192605,,,,
+West Bengal,MEDINIPUR EAST,west bengal,medinipur east,22.2864402,87.9181378,,,,
+West Bengal,PURBA BARDHAMAN,west bengal,purba bardhaman,23.388517,87.9068097,6.2,285.0,374.0,211.0
+Assam,KAMRUP METRO,assam,kamrup metro,26.1161783,91.7972485,,,,
+Goa,SOUTH GOA,goa,south goa,15.3376121,73.9937035,,,,
+Goa,NORTH GOA,goa,north goa,15.6038925,73.9967006,5.7,326.0,334.0,367.0
+Haryana,MEWAT,haryana,mewat,27.7939605,77.0120827,7.5,197.0,221.0,497.0
+Punjab,S,punjab,s,30.7178072,76.6985062,,,,
+Punjab,TARN TARAN,punjab,tarn taran,31.3212453,74.8416687,8.1,196.0,257.0,347.0
+Andaman and Nicobar Islands,Andaman and Nicobar Islands,andaman and nicobar islands,andaman and nicobar islands,11.6644385,92.7401576,5.4,391.0,295.0,418.0
+Jammu and Kashmir,SHOPIAN,jammu and kashmir,shopian,33.7207837,74.7714244,6.0,458.0,297.0,324.0
+Karnataka,CHIKBALLAPUR,karnataka,chikballapur,13.4274405,77.7321433,,,,
+Chhattisgarh,BALODA BAZAR,chhattisgarh,baloda bazar,21.5731848,82.2994821,7.4,188.0,347.0,219.0
+Delhi,DELHI_TOTAL,delhi,delhi_total,28.6138954,77.2090057,,,,
+Chhattisgarh,BEMETARA,chhattisgarh,bemetara,21.6783867,81.4412578,7.3,212.0,410.0,181.0
+Chhattisgarh,GARIYABAND,chhattisgarh,gariyaband,20.5267561,82.1917217,6.6,227.0,336.0,340.0
+Tripura,SEPAHIJALA,tripura,sepahijala,23.6658005,91.3200275,5.5,301.0,298.0,317.0
+Arunachal Pradesh,KRA DAADI,arunachal pradesh,kra daadi,27.9635418,93.7665654,5.2,398.0,292.0,311.0
+Daman and Diu,DAMAN,daman and diu,daman,20.416667,72.883333,,,,
+Gujarat,CHHOTAUDEPUR,gujarat,chhotaudepur,22.3850051,71.745261,7.3,183.0,332.0,383.0
+Tripura,UNAKOTI,tripura,unakoti,24.1909849,92.0460483,5.2,351.0,262.0,368.0
+Gujarat,GIR SOMNATH,gujarat,gir somnath,20.9298181,70.7627578,7.0,189.0,297.0,367.0
+Madhya Pradesh,AGAR MALWA,madhya pradesh,agar malwa,23.935092,76.1449595,7.3,170.0,294.0,307.0
+Meghalaya,NORTH GARO HILLS,meghalaya,north garo hills,25.8619841,90.7017705,4.8,384.0,272.0,389.0
+Meghalaya,SOUTH WEST GARO HILLS,meghalaya,south west garo hills,25.444631,89.9969655,5.2,343.0,288.0,387.0
+Meghalaya,SOUTH WEST KHASI HILLS,meghalaya,south west khasi hills,25.3307221,91.3217388,5.0,492.0,285.0,376.0
+Meghalaya,WEST JAINTIA HILLS,meghalaya,west jaintia hills,25.4425965,92.2988275,5.3,434.0,286.0,371.0
+Telangana,RANGAREDDI,telangana,rangareddi,17.8495919,79.1151663,7.0,210.0,355.0,388.0
+Gujarat,DEVBHUMI DWARKA,gujarat,devbhumi dwarka,22.2428993,68.9656446,,,,
+Telangana,MAHBUBNAGAR,telangana,mahbubnagar,16.5,78.25,6.9,209.0,317.0,360.0
+Haryana,CHARKI DADRI,haryana,charki dadri,29.0,76.0,7.7,185.0,211.0,472.0
+Arunachal Pradesh,LOWER SIANG,arunachal pradesh,lower siang,27.8006983,94.5650233,5.0,473.0,252.0,445.0
+Maharashtra,MUMBAI SUBURBAN,maharashtra,mumbai suburban,19.1309844,72.8894618,,,,
+Telangana,KOMARAM BHEEM ASIFABAD,telangana,komaram bheem asifabad,19.3614433,79.2946171,,,,
+Telangana,WARANGAL URBAN,telangana,warangal urban,18.0458479,79.6115471,6.9,219.0,331.0,370.0
+Telangana,JAGITIAL,telangana,jagitial,18.7908955,78.9118341,,,,
+Telangana,JANGOAN,telangana,jangoan,17.71981,79.159451,,,,
+Telangana,NARAYANAPET,telangana,narayanapet,18.7348038,78.2625961,7.1,221.0,344.0,328.0
+West Bengal,PASCHIM BARDHAMAN,west bengal,paschim bardhaman,23.6461884,87.1587969,,,,
+Arunachal Pradesh,LEPARADA,arunachal pradesh,leparada,28.0937702,94.5921326,5.0,420.0,275.0,430.0
+Arunachal Pradesh,SHI YOMI,arunachal pradesh,shi yomi,28.6851663,94.2367824,5.3,411.0,283.0,344.0
+Assam,WEST KARBI ANGLONG,assam,west karbi anglong,25.8529142,92.5875681,5.4,327.0,326.0,332.0
+Arunachal Pradesh,PAKKE KESSANG,arunachal pradesh,pakke kessang,27.1582856,93.1561502,5.2,383.0,315.0,266.0
+Chhattisgarh,GAURELLA-PENDRA-MARWAHI,chhattisgarh,gaurella-pendra-marwahi,22.7552845,81.9022405,7.2,255.0,388.0,209.0
+Karnataka,DAKSHINA KANNADA,karnataka,dakshina kannada,12.8226434,75.2265036,5.6,339.0,319.0,410.0
+Karnataka,UTTARA KANNADA,karnataka,uttara kannada,14.7253795,74.6403389,5.6,358.0,275.0,453.0
+Karnataka,YADAGIRI,karnataka,yadagiri,16.771864,77.2336609,7.0,188.0,344.0,371.0
+Punjab,SHAHID BHAGAT SINGH NAGAR,punjab,shahid bhagat singh nagar,30.9293211,75.5004841,7.9,183.0,235.0,427.0
+Tamil Nadu,TUTICORIN,tamil nadu,tuticorin,8.827387,78.1293551,7.1,290.0,324.0,349.0
+Telangana,HANUMAKONDA,telangana,hanumakonda,18.032699,79.4283969,6.9,205.0,337.0,400.0
+Telangana,MEDCHAL MALKAJGIRI,telangana,medchal malkajgiri,17.5349835,78.5246387,6.3,189.0,261.0,582.0
+Telangana,THE DADRA AND NAGAR HAVELI AND DAMAN AND DIU,telangana,the dadra and nagar haveli and daman and diu,17.8495919,79.1151663,7.0,210.0,355.0,388.0
+Telangana,DADRA AND NAGAR HAVELI,telangana,dadra and nagar haveli,17.8495919,79.1151663,7.0,210.0,355.0,388.0
+Andhra Pradesh,HYDERABAD,andhra pradesh,hyderabad,15.8142294,78.0268079,,,,
+Bihar,GARHWA,bihar,garhwa,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,GUMLA,bihar,gumla,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Telangana,DAMAN,telangana,daman,17.8495919,79.1151663,7.0,210.0,355.0,388.0
+Bihar,HAZARIBAGH,bihar,hazaribagh,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,LOHARDAGA,bihar,lohardaga,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,PAKUR,bihar,pakur,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,PALAMU,bihar,palamu,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,RANCHI,bihar,ranchi,25.324121,85.405331,7.4,213.0,249.0,285.0
+Bihar,SAHEBGANJ,bihar,sahebganj,26.2979358,84.9280071,7.0,229.0,263.0,312.0
+Bihar,KODERMA,bihar,koderma,24.531166,85.5948588,6.2,251.0,283.0,336.0
+Bihar,BOKARO,bihar,bokaro,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,GIRIDIH,bihar,giridih,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,GODDA,bihar,godda,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,WEST SINGHBHUM,bihar,west singhbhum,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,DEOGHAR,bihar,deoghar,24.649666,86.6829561,6.7,238.0,226.0,402.0
+Bihar,DHANBAD,bihar,dhanbad,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,DUMKA,bihar,dumka,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Bihar,EAST SINGHBUM,bihar,east singhbum,25.6440845,85.906508,7.0,225.0,289.0,304.0
+Madhya Pradesh,BASTAR,madhya pradesh,bastar,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,BILASPUR,madhya pradesh,bilaspur,23.4325932,80.5529517,7.2,227.0,392.0,195.0
+Madhya Pradesh,DANTEWADA,madhya pradesh,dantewada,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,DURG,madhya pradesh,durg,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,JANJGIR-CHAMPA,madhya pradesh,janjgir-champa,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,JASHPUR,madhya pradesh,jashpur,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,KANKER,madhya pradesh,kanker,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,KORBA,madhya pradesh,korba,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,KOREA,madhya pradesh,korea,22.7191593,75.8465275,,,,
+Bihar,CHATRA,bihar,chatra,26.4582702,85.9485934,6.7,238.0,246.0,331.0
+Madhya Pradesh,MAHASAMUND,madhya pradesh,mahasamund,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,RAIPUR,madhya pradesh,raipur,26.127082,78.0592845,7.5,189.0,248.0,444.0
+Madhya Pradesh,RAJNANDGAON,madhya pradesh,rajnandgaon,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,SURGUJA,madhya pradesh,surguja,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,KABIRDHAM,madhya pradesh,kabirdham,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Madhya Pradesh,DHAMTARI,madhya pradesh,dhamtari,23.8143419,77.5340719,7.5,169.0,356.0,320.0
+Uttar Pradesh,DEHRADUN,uttar pradesh,dehradun,28.6841412,77.4826944,7.6,200.0,169.0,423.0
+Uttar Pradesh,HARIDWAR,uttar pradesh,haridwar,29.5529594,78.1416903,7.0,322.0,270.0,396.0
+Uttar Pradesh,NAINITAL,uttar pradesh,nainital,28.391268,79.421352,,,,
+Uttar Pradesh,UDAM SINGH NAGAR,uttar pradesh,udam singh nagar,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,ALMORA,uttar pradesh,almora,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,CHAMOLI,uttar pradesh,chamoli,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,BAGESHWAR,uttar pradesh,bageshwar,29.9725912,77.5535442,,,,
+Uttar Pradesh,CHAMPAWAT,uttar pradesh,champawat,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,PAURI GARHWAL,uttar pradesh,pauri garhwal,29.7310124,78.5073042,,,,
+Uttar Pradesh,PITHORAGARH,uttar pradesh,pithoragarh,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,RUDRA PRAYAG,uttar pradesh,rudra prayag,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,TEHRI GARHWAL,uttar pradesh,tehri garhwal,27.1303344,80.859666,7.1,223.0,252.0,374.0
+Uttar Pradesh,UTTAR KASHI,uttar pradesh,uttar kashi,25.2939228,82.967806,,,,

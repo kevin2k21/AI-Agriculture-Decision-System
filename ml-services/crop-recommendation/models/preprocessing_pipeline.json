@@ -1,0 +1,25 @@
+{
+  "categorical_features": [
+    "State",
+    "District",
+    "Season",
+    "Crop"
+  ],
+  "crop_requirements_source": "data/crop-req.csv",
+  "engineered_features": {
+    "AreaLog": "log(Area + 1)",
+    "PHDistance": "0 inside [MinPH, MaxPH], else distance to nearest bound",
+    "RainDistance": "0 inside [MinRain, MaxRain], else distance to nearest bound",
+    "TempDistance": "0 inside [MinTemp, MaxTemp], else distance to nearest bound"
+  },
+  "leakage_columns_removed_from_X": [
+    "Yield",
+    "Production"
+  ],
+  "missing_duration_imputation": -1,
+  "non_inference_columns_removed_from_X": [
+    "Year",
+    "YearRaw"
+  ],
+  "target": "Suitable = 1 if Yield >= median Yield for the same Crop, else 0"
+}
