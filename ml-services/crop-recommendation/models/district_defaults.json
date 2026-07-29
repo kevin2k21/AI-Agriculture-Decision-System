@@ -1,0 +1,3978 @@
+{
+  "24 PARAGANAS NORTH": {
+    "Clay": 306.0,
+    "OrganicCarbon": 271.0,
+    "Sand": 271.0,
+    "SoilPH": 6.6,
+    "State": "West Bengal"
+  },
+  "24 PARAGANAS SOUTH": {
+    "Clay": 306.0,
+    "OrganicCarbon": 271.0,
+    "Sand": 271.0,
+    "SoilPH": 6.6,
+    "State": "West Bengal"
+  },
+  "ADILABAD": {
+    "Clay": 327.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 343.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "AGAR MALWA": {
+    "Clay": 294.0,
+    "OrganicCarbon": 170.0,
+    "Sand": 307.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "AHMADABAD": {
+    "Clay": 278.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 340.0,
+    "SoilPH": 7.4,
+    "State": "Gujarat"
+  },
+  "AHMEDNAGAR": {
+    "Clay": 409.0,
+    "OrganicCarbon": 231.0,
+    "Sand": 330.0,
+    "SoilPH": 7.1,
+    "State": "Maharashtra"
+  },
+  "AKOLA": {
+    "Clay": 455.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 273.0,
+    "SoilPH": 7.5,
+    "State": "Maharashtra"
+  },
+  "ALAPPUZHA": {
+    "Clay": 321.0,
+    "OrganicCarbon": 448.0,
+    "Sand": 281.0,
+    "SoilPH": 5.7,
+    "State": "Kerala"
+  },
+  "ALIGARH": {
+    "Clay": 209.0,
+    "OrganicCarbon": 207.0,
+    "Sand": 496.0,
+    "SoilPH": 8.5,
+    "State": "Uttar Pradesh"
+  },
+  "ALIRAJPUR": {
+    "Clay": 376.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 330.0,
+    "SoilPH": 7.4,
+    "State": "Madhya Pradesh"
+  },
+  "ALMORA": {
+    "Clay": 221.0,
+    "OrganicCarbon": 373.0,
+    "Sand": 315.0,
+    "SoilPH": 6.1,
+    "State": "Uttarakhand"
+  },
+  "ALWAR": {
+    "Clay": 237.0,
+    "OrganicCarbon": 178.0,
+    "Sand": 451.0,
+    "SoilPH": 7.6,
+    "State": "Rajasthan"
+  },
+  "AMBEDKAR NAGAR": {
+    "Clay": 212.0,
+    "OrganicCarbon": 214.0,
+    "Sand": 258.0,
+    "SoilPH": 7.6,
+    "State": "Uttar Pradesh"
+  },
+  "AMETHI": {
+    "Clay": 281.0,
+    "OrganicCarbon": 226.0,
+    "Sand": 316.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "AMRAVATI": {
+    "Clay": 447.0,
+    "OrganicCarbon": 200.0,
+    "Sand": 210.0,
+    "SoilPH": 7.5,
+    "State": "Maharashtra"
+  },
+  "AMRELI": {
+    "Clay": 353.0,
+    "OrganicCarbon": 215.0,
+    "Sand": 330.0,
+    "SoilPH": 6.9,
+    "State": "Gujarat"
+  },
+  "AMROHA": {
+    "Clay": 233.0,
+    "OrganicCarbon": 257.0,
+    "Sand": 394.0,
+    "SoilPH": 6.9,
+    "State": "Uttar Pradesh"
+  },
+  "ANANTAPUR": {
+    "Clay": 325.0,
+    "OrganicCarbon": 217.0,
+    "Sand": 449.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "ANANTNAG": {
+    "Clay": 257.0,
+    "OrganicCarbon": 403.0,
+    "Sand": 279.0,
+    "SoilPH": 6.3,
+    "State": "Jammu and Kashmir"
+  },
+  "ANJAW": {
+    "Clay": 225.0,
+    "OrganicCarbon": 595.0,
+    "Sand": 440.0,
+    "SoilPH": 6.1,
+    "State": "Arunachal Pradesh"
+  },
+  "ANUGUL": {
+    "Clay": 302.0,
+    "OrganicCarbon": 251.0,
+    "Sand": 485.0,
+    "SoilPH": 6.3,
+    "State": "Odisha"
+  },
+  "ANUPPUR": {
+    "Clay": 369.0,
+    "OrganicCarbon": 203.0,
+    "Sand": 231.0,
+    "SoilPH": 7.2,
+    "State": "Madhya Pradesh"
+  },
+  "ARARIA": {
+    "Clay": 211.0,
+    "OrganicCarbon": 265.0,
+    "Sand": 366.0,
+    "SoilPH": 6.4,
+    "State": "Bihar"
+  },
+  "ARAVALLI": {
+    "Clay": 305.0,
+    "OrganicCarbon": 302.0,
+    "Sand": 356.0,
+    "SoilPH": 6.8,
+    "State": "Gujarat"
+  },
+  "ARIYALUR": {
+    "Clay": 357.0,
+    "OrganicCarbon": 294.0,
+    "Sand": 357.0,
+    "SoilPH": 7.3,
+    "State": "Tamil Nadu"
+  },
+  "ARWAL": {
+    "Clay": 285.0,
+    "OrganicCarbon": 227.0,
+    "Sand": 259.0,
+    "SoilPH": 7.4,
+    "State": "Bihar"
+  },
+  "AURAIYA": {
+    "Clay": 235.0,
+    "OrganicCarbon": 236.0,
+    "Sand": 423.0,
+    "SoilPH": 7.5,
+    "State": "Uttar Pradesh"
+  },
+  "AZAMGARH": {
+    "Clay": 285.0,
+    "OrganicCarbon": 205.0,
+    "Sand": 270.0,
+    "SoilPH": 7.6,
+    "State": "Uttar Pradesh"
+  },
+  "Andaman and Nicobar Islands": {
+    "Clay": 295.0,
+    "OrganicCarbon": 391.0,
+    "Sand": 418.0,
+    "SoilPH": 5.4,
+    "State": "Andaman and Nicobar Islands"
+  },
+  "BAGALKOTE": {
+    "Clay": 232.0,
+    "OrganicCarbon": 194.0,
+    "Sand": 559.0,
+    "SoilPH": 7.5,
+    "State": "Karnataka"
+  },
+  "BAGESHWAR": {
+    "Clay": 213.0,
+    "OrganicCarbon": 451.0,
+    "Sand": 343.0,
+    "SoilPH": 6.1,
+    "State": "Uttarakhand"
+  },
+  "BAGHPAT": {
+    "Clay": 228.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 401.0,
+    "SoilPH": 7.8,
+    "State": "Uttar Pradesh"
+  },
+  "BAHRAICH": {
+    "Clay": 230.0,
+    "OrganicCarbon": 252.0,
+    "Sand": 374.0,
+    "SoilPH": 6.8,
+    "State": "Uttar Pradesh"
+  },
+  "BAKSA": {
+    "Clay": 286.0,
+    "OrganicCarbon": 293.0,
+    "Sand": 377.0,
+    "SoilPH": 5.3,
+    "State": "Assam"
+  },
+  "BALAGHAT": {
+    "Clay": 428.0,
+    "OrganicCarbon": 283.0,
+    "Sand": 202.0,
+    "SoilPH": 6.2,
+    "State": "Madhya Pradesh"
+  },
+  "BALANGIR": {
+    "Clay": 360.0,
+    "OrganicCarbon": 226.0,
+    "Sand": 292.0,
+    "SoilPH": 6.9,
+    "State": "Odisha"
+  },
+  "BALESHWAR": {
+    "Clay": 344.0,
+    "OrganicCarbon": 365.0,
+    "Sand": 306.0,
+    "SoilPH": 6.4,
+    "State": "Odisha"
+  },
+  "BALLARI": {
+    "Clay": 305.0,
+    "OrganicCarbon": 200.0,
+    "Sand": 433.0,
+    "SoilPH": 7.0,
+    "State": "Karnataka"
+  },
+  "BALLIA": {
+    "Clay": 262.0,
+    "OrganicCarbon": 206.0,
+    "Sand": 297.0,
+    "SoilPH": 7.3,
+    "State": "Uttar Pradesh"
+  },
+  "BALOD": {
+    "Clay": 355.0,
+    "OrganicCarbon": 201.0,
+    "Sand": 327.0,
+    "SoilPH": 6.5,
+    "State": "Chhattisgarh"
+  },
+  "BALODA BAZAR": {
+    "Clay": 347.0,
+    "OrganicCarbon": 188.0,
+    "Sand": 219.0,
+    "SoilPH": 7.4,
+    "State": "Chhattisgarh"
+  },
+  "BALRAMPUR": {
+    "Clay": 201.0,
+    "OrganicCarbon": 228.0,
+    "Sand": 357.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "BANAS KANTHA": {
+    "Clay": 208.0,
+    "OrganicCarbon": 177.0,
+    "Sand": 422.0,
+    "SoilPH": 7.4,
+    "State": "Gujarat"
+  },
+  "BANDA": {
+    "Clay": 239.0,
+    "OrganicCarbon": 207.0,
+    "Sand": 359.0,
+    "SoilPH": 7.2,
+    "State": "Uttar Pradesh"
+  },
+  "BANDIPORA": {
+    "Clay": 192.0,
+    "OrganicCarbon": 444.0,
+    "Sand": 370.0,
+    "SoilPH": 6.4,
+    "State": "Jammu and Kashmir"
+  },
+  "BANGALORE RURAL": {
+    "Clay": 222.0,
+    "OrganicCarbon": 242.0,
+    "Sand": 554.0,
+    "SoilPH": 6.5,
+    "State": "Karnataka"
+  },
+  "BANKA": {
+    "Clay": 248.0,
+    "OrganicCarbon": 236.0,
+    "Sand": 347.0,
+    "SoilPH": 6.6,
+    "State": "Bihar"
+  },
+  "BANKURA": {
+    "Clay": 235.0,
+    "OrganicCarbon": 240.0,
+    "Sand": 518.0,
+    "SoilPH": 6.1,
+    "State": "West Bengal"
+  },
+  "BANSWARA": {
+    "Clay": 279.0,
+    "OrganicCarbon": 171.0,
+    "Sand": 347.0,
+    "SoilPH": 7.2,
+    "State": "Rajasthan"
+  },
+  "BARABANKI": {
+    "Clay": 262.0,
+    "OrganicCarbon": 236.0,
+    "Sand": 362.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "BARAMULLA": {
+    "Clay": 288.0,
+    "OrganicCarbon": 415.0,
+    "Sand": 256.0,
+    "SoilPH": 6.9,
+    "State": "Jammu and Kashmir"
+  },
+  "BARAN": {
+    "Clay": 264.0,
+    "OrganicCarbon": 172.0,
+    "Sand": 439.0,
+    "SoilPH": 7.1,
+    "State": "Rajasthan"
+  },
+  "BAREILLY": {
+    "Clay": 245.0,
+    "OrganicCarbon": 275.0,
+    "Sand": 383.0,
+    "SoilPH": 7.0,
+    "State": "Uttar Pradesh"
+  },
+  "BARMER": {
+    "Clay": 237.0,
+    "OrganicCarbon": 125.0,
+    "Sand": 502.0,
+    "SoilPH": 7.9,
+    "State": "Rajasthan"
+  },
+  "BARNALA": {
+    "Clay": 244.0,
+    "OrganicCarbon": 164.0,
+    "Sand": 422.0,
+    "SoilPH": 8.0,
+    "State": "Punjab"
+  },
+  "BARPETA": {
+    "Clay": 277.0,
+    "OrganicCarbon": 315.0,
+    "Sand": 367.0,
+    "SoilPH": 5.6,
+    "State": "Assam"
+  },
+  "BARWANI": {
+    "Clay": 471.0,
+    "OrganicCarbon": 177.0,
+    "Sand": 239.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "BASTAR": {
+    "Clay": 283.0,
+    "OrganicCarbon": 246.0,
+    "Sand": 378.0,
+    "SoilPH": 6.4,
+    "State": "Chhattisgarh"
+  },
+  "BASTI": {
+    "Clay": 285.0,
+    "OrganicCarbon": 224.0,
+    "Sand": 296.0,
+    "SoilPH": 7.0,
+    "State": "Uttar Pradesh"
+  },
+  "BATHINDA": {
+    "Clay": 235.0,
+    "OrganicCarbon": 205.0,
+    "Sand": 432.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "BEGUSARAI": {
+    "Clay": 293.0,
+    "OrganicCarbon": 227.0,
+    "Sand": 281.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "BELAGAVI": {
+    "Clay": 322.0,
+    "OrganicCarbon": 274.0,
+    "Sand": 432.0,
+    "SoilPH": 6.2,
+    "State": "Karnataka"
+  },
+  "BELGAUM": {
+    "Clay": 300.0,
+    "OrganicCarbon": 262.0,
+    "Sand": 443.0,
+    "SoilPH": 6.3,
+    "State": "Karnataka"
+  },
+  "BEMETARA": {
+    "Clay": 410.0,
+    "OrganicCarbon": 212.0,
+    "Sand": 181.0,
+    "SoilPH": 7.3,
+    "State": "Chhattisgarh"
+  },
+  "BETUL": {
+    "Clay": 445.0,
+    "OrganicCarbon": 196.0,
+    "Sand": 183.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "BHADRADRI": {
+    "Clay": 246.0,
+    "OrganicCarbon": 234.0,
+    "Sand": 436.0,
+    "SoilPH": 6.6,
+    "State": "Telangana"
+  },
+  "BHADRAK": {
+    "Clay": 380.0,
+    "OrganicCarbon": 329.0,
+    "Sand": 254.0,
+    "SoilPH": 6.5,
+    "State": "Odisha"
+  },
+  "BHANDARA": {
+    "Clay": 273.0,
+    "OrganicCarbon": 187.0,
+    "Sand": 440.0,
+    "SoilPH": 7.9,
+    "State": "Maharashtra"
+  },
+  "BHARATPUR": {
+    "Clay": 271.0,
+    "OrganicCarbon": 187.0,
+    "Sand": 465.0,
+    "SoilPH": 7.8,
+    "State": "Rajasthan"
+  },
+  "BHARUCH": {
+    "Clay": 393.0,
+    "OrganicCarbon": 208.0,
+    "Sand": 293.0,
+    "SoilPH": 7.2,
+    "State": "Gujarat"
+  },
+  "BHILWARA": {
+    "Clay": 264.0,
+    "OrganicCarbon": 180.0,
+    "Sand": 395.0,
+    "SoilPH": 7.4,
+    "State": "Rajasthan"
+  },
+  "BHIND": {
+    "Clay": 271.0,
+    "OrganicCarbon": 221.0,
+    "Sand": 426.0,
+    "SoilPH": 8.0,
+    "State": "Madhya Pradesh"
+  },
+  "BHOJPUR": {
+    "Clay": 291.0,
+    "OrganicCarbon": 246.0,
+    "Sand": 290.0,
+    "SoilPH": 7.5,
+    "State": "Bihar"
+  },
+  "BIDAR": {
+    "Clay": 368.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 322.0,
+    "SoilPH": 7.3,
+    "State": "Karnataka"
+  },
+  "BIJAPUR": {
+    "Clay": 287.0,
+    "OrganicCarbon": 211.0,
+    "Sand": 404.0,
+    "SoilPH": 7.2,
+    "State": "Karnataka"
+  },
+  "BIJNOR": {
+    "Clay": 254.0,
+    "OrganicCarbon": 320.0,
+    "Sand": 405.0,
+    "SoilPH": 6.7,
+    "State": "Uttar Pradesh"
+  },
+  "BILASPUR": {
+    "Clay": 251.0,
+    "OrganicCarbon": 285.0,
+    "Sand": 357.0,
+    "SoilPH": 6.9,
+    "State": "Chhattisgarh"
+  },
+  "BIRBHUM": {
+    "Clay": 246.0,
+    "OrganicCarbon": 292.0,
+    "Sand": 369.0,
+    "SoilPH": 6.1,
+    "State": "West Bengal"
+  },
+  "BISWANATH": {
+    "Clay": 300.0,
+    "OrganicCarbon": 335.0,
+    "Sand": 363.0,
+    "SoilPH": 5.2,
+    "State": "Assam"
+  },
+  "BOKARO": {
+    "Clay": 347.0,
+    "OrganicCarbon": 236.0,
+    "Sand": 283.0,
+    "SoilPH": 6.6,
+    "State": "Jharkhand"
+  },
+  "BUDAUN": {
+    "Clay": 182.0,
+    "OrganicCarbon": 243.0,
+    "Sand": 394.0,
+    "SoilPH": 7.6,
+    "State": "Uttar Pradesh"
+  },
+  "BULANDSHAHR": {
+    "Clay": 276.0,
+    "OrganicCarbon": 222.0,
+    "Sand": 385.0,
+    "SoilPH": 8.4,
+    "State": "Uttar Pradesh"
+  },
+  "BULDHANA": {
+    "Clay": 461.0,
+    "OrganicCarbon": 188.0,
+    "Sand": 266.0,
+    "SoilPH": 7.2,
+    "State": "Maharashtra"
+  },
+  "BUNDI": {
+    "Clay": 253.0,
+    "OrganicCarbon": 182.0,
+    "Sand": 468.0,
+    "SoilPH": 7.2,
+    "State": "Rajasthan"
+  },
+  "BURHANPUR": {
+    "Clay": 205.0,
+    "OrganicCarbon": 222.0,
+    "Sand": 265.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "BUXAR": {
+    "Clay": 303.0,
+    "OrganicCarbon": 214.0,
+    "Sand": 278.0,
+    "SoilPH": 7.4,
+    "State": "Bihar"
+  },
+  "CACHAR": {
+    "Clay": 274.0,
+    "OrganicCarbon": 302.0,
+    "Sand": 374.0,
+    "SoilPH": 5.5,
+    "State": "Assam"
+  },
+  "CHAMARAJANAGAR": {
+    "Clay": 292.0,
+    "OrganicCarbon": 331.0,
+    "Sand": 435.0,
+    "SoilPH": 6.4,
+    "State": "Karnataka"
+  },
+  "CHAMBA": {
+    "Clay": 191.0,
+    "OrganicCarbon": 470.0,
+    "Sand": 430.0,
+    "SoilPH": 6.2,
+    "State": "Himachal Pradesh"
+  },
+  "CHAMOLI": {
+    "Clay": 246.0,
+    "OrganicCarbon": 464.0,
+    "Sand": 375.0,
+    "SoilPH": 5.9,
+    "State": "Uttarakhand"
+  },
+  "CHAMPAWAT": {
+    "Clay": 244.0,
+    "OrganicCarbon": 396.0,
+    "Sand": 309.0,
+    "SoilPH": 6.0,
+    "State": "Uttarakhand"
+  },
+  "CHAMPHAI": {
+    "Clay": 308.0,
+    "OrganicCarbon": 338.0,
+    "Sand": 274.0,
+    "SoilPH": 5.4,
+    "State": "Mizoram"
+  },
+  "CHANDAULI": {
+    "Clay": 334.0,
+    "OrganicCarbon": 222.0,
+    "Sand": 260.0,
+    "SoilPH": 7.5,
+    "State": "Uttar Pradesh"
+  },
+  "CHANDEL": {
+    "Clay": 265.0,
+    "OrganicCarbon": 437.0,
+    "Sand": 342.0,
+    "SoilPH": 5.3,
+    "State": "Manipur"
+  },
+  "CHANDRAPUR": {
+    "Clay": 317.0,
+    "OrganicCarbon": 316.0,
+    "Sand": 312.0,
+    "SoilPH": 5.2,
+    "State": "Maharashtra"
+  },
+  "CHANGLANG": {
+    "Clay": 322.0,
+    "OrganicCarbon": 435.0,
+    "Sand": 417.0,
+    "SoilPH": 5.5,
+    "State": "Arunachal Pradesh"
+  },
+  "CHARAIDEO": {
+    "Clay": 249.0,
+    "OrganicCarbon": 370.0,
+    "Sand": 438.0,
+    "SoilPH": 5.5,
+    "State": "Assam"
+  },
+  "CHARKI DADRI": {
+    "Clay": 211.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 472.0,
+    "SoilPH": 7.7,
+    "State": "Haryana"
+  },
+  "CHATRA": {
+    "Clay": 327.0,
+    "OrganicCarbon": 229.0,
+    "Sand": 218.0,
+    "SoilPH": 6.9,
+    "State": "Jharkhand"
+  },
+  "CHENGALPATTU": {
+    "Clay": 324.0,
+    "OrganicCarbon": 289.0,
+    "Sand": 380.0,
+    "SoilPH": 6.6,
+    "State": "Tamil Nadu"
+  },
+  "CHHATARPUR": {
+    "Clay": 319.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 343.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "CHHINDWARA": {
+    "Clay": 458.0,
+    "OrganicCarbon": 209.0,
+    "Sand": 183.0,
+    "SoilPH": 7.2,
+    "State": "Madhya Pradesh"
+  },
+  "CHHOTAUDEPUR": {
+    "Clay": 332.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 383.0,
+    "SoilPH": 7.3,
+    "State": "Gujarat"
+  },
+  "CHIKKAMAGALURU": {
+    "Clay": 308.0,
+    "OrganicCarbon": 330.0,
+    "Sand": 405.0,
+    "SoilPH": 5.6,
+    "State": "Karnataka"
+  },
+  "CHIRANG": {
+    "Clay": 289.0,
+    "OrganicCarbon": 322.0,
+    "Sand": 426.0,
+    "SoilPH": 5.4,
+    "State": "Assam"
+  },
+  "CHITRAKOOT": {
+    "Clay": 237.0,
+    "OrganicCarbon": 200.0,
+    "Sand": 412.0,
+    "SoilPH": 7.2,
+    "State": "Uttar Pradesh"
+  },
+  "CHITTOOR": {
+    "Clay": 343.0,
+    "OrganicCarbon": 272.0,
+    "Sand": 380.0,
+    "SoilPH": 6.9,
+    "State": "Andhra Pradesh"
+  },
+  "CHITTORGARH": {
+    "Clay": 340.0,
+    "OrganicCarbon": 175.0,
+    "Sand": 356.0,
+    "SoilPH": 7.4,
+    "State": "Rajasthan"
+  },
+  "CHURACHANDPUR": {
+    "Clay": 303.0,
+    "OrganicCarbon": 382.0,
+    "Sand": 304.0,
+    "SoilPH": 5.6,
+    "State": "Manipur"
+  },
+  "CHURU": {
+    "Clay": 253.0,
+    "OrganicCarbon": 162.0,
+    "Sand": 509.0,
+    "SoilPH": 7.9,
+    "State": "Rajasthan"
+  },
+  "COOCHBEHAR": {
+    "Clay": 227.0,
+    "OrganicCarbon": 308.0,
+    "Sand": 455.0,
+    "SoilPH": 5.6,
+    "State": "West Bengal"
+  },
+  "CUDDALORE": {
+    "Clay": 322.0,
+    "OrganicCarbon": 325.0,
+    "Sand": 312.0,
+    "SoilPH": 6.8,
+    "State": "Tamil Nadu"
+  },
+  "DADRA AND NAGAR HAVELI": {
+    "Clay": 405.0,
+    "OrganicCarbon": 262.0,
+    "Sand": 335.0,
+    "SoilPH": 6.7,
+    "State": "Dadra and Nagar Haveli"
+  },
+  "DAKSHIN KANNAD": {
+    "Clay": 356.0,
+    "OrganicCarbon": 191.0,
+    "Sand": 308.0,
+    "SoilPH": 7.8,
+    "State": "Karnataka"
+  },
+  "DAKSHINA KANNADA": {
+    "Clay": 319.0,
+    "OrganicCarbon": 339.0,
+    "Sand": 410.0,
+    "SoilPH": 5.6,
+    "State": "Karnataka"
+  },
+  "DAMAN": {
+    "Clay": 355.0,
+    "OrganicCarbon": 210.0,
+    "Sand": 388.0,
+    "SoilPH": 7.0,
+    "State": "Telangana"
+  },
+  "DAMOH": {
+    "Clay": 404.0,
+    "OrganicCarbon": 175.0,
+    "Sand": 169.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "DANG": {
+    "Clay": 209.0,
+    "OrganicCarbon": 166.0,
+    "Sand": 506.0,
+    "SoilPH": 7.7,
+    "State": "Gujarat"
+  },
+  "DANTEWADA": {
+    "Clay": 281.0,
+    "OrganicCarbon": 258.0,
+    "Sand": 380.0,
+    "SoilPH": 6.0,
+    "State": "Chhattisgarh"
+  },
+  "DARBHANGA": {
+    "Clay": 295.0,
+    "OrganicCarbon": 255.0,
+    "Sand": 297.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "DARJEELING": {
+    "Clay": 251.0,
+    "OrganicCarbon": 376.0,
+    "Sand": 384.0,
+    "SoilPH": 5.3,
+    "State": "West Bengal"
+  },
+  "DARRANG": {
+    "Clay": 291.0,
+    "OrganicCarbon": 270.0,
+    "Sand": 337.0,
+    "SoilPH": 5.4,
+    "State": "Assam"
+  },
+  "DATIA": {
+    "Clay": 267.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 396.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "DAUSA": {
+    "Clay": 229.0,
+    "OrganicCarbon": 190.0,
+    "Sand": 500.0,
+    "SoilPH": 7.3,
+    "State": "Rajasthan"
+  },
+  "DEHRADUN": {
+    "Clay": 169.0,
+    "OrganicCarbon": 200.0,
+    "Sand": 423.0,
+    "SoilPH": 7.6,
+    "State": "Uttar Pradesh"
+  },
+  "DEOGARH": {
+    "Clay": 361.0,
+    "OrganicCarbon": 281.0,
+    "Sand": 343.0,
+    "SoilPH": 6.3,
+    "State": "Odisha"
+  },
+  "DEOGHAR": {
+    "Clay": 262.0,
+    "OrganicCarbon": 254.0,
+    "Sand": 386.0,
+    "SoilPH": 6.4,
+    "State": "Jharkhand"
+  },
+  "DEORIA": {
+    "Clay": 250.0,
+    "OrganicCarbon": 230.0,
+    "Sand": 316.0,
+    "SoilPH": 7.0,
+    "State": "Uttar Pradesh"
+  },
+  "DEWAS": {
+    "Clay": 444.0,
+    "OrganicCarbon": 190.0,
+    "Sand": 143.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "DHALAI": {
+    "Clay": 268.0,
+    "OrganicCarbon": 359.0,
+    "Sand": 346.0,
+    "SoilPH": 5.4,
+    "State": "Tripura"
+  },
+  "DHAMTARI": {
+    "Clay": 356.0,
+    "OrganicCarbon": 169.0,
+    "Sand": 320.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "DHANBAD": {
+    "Clay": 289.0,
+    "OrganicCarbon": 225.0,
+    "Sand": 304.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "DHAR": {
+    "Clay": 474.0,
+    "OrganicCarbon": 197.0,
+    "Sand": 195.0,
+    "SoilPH": 7.4,
+    "State": "Madhya Pradesh"
+  },
+  "DHARMAPURI": {
+    "Clay": 337.0,
+    "OrganicCarbon": 263.0,
+    "Sand": 368.0,
+    "SoilPH": 6.8,
+    "State": "Tamil Nadu"
+  },
+  "DHARWAD": {
+    "Clay": 297.0,
+    "OrganicCarbon": 249.0,
+    "Sand": 454.0,
+    "SoilPH": 6.5,
+    "State": "Karnataka"
+  },
+  "DHEMAJI": {
+    "Clay": 291.0,
+    "OrganicCarbon": 377.0,
+    "Sand": 439.0,
+    "SoilPH": 5.5,
+    "State": "Assam"
+  },
+  "DHENKANAL": {
+    "Clay": 337.0,
+    "OrganicCarbon": 290.0,
+    "Sand": 338.0,
+    "SoilPH": 6.3,
+    "State": "Odisha"
+  },
+  "DHULE": {
+    "Clay": 351.0,
+    "OrganicCarbon": 188.0,
+    "Sand": 327.0,
+    "SoilPH": 7.3,
+    "State": "Maharashtra"
+  },
+  "DIBANG VALLEY": {
+    "Clay": 206.0,
+    "OrganicCarbon": 363.0,
+    "Sand": 490.0,
+    "SoilPH": 5.5,
+    "State": "Arunachal Pradesh"
+  },
+  "DIMA HASAO": {
+    "Clay": 314.0,
+    "OrganicCarbon": 382.0,
+    "Sand": 309.0,
+    "SoilPH": 5.2,
+    "State": "Assam"
+  },
+  "DINAJPUR DAKSHIN": {
+    "Clay": 355.0,
+    "OrganicCarbon": 340.0,
+    "Sand": 244.0,
+    "SoilPH": 6.3,
+    "State": "West Bengal"
+  },
+  "DINDIGUL": {
+    "Clay": 287.0,
+    "OrganicCarbon": 306.0,
+    "Sand": 420.0,
+    "SoilPH": 7.0,
+    "State": "Tamil Nadu"
+  },
+  "DINDORI": {
+    "Clay": 479.0,
+    "OrganicCarbon": 207.0,
+    "Sand": 212.0,
+    "SoilPH": 7.1,
+    "State": "Madhya Pradesh"
+  },
+  "DODA": {
+    "Clay": 237.0,
+    "OrganicCarbon": 492.0,
+    "Sand": 341.0,
+    "SoilPH": 6.2,
+    "State": "Jammu and Kashmir"
+  },
+  "DOHAD": {
+    "Clay": 332.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 383.0,
+    "SoilPH": 7.3,
+    "State": "Gujarat"
+  },
+  "DUMKA": {
+    "Clay": 185.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 361.0,
+    "SoilPH": 5.7,
+    "State": "Jharkhand"
+  },
+  "DUNGARPUR": {
+    "Clay": 278.0,
+    "OrganicCarbon": 191.0,
+    "Sand": 405.0,
+    "SoilPH": 7.3,
+    "State": "Rajasthan"
+  },
+  "DURG": {
+    "Clay": 356.0,
+    "OrganicCarbon": 169.0,
+    "Sand": 320.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "EAST GARO HILLS": {
+    "Clay": 279.0,
+    "OrganicCarbon": 403.0,
+    "Sand": 376.0,
+    "SoilPH": 5.0,
+    "State": "Meghalaya"
+  },
+  "EAST GODAVARI": {
+    "Clay": 283.0,
+    "OrganicCarbon": 349.0,
+    "Sand": 376.0,
+    "SoilPH": 6.7,
+    "State": "Andhra Pradesh"
+  },
+  "EAST JAINTIA HILLS": {
+    "Clay": 332.0,
+    "OrganicCarbon": 415.0,
+    "Sand": 382.0,
+    "SoilPH": 4.9,
+    "State": "Meghalaya"
+  },
+  "EAST KAMENG": {
+    "Clay": 353.0,
+    "OrganicCarbon": 388.0,
+    "Sand": 271.0,
+    "SoilPH": 5.1,
+    "State": "Arunachal Pradesh"
+  },
+  "EAST KHASI HILLS": {
+    "Clay": 326.0,
+    "OrganicCarbon": 470.0,
+    "Sand": 336.0,
+    "SoilPH": 5.1,
+    "State": "Meghalaya"
+  },
+  "EAST SIANG": {
+    "Clay": 310.0,
+    "OrganicCarbon": 374.0,
+    "Sand": 430.0,
+    "SoilPH": 5.4,
+    "State": "Arunachal Pradesh"
+  },
+  "EAST SINGHBUM": {
+    "Clay": 360.0,
+    "OrganicCarbon": 271.0,
+    "Sand": 295.0,
+    "SoilPH": 6.5,
+    "State": "Jharkhand"
+  },
+  "ERNAKULAM": {
+    "Clay": 305.0,
+    "OrganicCarbon": 354.0,
+    "Sand": 390.0,
+    "SoilPH": 5.3,
+    "State": "Kerala"
+  },
+  "ERODE": {
+    "Clay": 302.0,
+    "OrganicCarbon": 257.0,
+    "Sand": 361.0,
+    "SoilPH": 7.0,
+    "State": "Tamil Nadu"
+  },
+  "ETAH": {
+    "Clay": 220.0,
+    "OrganicCarbon": 212.0,
+    "Sand": 471.0,
+    "SoilPH": 8.9,
+    "State": "Uttar Pradesh"
+  },
+  "ETAWAH": {
+    "Clay": 218.0,
+    "OrganicCarbon": 222.0,
+    "Sand": 401.0,
+    "SoilPH": 8.6,
+    "State": "Uttar Pradesh"
+  },
+  "FAIZABAD": {
+    "Clay": 262.0,
+    "OrganicCarbon": 234.0,
+    "Sand": 317.0,
+    "SoilPH": 7.2,
+    "State": "Uttar Pradesh"
+  },
+  "FARIDKOT": {
+    "Clay": 234.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 433.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "FARRUKHABAD": {
+    "Clay": 188.0,
+    "OrganicCarbon": 243.0,
+    "Sand": 401.0,
+    "SoilPH": 8.0,
+    "State": "Uttar Pradesh"
+  },
+  "FATEHABAD": {
+    "Clay": 242.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 425.0,
+    "SoilPH": 8.3,
+    "State": "Haryana"
+  },
+  "FATEHGARH SAHIB": {
+    "Clay": 360.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 296.0,
+    "SoilPH": 7.7,
+    "State": "Punjab"
+  },
+  "FATEHPUR": {
+    "Clay": 174.0,
+    "OrganicCarbon": 225.0,
+    "Sand": 281.0,
+    "SoilPH": 7.2,
+    "State": "Uttar Pradesh"
+  },
+  "FAZILKA": {
+    "Clay": 227.0,
+    "OrganicCarbon": 165.0,
+    "Sand": 495.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "FIROZEPUR": {
+    "Clay": 235.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 427.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "GADCHIROLI": {
+    "Clay": 339.0,
+    "OrganicCarbon": 238.0,
+    "Sand": 277.0,
+    "SoilPH": 6.1,
+    "State": "Maharashtra"
+  },
+  "GAJAPATI": {
+    "Clay": 277.0,
+    "OrganicCarbon": 406.0,
+    "Sand": 360.0,
+    "SoilPH": 5.5,
+    "State": "Odisha"
+  },
+  "GANDERBAL": {
+    "Clay": 240.0,
+    "OrganicCarbon": 460.0,
+    "Sand": 189.0,
+    "SoilPH": 6.5,
+    "State": "Jammu and Kashmir"
+  },
+  "GANDHINAGAR": {
+    "Clay": 302.0,
+    "OrganicCarbon": 184.0,
+    "Sand": 319.0,
+    "SoilPH": 7.4,
+    "State": "Gujarat"
+  },
+  "GANGANAGAR": {
+    "Clay": 259.0,
+    "OrganicCarbon": 327.0,
+    "Sand": 358.0,
+    "SoilPH": 5.4,
+    "State": "Rajasthan"
+  },
+  "GANJAM": {
+    "Clay": 289.0,
+    "OrganicCarbon": 369.0,
+    "Sand": 401.0,
+    "SoilPH": 5.7,
+    "State": "Odisha"
+  },
+  "GARHWA": {
+    "Clay": 385.0,
+    "OrganicCarbon": 203.0,
+    "Sand": 204.0,
+    "SoilPH": 7.2,
+    "State": "Jharkhand"
+  },
+  "GARIYABAND": {
+    "Clay": 336.0,
+    "OrganicCarbon": 227.0,
+    "Sand": 340.0,
+    "SoilPH": 6.6,
+    "State": "Chhattisgarh"
+  },
+  "GAURELLA-PENDRA-MARWAHI": {
+    "Clay": 388.0,
+    "OrganicCarbon": 255.0,
+    "Sand": 209.0,
+    "SoilPH": 7.2,
+    "State": "Chhattisgarh"
+  },
+  "GAUTAM BUDDHA NAGAR": {
+    "Clay": 266.0,
+    "OrganicCarbon": 218.0,
+    "Sand": 410.0,
+    "SoilPH": 8.5,
+    "State": "Uttar Pradesh"
+  },
+  "GHAZIABAD": {
+    "Clay": 200.0,
+    "OrganicCarbon": 198.0,
+    "Sand": 452.0,
+    "SoilPH": 8.1,
+    "State": "Uttar Pradesh"
+  },
+  "GHAZIPUR": {
+    "Clay": 296.0,
+    "OrganicCarbon": 227.0,
+    "Sand": 275.0,
+    "SoilPH": 7.0,
+    "State": "Uttar Pradesh"
+  },
+  "GIR SOMNATH": {
+    "Clay": 297.0,
+    "OrganicCarbon": 189.0,
+    "Sand": 367.0,
+    "SoilPH": 7.0,
+    "State": "Gujarat"
+  },
+  "GIRIDIH": {
+    "Clay": 330.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 313.0,
+    "SoilPH": 6.7,
+    "State": "Jharkhand"
+  },
+  "GODDA": {
+    "Clay": 234.0,
+    "OrganicCarbon": 247.0,
+    "Sand": 446.0,
+    "SoilPH": 6.1,
+    "State": "Jharkhand"
+  },
+  "GOLAGHAT": {
+    "Clay": 263.0,
+    "OrganicCarbon": 314.0,
+    "Sand": 371.0,
+    "SoilPH": 5.5,
+    "State": "Assam"
+  },
+  "GOMATI": {
+    "Clay": 274.0,
+    "OrganicCarbon": 311.0,
+    "Sand": 363.0,
+    "SoilPH": 5.5,
+    "State": "Tripura"
+  },
+  "GONDA": {
+    "Clay": 253.0,
+    "OrganicCarbon": 257.0,
+    "Sand": 342.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "GOPALGANJ": {
+    "Clay": 272.0,
+    "OrganicCarbon": 229.0,
+    "Sand": 332.0,
+    "SoilPH": 7.1,
+    "State": "Bihar"
+  },
+  "GORAKHPUR": {
+    "Clay": 265.0,
+    "OrganicCarbon": 220.0,
+    "Sand": 306.0,
+    "SoilPH": 7.3,
+    "State": "Uttar Pradesh"
+  },
+  "GULBARGA": {
+    "Clay": 377.0,
+    "OrganicCarbon": 186.0,
+    "Sand": 372.0,
+    "SoilPH": 7.2,
+    "State": "Karnataka"
+  },
+  "GUMLA": {
+    "Clay": 401.0,
+    "OrganicCarbon": 273.0,
+    "Sand": 259.0,
+    "SoilPH": 6.5,
+    "State": "Jharkhand"
+  },
+  "GUNA": {
+    "Clay": 308.0,
+    "OrganicCarbon": 170.0,
+    "Sand": 354.0,
+    "SoilPH": 7.2,
+    "State": "Madhya Pradesh"
+  },
+  "GUNTUR": {
+    "Clay": 316.0,
+    "OrganicCarbon": 293.0,
+    "Sand": 355.0,
+    "SoilPH": 6.5,
+    "State": "Andhra Pradesh"
+  },
+  "GURDASPUR": {
+    "Clay": 257.0,
+    "OrganicCarbon": 238.0,
+    "Sand": 342.0,
+    "SoilPH": 7.8,
+    "State": "Punjab"
+  },
+  "Goa": {
+    "Clay": 372.0,
+    "OrganicCarbon": 314.0,
+    "Sand": 378.0,
+    "SoilPH": 6.3,
+    "State": "Goa"
+  },
+  "HAILAKANDI": {
+    "Clay": 256.0,
+    "OrganicCarbon": 329.0,
+    "Sand": 397.0,
+    "SoilPH": 5.2,
+    "State": "Assam"
+  },
+  "HAMIRPUR": {
+    "Clay": 275.0,
+    "OrganicCarbon": 200.0,
+    "Sand": 375.0,
+    "SoilPH": 7.5,
+    "State": "Uttar Pradesh"
+  },
+  "HANUMAKONDA": {
+    "Clay": 337.0,
+    "OrganicCarbon": 205.0,
+    "Sand": 400.0,
+    "SoilPH": 6.9,
+    "State": "Telangana"
+  },
+  "HANUMANGARH": {
+    "Clay": 210.0,
+    "OrganicCarbon": 174.0,
+    "Sand": 586.0,
+    "SoilPH": 7.9,
+    "State": "Rajasthan"
+  },
+  "HAPUR": {
+    "Clay": 201.0,
+    "OrganicCarbon": 242.0,
+    "Sand": 410.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "HARDOI": {
+    "Clay": 243.0,
+    "OrganicCarbon": 246.0,
+    "Sand": 327.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "HARIDWAR": {
+    "Clay": 270.0,
+    "OrganicCarbon": 322.0,
+    "Sand": 396.0,
+    "SoilPH": 7.0,
+    "State": "Uttar Pradesh"
+  },
+  "HATHRAS": {
+    "Clay": 248.0,
+    "OrganicCarbon": 208.0,
+    "Sand": 466.0,
+    "SoilPH": 8.6,
+    "State": "Uttar Pradesh"
+  },
+  "HAZARIBAGH": {
+    "Clay": 291.0,
+    "OrganicCarbon": 287.0,
+    "Sand": 307.0,
+    "SoilPH": 6.4,
+    "State": "Jharkhand"
+  },
+  "HINGOLI": {
+    "Clay": 445.0,
+    "OrganicCarbon": 187.0,
+    "Sand": 279.0,
+    "SoilPH": 6.9,
+    "State": "Maharashtra"
+  },
+  "HISAR": {
+    "Clay": 190.0,
+    "OrganicCarbon": 182.0,
+    "Sand": 503.0,
+    "SoilPH": 7.7,
+    "State": "Haryana"
+  },
+  "HOSHANGABAD": {
+    "Clay": 389.0,
+    "OrganicCarbon": 198.0,
+    "Sand": 206.0,
+    "SoilPH": 7.1,
+    "State": "Madhya Pradesh"
+  },
+  "HOSHIARPUR": {
+    "Clay": 210.0,
+    "OrganicCarbon": 259.0,
+    "Sand": 450.0,
+    "SoilPH": 7.0,
+    "State": "Punjab"
+  },
+  "IDUKKI": {
+    "Clay": 315.0,
+    "OrganicCarbon": 380.0,
+    "Sand": 379.0,
+    "SoilPH": 5.3,
+    "State": "Kerala"
+  },
+  "IMPHAL EAST": {
+    "Clay": 293.0,
+    "OrganicCarbon": 356.0,
+    "Sand": 318.0,
+    "SoilPH": 5.5,
+    "State": "Manipur"
+  },
+  "IMPHAL WEST": {
+    "Clay": 307.0,
+    "OrganicCarbon": 361.0,
+    "Sand": 316.0,
+    "SoilPH": 5.6,
+    "State": "Manipur"
+  },
+  "JAGATSINGHAPUR": {
+    "Clay": 387.0,
+    "OrganicCarbon": 328.0,
+    "Sand": 235.0,
+    "SoilPH": 6.6,
+    "State": "Odisha"
+  },
+  "JAISALMER": {
+    "Clay": 276.0,
+    "OrganicCarbon": 105.0,
+    "Sand": 553.0,
+    "SoilPH": 8.0,
+    "State": "Rajasthan"
+  },
+  "JAJAPUR": {
+    "Clay": 398.0,
+    "OrganicCarbon": 293.0,
+    "Sand": 281.0,
+    "SoilPH": 6.3,
+    "State": "Odisha"
+  },
+  "JALAUN": {
+    "Clay": 202.0,
+    "OrganicCarbon": 188.0,
+    "Sand": 393.0,
+    "SoilPH": 7.6,
+    "State": "Uttar Pradesh"
+  },
+  "JALGAON": {
+    "Clay": 398.0,
+    "OrganicCarbon": 174.0,
+    "Sand": 321.0,
+    "SoilPH": 7.5,
+    "State": "Maharashtra"
+  },
+  "JALNA": {
+    "Clay": 472.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 208.0,
+    "SoilPH": 7.3,
+    "State": "Maharashtra"
+  },
+  "JALPAIGURI": {
+    "Clay": 254.0,
+    "OrganicCarbon": 348.0,
+    "Sand": 352.0,
+    "SoilPH": 5.8,
+    "State": "West Bengal"
+  },
+  "JAMNAGAR": {
+    "Clay": 309.0,
+    "OrganicCarbon": 191.0,
+    "Sand": 368.0,
+    "SoilPH": 7.0,
+    "State": "Gujarat"
+  },
+  "JAMTARA": {
+    "Clay": 292.0,
+    "OrganicCarbon": 243.0,
+    "Sand": 357.0,
+    "SoilPH": 6.3,
+    "State": "Jharkhand"
+  },
+  "JAMUI": {
+    "Clay": 291.0,
+    "OrganicCarbon": 230.0,
+    "Sand": 263.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "JANJGIR-CHAMPA": {
+    "Clay": 408.0,
+    "OrganicCarbon": 245.0,
+    "Sand": 191.0,
+    "SoilPH": 7.3,
+    "State": "Chhattisgarh"
+  },
+  "JASHPUR": {
+    "Clay": 368.0,
+    "OrganicCarbon": 279.0,
+    "Sand": 244.0,
+    "SoilPH": 6.6,
+    "State": "Chhattisgarh"
+  },
+  "JAUNPUR": {
+    "Clay": 279.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 301.0,
+    "SoilPH": 7.3,
+    "State": "Uttar Pradesh"
+  },
+  "JAYASHANKAR": {
+    "Clay": 314.0,
+    "OrganicCarbon": 225.0,
+    "Sand": 349.0,
+    "SoilPH": 6.4,
+    "State": "Telangana"
+  },
+  "JEHANABAD": {
+    "Clay": 254.0,
+    "OrganicCarbon": 205.0,
+    "Sand": 305.0,
+    "SoilPH": 7.4,
+    "State": "Bihar"
+  },
+  "JHABUA": {
+    "Clay": 426.0,
+    "OrganicCarbon": 180.0,
+    "Sand": 245.0,
+    "SoilPH": 7.2,
+    "State": "Madhya Pradesh"
+  },
+  "JHAJJAR": {
+    "Clay": 259.0,
+    "OrganicCarbon": 188.0,
+    "Sand": 423.0,
+    "SoilPH": 7.9,
+    "State": "Haryana"
+  },
+  "JHALAWAR": {
+    "Clay": 292.0,
+    "OrganicCarbon": 169.0,
+    "Sand": 371.0,
+    "SoilPH": 7.3,
+    "State": "Rajasthan"
+  },
+  "JHANSI": {
+    "Clay": 230.0,
+    "OrganicCarbon": 198.0,
+    "Sand": 436.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "JHARGRAM": {
+    "Clay": 285.0,
+    "OrganicCarbon": 255.0,
+    "Sand": 403.0,
+    "SoilPH": 6.1,
+    "State": "West Bengal"
+  },
+  "JIND": {
+    "Clay": 199.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 431.0,
+    "SoilPH": 7.8,
+    "State": "Haryana"
+  },
+  "JOGULAMBA": {
+    "Clay": 347.0,
+    "OrganicCarbon": 184.0,
+    "Sand": 346.0,
+    "SoilPH": 7.0,
+    "State": "Telangana"
+  },
+  "KABIRDHAM": {
+    "Clay": 378.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 191.0,
+    "SoilPH": 7.3,
+    "State": "Chhattisgarh"
+  },
+  "KACHCHH": {
+    "Clay": 276.0,
+    "OrganicCarbon": 169.0,
+    "Sand": 481.0,
+    "SoilPH": 6.9,
+    "State": "Gujarat"
+  },
+  "KADAPA": {
+    "Clay": 359.0,
+    "OrganicCarbon": 223.0,
+    "Sand": 355.0,
+    "SoilPH": 7.2,
+    "State": "Andhra Pradesh"
+  },
+  "KAITHAL": {
+    "Clay": 254.0,
+    "OrganicCarbon": 215.0,
+    "Sand": 399.0,
+    "SoilPH": 8.5,
+    "State": "Haryana"
+  },
+  "KALABURAGI": {
+    "Clay": 377.0,
+    "OrganicCarbon": 186.0,
+    "Sand": 372.0,
+    "SoilPH": 7.2,
+    "State": "Karnataka"
+  },
+  "KALAHANDI": {
+    "Clay": 288.0,
+    "OrganicCarbon": 264.0,
+    "Sand": 435.0,
+    "SoilPH": 6.0,
+    "State": "Odisha"
+  },
+  "KALIMPONG": {
+    "Clay": 261.0,
+    "OrganicCarbon": 372.0,
+    "Sand": 369.0,
+    "SoilPH": 5.9,
+    "State": "West Bengal"
+  },
+  "KALLAKURICHI": {
+    "Clay": 342.0,
+    "OrganicCarbon": 276.0,
+    "Sand": 351.0,
+    "SoilPH": 7.2,
+    "State": "Tamil Nadu"
+  },
+  "KAMAREDDY": {
+    "Clay": 283.0,
+    "OrganicCarbon": 215.0,
+    "Sand": 453.0,
+    "SoilPH": 7.3,
+    "State": "Telangana"
+  },
+  "KAMLE": {
+    "Clay": 282.0,
+    "OrganicCarbon": 443.0,
+    "Sand": 360.0,
+    "SoilPH": 5.1,
+    "State": "Arunachal Pradesh"
+  },
+  "KAMRUP": {
+    "Clay": 252.0,
+    "OrganicCarbon": 318.0,
+    "Sand": 376.0,
+    "SoilPH": 5.4,
+    "State": "Assam"
+  },
+  "KANDHAMAL": {
+    "Clay": 326.0,
+    "OrganicCarbon": 318.0,
+    "Sand": 355.0,
+    "SoilPH": 6.1,
+    "State": "Odisha"
+  },
+  "KANGRA": {
+    "Clay": 281.0,
+    "OrganicCarbon": 384.0,
+    "Sand": 392.0,
+    "SoilPH": 6.2,
+    "State": "Himachal Pradesh"
+  },
+  "KANKER": {
+    "Clay": 375.0,
+    "OrganicCarbon": 218.0,
+    "Sand": 292.0,
+    "SoilPH": 6.6,
+    "State": "Chhattisgarh"
+  },
+  "KANNAUJ": {
+    "Clay": 234.0,
+    "OrganicCarbon": 234.0,
+    "Sand": 423.0,
+    "SoilPH": 7.6,
+    "State": "Uttar Pradesh"
+  },
+  "KANNIYAKUMARI": {
+    "Clay": 353.0,
+    "OrganicCarbon": 392.0,
+    "Sand": 382.0,
+    "SoilPH": 5.6,
+    "State": "Tamil Nadu"
+  },
+  "KANPUR DEHAT": {
+    "Clay": 199.0,
+    "OrganicCarbon": 199.0,
+    "Sand": 376.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "KAPURTHALA": {
+    "Clay": 271.0,
+    "OrganicCarbon": 220.0,
+    "Sand": 411.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "KARAULI": {
+    "Clay": 260.0,
+    "OrganicCarbon": 179.0,
+    "Sand": 502.0,
+    "SoilPH": 7.3,
+    "State": "Rajasthan"
+  },
+  "KARBI ANGLONG": {
+    "Clay": 357.0,
+    "OrganicCarbon": 427.0,
+    "Sand": 318.0,
+    "SoilPH": 5.3,
+    "State": "Assam"
+  },
+  "KARIMGANJ": {
+    "Clay": 260.0,
+    "OrganicCarbon": 362.0,
+    "Sand": 465.0,
+    "SoilPH": 5.4,
+    "State": "Assam"
+  },
+  "KARIMNAGAR": {
+    "Clay": 327.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 343.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "KARUR": {
+    "Clay": 317.0,
+    "OrganicCarbon": 255.0,
+    "Sand": 354.0,
+    "SoilPH": 7.3,
+    "State": "Tamil Nadu"
+  },
+  "KASARAGOD": {
+    "Clay": 327.0,
+    "OrganicCarbon": 333.0,
+    "Sand": 504.0,
+    "SoilPH": 5.6,
+    "State": "Kerala"
+  },
+  "KASGANJ": {
+    "Clay": 191.0,
+    "OrganicCarbon": 220.0,
+    "Sand": 410.0,
+    "SoilPH": 8.8,
+    "State": "Uttar Pradesh"
+  },
+  "KATHUA": {
+    "Clay": 272.0,
+    "OrganicCarbon": 377.0,
+    "Sand": 404.0,
+    "SoilPH": 6.2,
+    "State": "Jammu and Kashmir"
+  },
+  "KATIHAR": {
+    "Clay": 282.0,
+    "OrganicCarbon": 259.0,
+    "Sand": 280.0,
+    "SoilPH": 6.7,
+    "State": "Bihar"
+  },
+  "KAUSHAMBI": {
+    "Clay": 197.0,
+    "OrganicCarbon": 204.0,
+    "Sand": 360.0,
+    "SoilPH": 7.2,
+    "State": "Uttar Pradesh"
+  },
+  "KENDRAPARA": {
+    "Clay": 367.0,
+    "OrganicCarbon": 329.0,
+    "Sand": 190.0,
+    "SoilPH": 6.6,
+    "State": "Odisha"
+  },
+  "KENDUJHAR": {
+    "Clay": 326.0,
+    "OrganicCarbon": 245.0,
+    "Sand": 379.0,
+    "SoilPH": 6.0,
+    "State": "Odisha"
+  },
+  "KHAGARIA": {
+    "Clay": 287.0,
+    "OrganicCarbon": 245.0,
+    "Sand": 310.0,
+    "SoilPH": 6.9,
+    "State": "Bihar"
+  },
+  "KHAMMAM": {
+    "Clay": 276.0,
+    "OrganicCarbon": 255.0,
+    "Sand": 387.0,
+    "SoilPH": 6.5,
+    "State": "Andhra Pradesh"
+  },
+  "KHANDWA": {
+    "Clay": 398.0,
+    "OrganicCarbon": 175.0,
+    "Sand": 330.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "KHEDA": {
+    "Clay": 346.0,
+    "OrganicCarbon": 192.0,
+    "Sand": 337.0,
+    "SoilPH": 7.2,
+    "State": "Gujarat"
+  },
+  "KHERI": {
+    "Clay": 253.0,
+    "OrganicCarbon": 277.0,
+    "Sand": 375.0,
+    "SoilPH": 6.9,
+    "State": "Uttar Pradesh"
+  },
+  "KHORDHA": {
+    "Clay": 314.0,
+    "OrganicCarbon": 298.0,
+    "Sand": 355.0,
+    "SoilPH": 6.2,
+    "State": "Odisha"
+  },
+  "KHOWAI": {
+    "Clay": 305.0,
+    "OrganicCarbon": 311.0,
+    "Sand": 340.0,
+    "SoilPH": 5.5,
+    "State": "Tripura"
+  },
+  "KHUNTI": {
+    "Clay": 327.0,
+    "OrganicCarbon": 277.0,
+    "Sand": 320.0,
+    "SoilPH": 6.5,
+    "State": "Jharkhand"
+  },
+  "KINNAUR": {
+    "Clay": 175.0,
+    "OrganicCarbon": 447.0,
+    "Sand": 473.0,
+    "SoilPH": 6.5,
+    "State": "Himachal Pradesh"
+  },
+  "KIPHIRE": {
+    "Clay": 272.0,
+    "OrganicCarbon": 364.0,
+    "Sand": 317.0,
+    "SoilPH": 5.3,
+    "State": "Nagaland"
+  },
+  "KISHANGANJ": {
+    "Clay": 250.0,
+    "OrganicCarbon": 302.0,
+    "Sand": 343.0,
+    "SoilPH": 6.0,
+    "State": "Bihar"
+  },
+  "KISHTWAR": {
+    "Clay": 200.0,
+    "OrganicCarbon": 479.0,
+    "Sand": 353.0,
+    "SoilPH": 6.2,
+    "State": "Jammu and Kashmir"
+  },
+  "KODAGU": {
+    "Clay": 321.0,
+    "OrganicCarbon": 435.0,
+    "Sand": 426.0,
+    "SoilPH": 5.5,
+    "State": "Karnataka"
+  },
+  "KODERMA": {
+    "Clay": 303.0,
+    "OrganicCarbon": 229.0,
+    "Sand": 312.0,
+    "SoilPH": 6.2,
+    "State": "Jharkhand"
+  },
+  "KOHIMA": {
+    "Clay": 314.0,
+    "OrganicCarbon": 395.0,
+    "Sand": 334.0,
+    "SoilPH": 5.3,
+    "State": "Nagaland"
+  },
+  "KOKRAJHAR": {
+    "Clay": 259.0,
+    "OrganicCarbon": 293.0,
+    "Sand": 403.0,
+    "SoilPH": 5.3,
+    "State": "Assam"
+  },
+  "KOLASIB": {
+    "Clay": 308.0,
+    "OrganicCarbon": 386.0,
+    "Sand": 335.0,
+    "SoilPH": 5.2,
+    "State": "Mizoram"
+  },
+  "KORAPUT": {
+    "Clay": 248.0,
+    "OrganicCarbon": 311.0,
+    "Sand": 401.0,
+    "SoilPH": 5.6,
+    "State": "Odisha"
+  },
+  "KORBA": {
+    "Clay": 356.0,
+    "OrganicCarbon": 169.0,
+    "Sand": 320.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "KOTA": {
+    "Clay": 292.0,
+    "OrganicCarbon": 179.0,
+    "Sand": 357.0,
+    "SoilPH": 7.3,
+    "State": "Rajasthan"
+  },
+  "KOTTAYAM": {
+    "Clay": 308.0,
+    "OrganicCarbon": 341.0,
+    "Sand": 408.0,
+    "SoilPH": 5.3,
+    "State": "Kerala"
+  },
+  "KRA DAADI": {
+    "Clay": 292.0,
+    "OrganicCarbon": 398.0,
+    "Sand": 311.0,
+    "SoilPH": 5.2,
+    "State": "Arunachal Pradesh"
+  },
+  "KRISHNA": {
+    "Clay": 324.0,
+    "OrganicCarbon": 310.0,
+    "Sand": 329.0,
+    "SoilPH": 6.6,
+    "State": "Andhra Pradesh"
+  },
+  "KULGAM": {
+    "Clay": 279.0,
+    "OrganicCarbon": 407.0,
+    "Sand": 249.0,
+    "SoilPH": 6.2,
+    "State": "Jammu and Kashmir"
+  },
+  "KULLU": {
+    "Clay": 285.0,
+    "OrganicCarbon": 456.0,
+    "Sand": 421.0,
+    "SoilPH": 6.0,
+    "State": "Himachal Pradesh"
+  },
+  "KUPWARA": {
+    "Clay": 278.0,
+    "OrganicCarbon": 473.0,
+    "Sand": 316.0,
+    "SoilPH": 6.2,
+    "State": "Jammu and Kashmir"
+  },
+  "KURNOOL": {
+    "Clay": 285.0,
+    "OrganicCarbon": 199.0,
+    "Sand": 495.0,
+    "SoilPH": 7.2,
+    "State": "Andhra Pradesh"
+  },
+  "KURUNG KUMEY": {
+    "Clay": 305.0,
+    "OrganicCarbon": 334.0,
+    "Sand": 301.0,
+    "SoilPH": 5.5,
+    "State": "Arunachal Pradesh"
+  },
+  "KUSHI NAGAR": {
+    "Clay": 252.0,
+    "OrganicCarbon": 223.0,
+    "Sand": 374.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "LAHUL AND SPITI": {
+    "Clay": 295.0,
+    "OrganicCarbon": 473.0,
+    "Sand": 430.0,
+    "SoilPH": 5.9,
+    "State": "Himachal Pradesh"
+  },
+  "LAKHIMPUR": {
+    "Clay": 221.0,
+    "OrganicCarbon": 274.0,
+    "Sand": 393.0,
+    "SoilPH": 6.8,
+    "State": "Assam"
+  },
+  "LAKHISARAI": {
+    "Clay": 265.0,
+    "OrganicCarbon": 228.0,
+    "Sand": 282.0,
+    "SoilPH": 7.1,
+    "State": "Bihar"
+  },
+  "LALITPUR": {
+    "Clay": 261.0,
+    "OrganicCarbon": 182.0,
+    "Sand": 318.0,
+    "SoilPH": 7.5,
+    "State": "Uttar Pradesh"
+  },
+  "LATEHAR": {
+    "Clay": 395.0,
+    "OrganicCarbon": 226.0,
+    "Sand": 203.0,
+    "SoilPH": 6.6,
+    "State": "Jharkhand"
+  },
+  "LATUR": {
+    "Clay": 382.0,
+    "OrganicCarbon": 195.0,
+    "Sand": 315.0,
+    "SoilPH": 7.3,
+    "State": "Maharashtra"
+  },
+  "LAWNGTLAI": {
+    "Clay": 251.0,
+    "OrganicCarbon": 405.0,
+    "Sand": 381.0,
+    "SoilPH": 5.5,
+    "State": "Mizoram"
+  },
+  "LEH LADAKH": {
+    "Clay": 257.0,
+    "OrganicCarbon": 387.0,
+    "Sand": 259.0,
+    "SoilPH": 6.2,
+    "State": "Jammu and Kashmir"
+  },
+  "LEPARADA": {
+    "Clay": 275.0,
+    "OrganicCarbon": 420.0,
+    "Sand": 430.0,
+    "SoilPH": 5.0,
+    "State": "Arunachal Pradesh"
+  },
+  "LOHARDAGA": {
+    "Clay": 364.0,
+    "OrganicCarbon": 266.0,
+    "Sand": 289.0,
+    "SoilPH": 6.7,
+    "State": "Jharkhand"
+  },
+  "LOHIT": {
+    "Clay": 301.0,
+    "OrganicCarbon": 477.0,
+    "Sand": 408.0,
+    "SoilPH": 5.3,
+    "State": "Arunachal Pradesh"
+  },
+  "LONGDING": {
+    "Clay": 292.0,
+    "OrganicCarbon": 450.0,
+    "Sand": 412.0,
+    "SoilPH": 5.3,
+    "State": "Arunachal Pradesh"
+  },
+  "LONGLENG": {
+    "Clay": 294.0,
+    "OrganicCarbon": 434.0,
+    "Sand": 368.0,
+    "SoilPH": 5.2,
+    "State": "Nagaland"
+  },
+  "LOWER DIBANG VALLEY": {
+    "Clay": 329.0,
+    "OrganicCarbon": 453.0,
+    "Sand": 358.0,
+    "SoilPH": 5.2,
+    "State": "Arunachal Pradesh"
+  },
+  "LOWER SIANG": {
+    "Clay": 252.0,
+    "OrganicCarbon": 473.0,
+    "Sand": 445.0,
+    "SoilPH": 5.0,
+    "State": "Arunachal Pradesh"
+  },
+  "LOWER SUBANSIRI": {
+    "Clay": 320.0,
+    "OrganicCarbon": 400.0,
+    "Sand": 353.0,
+    "SoilPH": 5.3,
+    "State": "Arunachal Pradesh"
+  },
+  "LUNGLEI": {
+    "Clay": 340.0,
+    "OrganicCarbon": 463.0,
+    "Sand": 381.0,
+    "SoilPH": 5.3,
+    "State": "Mizoram"
+  },
+  "MADHEPURA": {
+    "Clay": 261.0,
+    "OrganicCarbon": 256.0,
+    "Sand": 302.0,
+    "SoilPH": 6.8,
+    "State": "Bihar"
+  },
+  "MADHUBANI": {
+    "Clay": 291.0,
+    "OrganicCarbon": 252.0,
+    "Sand": 303.0,
+    "SoilPH": 6.8,
+    "State": "Bihar"
+  },
+  "MAHABUBABAD": {
+    "Clay": 290.0,
+    "OrganicCarbon": 316.0,
+    "Sand": 416.0,
+    "SoilPH": 6.2,
+    "State": "Telangana"
+  },
+  "MAHARAJGANJ": {
+    "Clay": 277.0,
+    "OrganicCarbon": 246.0,
+    "Sand": 314.0,
+    "SoilPH": 6.8,
+    "State": "Uttar Pradesh"
+  },
+  "MAHASAMUND": {
+    "Clay": 369.0,
+    "OrganicCarbon": 236.0,
+    "Sand": 224.0,
+    "SoilPH": 7.2,
+    "State": "Chhattisgarh"
+  },
+  "MAHBUBNAGAR": {
+    "Clay": 352.0,
+    "OrganicCarbon": 257.0,
+    "Sand": 370.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "MAHENDRAGARH": {
+    "Clay": 255.0,
+    "OrganicCarbon": 158.0,
+    "Sand": 442.0,
+    "SoilPH": 7.8,
+    "State": "Haryana"
+  },
+  "MAHESANA": {
+    "Clay": 244.0,
+    "OrganicCarbon": 192.0,
+    "Sand": 388.0,
+    "SoilPH": 7.3,
+    "State": "Gujarat"
+  },
+  "MAHISAGAR": {
+    "Clay": 217.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 355.0,
+    "SoilPH": 7.3,
+    "State": "Gujarat"
+  },
+  "MAINPURI": {
+    "Clay": 201.0,
+    "OrganicCarbon": 223.0,
+    "Sand": 485.0,
+    "SoilPH": 9.0,
+    "State": "Uttar Pradesh"
+  },
+  "MAJULI": {
+    "Clay": 292.0,
+    "OrganicCarbon": 368.0,
+    "Sand": 434.0,
+    "SoilPH": 5.5,
+    "State": "Assam"
+  },
+  "MALAPPURAM": {
+    "Clay": 260.0,
+    "OrganicCarbon": 307.0,
+    "Sand": 474.0,
+    "SoilPH": 5.6,
+    "State": "Kerala"
+  },
+  "MALDAH": {
+    "Clay": 349.0,
+    "OrganicCarbon": 271.0,
+    "Sand": 278.0,
+    "SoilPH": 6.4,
+    "State": "West Bengal"
+  },
+  "MALKANGIRI": {
+    "Clay": 229.0,
+    "OrganicCarbon": 272.0,
+    "Sand": 437.0,
+    "SoilPH": 6.5,
+    "State": "Odisha"
+  },
+  "MAMIT": {
+    "Clay": 259.0,
+    "OrganicCarbon": 383.0,
+    "Sand": 315.0,
+    "SoilPH": 5.3,
+    "State": "Mizoram"
+  },
+  "MANDI": {
+    "Clay": 261.0,
+    "OrganicCarbon": 499.0,
+    "Sand": 305.0,
+    "SoilPH": 6.1,
+    "State": "Himachal Pradesh"
+  },
+  "MANDLA": {
+    "Clay": 411.0,
+    "OrganicCarbon": 220.0,
+    "Sand": 161.0,
+    "SoilPH": 7.1,
+    "State": "Madhya Pradesh"
+  },
+  "MANSA": {
+    "Clay": 206.0,
+    "OrganicCarbon": 177.0,
+    "Sand": 474.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "MARIGAON": {
+    "Clay": 274.0,
+    "OrganicCarbon": 273.0,
+    "Sand": 357.0,
+    "SoilPH": 5.6,
+    "State": "Assam"
+  },
+  "MATHURA": {
+    "Clay": 257.0,
+    "OrganicCarbon": 189.0,
+    "Sand": 424.0,
+    "SoilPH": 7.8,
+    "State": "Uttar Pradesh"
+  },
+  "MAYURBHANJ": {
+    "Clay": 290.0,
+    "OrganicCarbon": 356.0,
+    "Sand": 358.0,
+    "SoilPH": 6.0,
+    "State": "Odisha"
+  },
+  "MEDAK": {
+    "Clay": 327.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 343.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "MEDCHAL": {
+    "Clay": 261.0,
+    "OrganicCarbon": 189.0,
+    "Sand": 582.0,
+    "SoilPH": 6.3,
+    "State": "Telangana"
+  },
+  "MEDCHAL MALKAJGIRI": {
+    "Clay": 261.0,
+    "OrganicCarbon": 189.0,
+    "Sand": 582.0,
+    "SoilPH": 6.3,
+    "State": "Telangana"
+  },
+  "MEERUT": {
+    "Clay": 200.0,
+    "OrganicCarbon": 231.0,
+    "Sand": 395.0,
+    "SoilPH": 7.5,
+    "State": "Uttar Pradesh"
+  },
+  "MEWAT": {
+    "Clay": 221.0,
+    "OrganicCarbon": 197.0,
+    "Sand": 497.0,
+    "SoilPH": 7.5,
+    "State": "Haryana"
+  },
+  "MIRZAPUR": {
+    "Clay": 366.0,
+    "OrganicCarbon": 194.0,
+    "Sand": 316.0,
+    "SoilPH": 7.3,
+    "State": "Uttar Pradesh"
+  },
+  "MOGA": {
+    "Clay": 250.0,
+    "OrganicCarbon": 170.0,
+    "Sand": 421.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "MOKOKCHUNG": {
+    "Clay": 300.0,
+    "OrganicCarbon": 386.0,
+    "Sand": 369.0,
+    "SoilPH": 5.1,
+    "State": "Nagaland"
+  },
+  "MON": {
+    "Clay": 304.0,
+    "OrganicCarbon": 411.0,
+    "Sand": 408.0,
+    "SoilPH": 5.0,
+    "State": "Nagaland"
+  },
+  "MORADABAD": {
+    "Clay": 256.0,
+    "OrganicCarbon": 281.0,
+    "Sand": 363.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "MORENA": {
+    "Clay": 287.0,
+    "OrganicCarbon": 203.0,
+    "Sand": 428.0,
+    "SoilPH": 7.4,
+    "State": "Madhya Pradesh"
+  },
+  "MUKTSAR": {
+    "Clay": 232.0,
+    "OrganicCarbon": 162.0,
+    "Sand": 475.0,
+    "SoilPH": 7.8,
+    "State": "Punjab"
+  },
+  "MULUGU": {
+    "Clay": 269.0,
+    "OrganicCarbon": 231.0,
+    "Sand": 367.0,
+    "SoilPH": 6.9,
+    "State": "Telangana"
+  },
+  "MUNGER": {
+    "Clay": 238.0,
+    "OrganicCarbon": 275.0,
+    "Sand": 388.0,
+    "SoilPH": 6.1,
+    "State": "Bihar"
+  },
+  "MUZAFFARNAGAR": {
+    "Clay": 240.0,
+    "OrganicCarbon": 252.0,
+    "Sand": 384.0,
+    "SoilPH": 7.3,
+    "State": "Uttar Pradesh"
+  },
+  "MUZAFFARPUR": {
+    "Clay": 255.0,
+    "OrganicCarbon": 239.0,
+    "Sand": 319.0,
+    "SoilPH": 6.9,
+    "State": "Bihar"
+  },
+  "NABARANGPUR": {
+    "Clay": 296.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 406.0,
+    "SoilPH": 6.2,
+    "State": "Odisha"
+  },
+  "NADIA": {
+    "Clay": 385.0,
+    "OrganicCarbon": 306.0,
+    "Sand": 132.0,
+    "SoilPH": 6.7,
+    "State": "West Bengal"
+  },
+  "NAGAON": {
+    "Clay": 311.0,
+    "OrganicCarbon": 263.0,
+    "Sand": 349.0,
+    "SoilPH": 5.5,
+    "State": "Assam"
+  },
+  "NAGAPATTINAM": {
+    "Clay": 331.0,
+    "OrganicCarbon": 348.0,
+    "Sand": 327.0,
+    "SoilPH": 6.9,
+    "State": "Tamil Nadu"
+  },
+  "NAGARKURNOOL": {
+    "Clay": 308.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 366.0,
+    "SoilPH": 6.9,
+    "State": "Telangana"
+  },
+  "NAGAUR": {
+    "Clay": 249.0,
+    "OrganicCarbon": 154.0,
+    "Sand": 601.0,
+    "SoilPH": 7.6,
+    "State": "Rajasthan"
+  },
+  "NAINITAL": {
+    "Clay": 213.0,
+    "OrganicCarbon": 345.0,
+    "Sand": 348.0,
+    "SoilPH": 6.2,
+    "State": "Uttarakhand"
+  },
+  "NALANDA": {
+    "Clay": 261.0,
+    "OrganicCarbon": 223.0,
+    "Sand": 290.0,
+    "SoilPH": 7.3,
+    "State": "Bihar"
+  },
+  "NALBARI": {
+    "Clay": 267.0,
+    "OrganicCarbon": 278.0,
+    "Sand": 340.0,
+    "SoilPH": 5.3,
+    "State": "Assam"
+  },
+  "NALGONDA": {
+    "Clay": 327.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 343.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "NAMAKKAL": {
+    "Clay": 312.0,
+    "OrganicCarbon": 273.0,
+    "Sand": 396.0,
+    "SoilPH": 7.0,
+    "State": "Tamil Nadu"
+  },
+  "NAMSAI": {
+    "Clay": 320.0,
+    "OrganicCarbon": 415.0,
+    "Sand": 388.0,
+    "SoilPH": 5.0,
+    "State": "Arunachal Pradesh"
+  },
+  "NANDED": {
+    "Clay": 399.0,
+    "OrganicCarbon": 187.0,
+    "Sand": 286.0,
+    "SoilPH": 7.2,
+    "State": "Maharashtra"
+  },
+  "NANDURBAR": {
+    "Clay": 372.0,
+    "OrganicCarbon": 168.0,
+    "Sand": 327.0,
+    "SoilPH": 7.0,
+    "State": "Maharashtra"
+  },
+  "NARAYANAPET": {
+    "Clay": 344.0,
+    "OrganicCarbon": 221.0,
+    "Sand": 328.0,
+    "SoilPH": 7.1,
+    "State": "Telangana"
+  },
+  "NARAYANPUR": {
+    "Clay": 258.0,
+    "OrganicCarbon": 363.0,
+    "Sand": 438.0,
+    "SoilPH": 5.6,
+    "State": "Chhattisgarh"
+  },
+  "NAWADA": {
+    "Clay": 295.0,
+    "OrganicCarbon": 222.0,
+    "Sand": 261.0,
+    "SoilPH": 7.1,
+    "State": "Bihar"
+  },
+  "NAWANSHAHR": {
+    "Clay": 246.0,
+    "OrganicCarbon": 233.0,
+    "Sand": 458.0,
+    "SoilPH": 7.6,
+    "State": "Punjab"
+  },
+  "NAYAGARH": {
+    "Clay": 323.0,
+    "OrganicCarbon": 283.0,
+    "Sand": 370.0,
+    "SoilPH": 6.0,
+    "State": "Odisha"
+  },
+  "NEEMUCH": {
+    "Clay": 350.0,
+    "OrganicCarbon": 168.0,
+    "Sand": 324.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "NICOBARS": {
+    "Clay": 337.0,
+    "OrganicCarbon": 381.0,
+    "Sand": 377.0,
+    "SoilPH": 5.6,
+    "State": "Andaman and Nicobar Islands"
+  },
+  "NIRMAL": {
+    "Clay": 373.0,
+    "OrganicCarbon": 196.0,
+    "Sand": 277.0,
+    "SoilPH": 7.1,
+    "State": "Telangana"
+  },
+  "NIWARI": {
+    "Clay": 225.0,
+    "OrganicCarbon": 180.0,
+    "Sand": 511.0,
+    "SoilPH": 7.4,
+    "State": "Madhya Pradesh"
+  },
+  "NIZAMABAD": {
+    "Clay": 293.0,
+    "OrganicCarbon": 301.0,
+    "Sand": 336.0,
+    "SoilPH": 6.6,
+    "State": "Andhra Pradesh"
+  },
+  "NORTH AND MIDDLE ANDAMAN": {
+    "Clay": 337.0,
+    "OrganicCarbon": 381.0,
+    "Sand": 377.0,
+    "SoilPH": 5.6,
+    "State": "Andaman and Nicobar Islands"
+  },
+  "NORTH DISTRICT": {
+    "Clay": 167.0,
+    "OrganicCarbon": 341.0,
+    "Sand": 510.0,
+    "SoilPH": 7.0,
+    "State": "Sikkim"
+  },
+  "NORTH GARO HILLS": {
+    "Clay": 272.0,
+    "OrganicCarbon": 384.0,
+    "Sand": 389.0,
+    "SoilPH": 4.8,
+    "State": "Meghalaya"
+  },
+  "NORTH GOA": {
+    "Clay": 334.0,
+    "OrganicCarbon": 326.0,
+    "Sand": 367.0,
+    "SoilPH": 5.7,
+    "State": "Goa"
+  },
+  "NORTH TRIPURA": {
+    "Clay": 294.0,
+    "OrganicCarbon": 325.0,
+    "Sand": 355.0,
+    "SoilPH": 5.3,
+    "State": "Tripura"
+  },
+  "NUAPADA": {
+    "Clay": 407.0,
+    "OrganicCarbon": 230.0,
+    "Sand": 283.0,
+    "SoilPH": 6.9,
+    "State": "Odisha"
+  },
+  "OSMANABAD": {
+    "Clay": 349.0,
+    "OrganicCarbon": 176.0,
+    "Sand": 316.0,
+    "SoilPH": 7.3,
+    "State": "Maharashtra"
+  },
+  "PAKKE KESSANG": {
+    "Clay": 315.0,
+    "OrganicCarbon": 383.0,
+    "Sand": 266.0,
+    "SoilPH": 5.2,
+    "State": "Arunachal Pradesh"
+  },
+  "PAKUR": {
+    "Clay": 289.0,
+    "OrganicCarbon": 225.0,
+    "Sand": 304.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "PALAMU": {
+    "Clay": 388.0,
+    "OrganicCarbon": 231.0,
+    "Sand": 196.0,
+    "SoilPH": 6.4,
+    "State": "Jharkhand"
+  },
+  "PALGHAR": {
+    "Clay": 346.0,
+    "OrganicCarbon": 316.0,
+    "Sand": 351.0,
+    "SoilPH": 6.0,
+    "State": "Maharashtra"
+  },
+  "PALI": {
+    "Clay": 251.0,
+    "OrganicCarbon": 159.0,
+    "Sand": 507.0,
+    "SoilPH": 7.3,
+    "State": "Rajasthan"
+  },
+  "PALWAL": {
+    "Clay": 237.0,
+    "OrganicCarbon": 190.0,
+    "Sand": 471.0,
+    "SoilPH": 8.5,
+    "State": "Haryana"
+  },
+  "PANCH MAHALS": {
+    "Clay": 292.0,
+    "OrganicCarbon": 176.0,
+    "Sand": 394.0,
+    "SoilPH": 7.0,
+    "State": "Gujarat"
+  },
+  "PANCHKULA": {
+    "Clay": 240.0,
+    "OrganicCarbon": 306.0,
+    "Sand": 405.0,
+    "SoilPH": 6.8,
+    "State": "Haryana"
+  },
+  "PANNA": {
+    "Clay": 375.0,
+    "OrganicCarbon": 184.0,
+    "Sand": 181.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "PAPUM PARE": {
+    "Clay": 316.0,
+    "OrganicCarbon": 396.0,
+    "Sand": 307.0,
+    "SoilPH": 5.2,
+    "State": "Arunachal Pradesh"
+  },
+  "PARBHANI": {
+    "Clay": 415.0,
+    "OrganicCarbon": 179.0,
+    "Sand": 280.0,
+    "SoilPH": 7.3,
+    "State": "Maharashtra"
+  },
+  "PASHCHIM CHAMPARAN": {
+    "Clay": 260.0,
+    "OrganicCarbon": 278.0,
+    "Sand": 336.0,
+    "SoilPH": 6.7,
+    "State": "Bihar"
+  },
+  "PATAN": {
+    "Clay": 189.0,
+    "OrganicCarbon": 166.0,
+    "Sand": 418.0,
+    "SoilPH": 7.4,
+    "State": "Gujarat"
+  },
+  "PATHANAMTHITTA": {
+    "Clay": 329.0,
+    "OrganicCarbon": 425.0,
+    "Sand": 364.0,
+    "SoilPH": 5.1,
+    "State": "Kerala"
+  },
+  "PATHANKOT": {
+    "Clay": 241.0,
+    "OrganicCarbon": 317.0,
+    "Sand": 376.0,
+    "SoilPH": 6.7,
+    "State": "Punjab"
+  },
+  "PATIALA": {
+    "Clay": 377.0,
+    "OrganicCarbon": 211.0,
+    "Sand": 216.0,
+    "SoilPH": 8.1,
+    "State": "Punjab"
+  },
+  "PAURI GARHWAL": {
+    "Clay": 234.0,
+    "OrganicCarbon": 405.0,
+    "Sand": 359.0,
+    "SoilPH": 6.1,
+    "State": "Uttarakhand"
+  },
+  "PEDDAPALLI": {
+    "Clay": 362.0,
+    "OrganicCarbon": 252.0,
+    "Sand": 305.0,
+    "SoilPH": 7.0,
+    "State": "Telangana"
+  },
+  "PERAMBALUR": {
+    "Clay": 351.0,
+    "OrganicCarbon": 287.0,
+    "Sand": 365.0,
+    "SoilPH": 7.1,
+    "State": "Tamil Nadu"
+  },
+  "PEREN": {
+    "Clay": 329.0,
+    "OrganicCarbon": 491.0,
+    "Sand": 305.0,
+    "SoilPH": 5.1,
+    "State": "Nagaland"
+  },
+  "PHEK": {
+    "Clay": 346.0,
+    "OrganicCarbon": 398.0,
+    "Sand": 256.0,
+    "SoilPH": 5.3,
+    "State": "Nagaland"
+  },
+  "PILIBHIT": {
+    "Clay": 243.0,
+    "OrganicCarbon": 274.0,
+    "Sand": 383.0,
+    "SoilPH": 6.9,
+    "State": "Uttar Pradesh"
+  },
+  "PITHORAGARH": {
+    "Clay": 252.0,
+    "OrganicCarbon": 223.0,
+    "Sand": 374.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "PONDICHERRY": {
+    "Clay": 292.0,
+    "OrganicCarbon": 294.0,
+    "Sand": 371.0,
+    "SoilPH": 6.6,
+    "State": "Puducherry"
+  },
+  "POONCH": {
+    "Clay": 293.0,
+    "OrganicCarbon": 441.0,
+    "Sand": 349.0,
+    "SoilPH": 6.3,
+    "State": "Jammu and Kashmir"
+  },
+  "PRAKASAM": {
+    "Clay": 307.0,
+    "OrganicCarbon": 296.0,
+    "Sand": 361.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "PRATAPGARH": {
+    "Clay": 215.0,
+    "OrganicCarbon": 200.0,
+    "Sand": 328.0,
+    "SoilPH": 7.2,
+    "State": "Uttar Pradesh"
+  },
+  "PUDUKKOTTAI": {
+    "Clay": 335.0,
+    "OrganicCarbon": 279.0,
+    "Sand": 378.0,
+    "SoilPH": 7.5,
+    "State": "Tamil Nadu"
+  },
+  "PULWAMA": {
+    "Clay": 272.0,
+    "OrganicCarbon": 411.0,
+    "Sand": 198.0,
+    "SoilPH": 6.5,
+    "State": "Jammu and Kashmir"
+  },
+  "PURBA BARDHAMAN": {
+    "Clay": 374.0,
+    "OrganicCarbon": 285.0,
+    "Sand": 211.0,
+    "SoilPH": 6.2,
+    "State": "West Bengal"
+  },
+  "PURBI CHAMPARAN": {
+    "Clay": 237.0,
+    "OrganicCarbon": 235.0,
+    "Sand": 285.0,
+    "SoilPH": 6.9,
+    "State": "Bihar"
+  },
+  "PURULIA": {
+    "Clay": 333.0,
+    "OrganicCarbon": 241.0,
+    "Sand": 301.0,
+    "SoilPH": 6.5,
+    "State": "West Bengal"
+  },
+  "RAE BARELI": {
+    "Clay": 252.0,
+    "OrganicCarbon": 198.0,
+    "Sand": 353.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "RAICHUR": {
+    "Clay": 374.0,
+    "OrganicCarbon": 206.0,
+    "Sand": 319.0,
+    "SoilPH": 7.2,
+    "State": "Karnataka"
+  },
+  "RAIGAD": {
+    "Clay": 319.0,
+    "OrganicCarbon": 334.0,
+    "Sand": 387.0,
+    "SoilPH": 5.9,
+    "State": "Maharashtra"
+  },
+  "RAIGARH": {
+    "Clay": 387.0,
+    "OrganicCarbon": 236.0,
+    "Sand": 242.0,
+    "SoilPH": 6.8,
+    "State": "Chhattisgarh"
+  },
+  "RAIPUR": {
+    "Clay": 248.0,
+    "OrganicCarbon": 189.0,
+    "Sand": 444.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "RAISEN": {
+    "Clay": 422.0,
+    "OrganicCarbon": 218.0,
+    "Sand": 259.0,
+    "SoilPH": 6.3,
+    "State": "Madhya Pradesh"
+  },
+  "RAJANNA": {
+    "Clay": 370.0,
+    "OrganicCarbon": 190.0,
+    "Sand": 308.0,
+    "SoilPH": 7.1,
+    "State": "Telangana"
+  },
+  "RAJAURI": {
+    "Clay": 241.0,
+    "OrganicCarbon": 371.0,
+    "Sand": 350.0,
+    "SoilPH": 6.3,
+    "State": "Jammu and Kashmir"
+  },
+  "RAJGARH": {
+    "Clay": 366.0,
+    "OrganicCarbon": 172.0,
+    "Sand": 290.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "RAJNANDGAON": {
+    "Clay": 390.0,
+    "OrganicCarbon": 202.0,
+    "Sand": 259.0,
+    "SoilPH": 7.0,
+    "State": "Chhattisgarh"
+  },
+  "RAJSAMAND": {
+    "Clay": 346.0,
+    "OrganicCarbon": 158.0,
+    "Sand": 369.0,
+    "SoilPH": 7.4,
+    "State": "Rajasthan"
+  },
+  "RAMANAGARA": {
+    "Clay": 287.0,
+    "OrganicCarbon": 299.0,
+    "Sand": 424.0,
+    "SoilPH": 6.4,
+    "State": "Karnataka"
+  },
+  "RAMANATHAPURAM": {
+    "Clay": 334.0,
+    "OrganicCarbon": 344.0,
+    "Sand": 326.0,
+    "SoilPH": 7.2,
+    "State": "Tamil Nadu"
+  },
+  "RAMBAN": {
+    "Clay": 230.0,
+    "OrganicCarbon": 462.0,
+    "Sand": 367.0,
+    "SoilPH": 6.1,
+    "State": "Jammu and Kashmir"
+  },
+  "RAMGARH": {
+    "Clay": 372.0,
+    "OrganicCarbon": 266.0,
+    "Sand": 260.0,
+    "SoilPH": 6.5,
+    "State": "Jharkhand"
+  },
+  "RAMPUR": {
+    "Clay": 230.0,
+    "OrganicCarbon": 255.0,
+    "Sand": 354.0,
+    "SoilPH": 7.0,
+    "State": "Uttar Pradesh"
+  },
+  "RANCHI": {
+    "Clay": 249.0,
+    "OrganicCarbon": 213.0,
+    "Sand": 285.0,
+    "SoilPH": 7.4,
+    "State": "Bihar"
+  },
+  "RANGAREDDI": {
+    "Clay": 327.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 343.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "RATLAM": {
+    "Clay": 437.0,
+    "OrganicCarbon": 165.0,
+    "Sand": 195.0,
+    "SoilPH": 7.4,
+    "State": "Madhya Pradesh"
+  },
+  "RATNAGIRI": {
+    "Clay": 373.0,
+    "OrganicCarbon": 315.0,
+    "Sand": 335.0,
+    "SoilPH": 6.2,
+    "State": "Maharashtra"
+  },
+  "RAYAGADA": {
+    "Clay": 258.0,
+    "OrganicCarbon": 400.0,
+    "Sand": 404.0,
+    "SoilPH": 5.8,
+    "State": "Odisha"
+  },
+  "REASI": {
+    "Clay": 219.0,
+    "OrganicCarbon": 359.0,
+    "Sand": 404.0,
+    "SoilPH": 6.1,
+    "State": "Jammu and Kashmir"
+  },
+  "REWA": {
+    "Clay": 387.0,
+    "OrganicCarbon": 178.0,
+    "Sand": 269.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "RI BHOI": {
+    "Clay": 297.0,
+    "OrganicCarbon": 388.0,
+    "Sand": 412.0,
+    "SoilPH": 5.1,
+    "State": "Meghalaya"
+  },
+  "ROHTAS": {
+    "Clay": 311.0,
+    "OrganicCarbon": 214.0,
+    "Sand": 288.0,
+    "SoilPH": 7.2,
+    "State": "Bihar"
+  },
+  "RUDRA PRAYAG": {
+    "Clay": 248.0,
+    "OrganicCarbon": 545.0,
+    "Sand": 384.0,
+    "SoilPH": 5.8,
+    "State": "Uttarakhand"
+  },
+  "RUPNAGAR": {
+    "Clay": 232.0,
+    "OrganicCarbon": 277.0,
+    "Sand": 346.0,
+    "SoilPH": 7.2,
+    "State": "Punjab"
+  },
+  "SABAR KANTHA": {
+    "Clay": 284.0,
+    "OrganicCarbon": 200.0,
+    "Sand": 368.0,
+    "SoilPH": 7.5,
+    "State": "Gujarat"
+  },
+  "SAGAR": {
+    "Clay": 399.0,
+    "OrganicCarbon": 179.0,
+    "Sand": 223.0,
+    "SoilPH": 7.1,
+    "State": "Madhya Pradesh"
+  },
+  "SAHARANPUR": {
+    "Clay": 239.0,
+    "OrganicCarbon": 308.0,
+    "Sand": 401.0,
+    "SoilPH": 6.8,
+    "State": "Uttar Pradesh"
+  },
+  "SAHARSA": {
+    "Clay": 295.0,
+    "OrganicCarbon": 253.0,
+    "Sand": 325.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "SAHEBGANJ": {
+    "Clay": 203.0,
+    "OrganicCarbon": 325.0,
+    "Sand": 472.0,
+    "SoilPH": 6.2,
+    "State": "Jharkhand"
+  },
+  "SAIHA": {
+    "Clay": 320.0,
+    "OrganicCarbon": 408.0,
+    "Sand": 341.0,
+    "SoilPH": 5.3,
+    "State": "Mizoram"
+  },
+  "SAMBA": {
+    "Clay": 222.0,
+    "OrganicCarbon": 323.0,
+    "Sand": 362.0,
+    "SoilPH": 7.2,
+    "State": "Jammu and Kashmir"
+  },
+  "SAMBALPUR": {
+    "Clay": 336.0,
+    "OrganicCarbon": 290.0,
+    "Sand": 214.0,
+    "SoilPH": 6.9,
+    "State": "Odisha"
+  },
+  "SAMBHAL": {
+    "Clay": 231.0,
+    "OrganicCarbon": 234.0,
+    "Sand": 442.0,
+    "SoilPH": 7.3,
+    "State": "Uttar Pradesh"
+  },
+  "SANGRUR": {
+    "Clay": 260.0,
+    "OrganicCarbon": 178.0,
+    "Sand": 363.0,
+    "SoilPH": 8.0,
+    "State": "Punjab"
+  },
+  "SANT KABEER NAGAR": {
+    "Clay": 252.0,
+    "OrganicCarbon": 223.0,
+    "Sand": 374.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "SANT RAVIDAS NAGAR": {
+    "Clay": 272.0,
+    "OrganicCarbon": 203.0,
+    "Sand": 313.0,
+    "SoilPH": 7.3,
+    "State": "Uttar Pradesh"
+  },
+  "SARAIKELA KHARSAWAN": {
+    "Clay": 373.0,
+    "OrganicCarbon": 275.0,
+    "Sand": 311.0,
+    "SoilPH": 6.3,
+    "State": "Jharkhand"
+  },
+  "SARAN": {
+    "Clay": 248.0,
+    "OrganicCarbon": 223.0,
+    "Sand": 329.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "SATARA": {
+    "Clay": 438.0,
+    "OrganicCarbon": 236.0,
+    "Sand": 341.0,
+    "SoilPH": 6.9,
+    "State": "Maharashtra"
+  },
+  "SATNA": {
+    "Clay": 312.0,
+    "OrganicCarbon": 180.0,
+    "Sand": 259.0,
+    "SoilPH": 7.4,
+    "State": "Madhya Pradesh"
+  },
+  "SAWAI MADHOPUR": {
+    "Clay": 265.0,
+    "OrganicCarbon": 189.0,
+    "Sand": 480.0,
+    "SoilPH": 7.4,
+    "State": "Rajasthan"
+  },
+  "SEHORE": {
+    "Clay": 421.0,
+    "OrganicCarbon": 193.0,
+    "Sand": 221.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "SENAPATI": {
+    "Clay": 279.0,
+    "OrganicCarbon": 394.0,
+    "Sand": 307.0,
+    "SoilPH": 5.9,
+    "State": "Manipur"
+  },
+  "SEONI": {
+    "Clay": 377.0,
+    "OrganicCarbon": 196.0,
+    "Sand": 169.0,
+    "SoilPH": 7.1,
+    "State": "Madhya Pradesh"
+  },
+  "SEPAHIJALA": {
+    "Clay": 298.0,
+    "OrganicCarbon": 301.0,
+    "Sand": 317.0,
+    "SoilPH": 5.5,
+    "State": "Tripura"
+  },
+  "SERCHHIP": {
+    "Clay": 311.0,
+    "OrganicCarbon": 420.0,
+    "Sand": 281.0,
+    "SoilPH": 5.4,
+    "State": "Mizoram"
+  },
+  "SHAHDOL": {
+    "Clay": 434.0,
+    "OrganicCarbon": 201.0,
+    "Sand": 203.0,
+    "SoilPH": 7.2,
+    "State": "Madhya Pradesh"
+  },
+  "SHAHID BHAGAT SINGH NAGAR": {
+    "Clay": 235.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 427.0,
+    "SoilPH": 7.9,
+    "State": "Punjab"
+  },
+  "SHAHJAHANPUR": {
+    "Clay": 181.0,
+    "OrganicCarbon": 280.0,
+    "Sand": 384.0,
+    "SoilPH": 7.2,
+    "State": "Uttar Pradesh"
+  },
+  "SHAJAPUR": {
+    "Clay": 393.0,
+    "OrganicCarbon": 172.0,
+    "Sand": 230.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "SHAMLI": {
+    "Clay": 214.0,
+    "OrganicCarbon": 230.0,
+    "Sand": 409.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "SHEIKHPURA": {
+    "Clay": 255.0,
+    "OrganicCarbon": 212.0,
+    "Sand": 281.0,
+    "SoilPH": 7.1,
+    "State": "Bihar"
+  },
+  "SHEOHAR": {
+    "Clay": 309.0,
+    "OrganicCarbon": 245.0,
+    "Sand": 285.0,
+    "SoilPH": 6.8,
+    "State": "Bihar"
+  },
+  "SHI YOMI": {
+    "Clay": 283.0,
+    "OrganicCarbon": 411.0,
+    "Sand": 344.0,
+    "SoilPH": 5.3,
+    "State": "Arunachal Pradesh"
+  },
+  "SHIMLA": {
+    "Clay": 258.0,
+    "OrganicCarbon": 508.0,
+    "Sand": 372.0,
+    "SoilPH": 6.2,
+    "State": "Himachal Pradesh"
+  },
+  "SHIMOGA": {
+    "Clay": 306.0,
+    "OrganicCarbon": 296.0,
+    "Sand": 433.0,
+    "SoilPH": 6.2,
+    "State": "Karnataka"
+  },
+  "SHIVPURI": {
+    "Clay": 279.0,
+    "OrganicCarbon": 192.0,
+    "Sand": 386.0,
+    "SoilPH": 7.0,
+    "State": "Madhya Pradesh"
+  },
+  "SHOPIAN": {
+    "Clay": 297.0,
+    "OrganicCarbon": 458.0,
+    "Sand": 324.0,
+    "SoilPH": 6.0,
+    "State": "Jammu and Kashmir"
+  },
+  "SIANG": {
+    "Clay": 296.0,
+    "OrganicCarbon": 392.0,
+    "Sand": 374.0,
+    "SoilPH": 5.3,
+    "State": "Arunachal Pradesh"
+  },
+  "SIDDHARTH NAGAR": {
+    "Clay": 260.0,
+    "OrganicCarbon": 241.0,
+    "Sand": 302.0,
+    "SoilPH": 7.1,
+    "State": "Uttar Pradesh"
+  },
+  "SIDDIPET": {
+    "Clay": 356.0,
+    "OrganicCarbon": 209.0,
+    "Sand": 381.0,
+    "SoilPH": 7.1,
+    "State": "Telangana"
+  },
+  "SIDHI": {
+    "Clay": 377.0,
+    "OrganicCarbon": 176.0,
+    "Sand": 235.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "SIKAR": {
+    "Clay": 243.0,
+    "OrganicCarbon": 155.0,
+    "Sand": 484.0,
+    "SoilPH": 7.5,
+    "State": "Rajasthan"
+  },
+  "SIMDEGA": {
+    "Clay": 386.0,
+    "OrganicCarbon": 258.0,
+    "Sand": 267.0,
+    "SoilPH": 6.3,
+    "State": "Jharkhand"
+  },
+  "SINDHUDURG": {
+    "Clay": 340.0,
+    "OrganicCarbon": 350.0,
+    "Sand": 344.0,
+    "SoilPH": 6.2,
+    "State": "Maharashtra"
+  },
+  "SIRMAUR": {
+    "Clay": 254.0,
+    "OrganicCarbon": 470.0,
+    "Sand": 392.0,
+    "SoilPH": 5.6,
+    "State": "Himachal Pradesh"
+  },
+  "SIROHI": {
+    "Clay": 243.0,
+    "OrganicCarbon": 177.0,
+    "Sand": 397.0,
+    "SoilPH": 7.4,
+    "State": "Rajasthan"
+  },
+  "SIRSA": {
+    "Clay": 195.0,
+    "OrganicCarbon": 170.0,
+    "Sand": 510.0,
+    "SoilPH": 7.9,
+    "State": "Haryana"
+  },
+  "SITAMARHI": {
+    "Clay": 234.0,
+    "OrganicCarbon": 239.0,
+    "Sand": 290.0,
+    "SoilPH": 6.9,
+    "State": "Bihar"
+  },
+  "SITAPUR": {
+    "Clay": 252.0,
+    "OrganicCarbon": 208.0,
+    "Sand": 390.0,
+    "SoilPH": 7.0,
+    "State": "Uttar Pradesh"
+  },
+  "SIVAGANGA": {
+    "Clay": 288.0,
+    "OrganicCarbon": 303.0,
+    "Sand": 385.0,
+    "SoilPH": 7.1,
+    "State": "Tamil Nadu"
+  },
+  "SIWAN": {
+    "Clay": 301.0,
+    "OrganicCarbon": 214.0,
+    "Sand": 319.0,
+    "SoilPH": 7.2,
+    "State": "Bihar"
+  },
+  "SOLAN": {
+    "Clay": 233.0,
+    "OrganicCarbon": 410.0,
+    "Sand": 396.0,
+    "SoilPH": 6.3,
+    "State": "Himachal Pradesh"
+  },
+  "SOLAPUR": {
+    "Clay": 513.0,
+    "OrganicCarbon": 192.0,
+    "Sand": 249.0,
+    "SoilPH": 7.2,
+    "State": "Maharashtra"
+  },
+  "SONBHADRA": {
+    "Clay": 373.0,
+    "OrganicCarbon": 221.0,
+    "Sand": 202.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "SONEPUR": {
+    "Clay": 325.0,
+    "OrganicCarbon": 242.0,
+    "Sand": 302.0,
+    "SoilPH": 6.8,
+    "State": "Odisha"
+  },
+  "SONITPUR": {
+    "Clay": 308.0,
+    "OrganicCarbon": 299.0,
+    "Sand": 334.0,
+    "SoilPH": 5.3,
+    "State": "Assam"
+  },
+  "SOUTH ANDAMANS": {
+    "Clay": 337.0,
+    "OrganicCarbon": 381.0,
+    "Sand": 377.0,
+    "SoilPH": 5.6,
+    "State": "Andaman and Nicobar Islands"
+  },
+  "SOUTH DISTRICT": {
+    "Clay": 232.0,
+    "OrganicCarbon": 435.0,
+    "Sand": 386.0,
+    "SoilPH": 5.3,
+    "State": "Sikkim"
+  },
+  "SOUTH GARO HILLS": {
+    "Clay": 265.0,
+    "OrganicCarbon": 393.0,
+    "Sand": 401.0,
+    "SoilPH": 5.1,
+    "State": "Meghalaya"
+  },
+  "SOUTH TRIPURA": {
+    "Clay": 320.0,
+    "OrganicCarbon": 303.0,
+    "Sand": 325.0,
+    "SoilPH": 5.4,
+    "State": "Tripura"
+  },
+  "SOUTH WEST GARO HILLS": {
+    "Clay": 288.0,
+    "OrganicCarbon": 343.0,
+    "Sand": 387.0,
+    "SoilPH": 5.2,
+    "State": "Meghalaya"
+  },
+  "SOUTH WEST KHASI HILLS": {
+    "Clay": 285.0,
+    "OrganicCarbon": 492.0,
+    "Sand": 376.0,
+    "SoilPH": 5.0,
+    "State": "Meghalaya"
+  },
+  "SPSR NELLORE": {
+    "Clay": 318.0,
+    "OrganicCarbon": 284.0,
+    "Sand": 370.0,
+    "SoilPH": 6.7,
+    "State": "Andhra Pradesh"
+  },
+  "SRIKAKULAM": {
+    "Clay": 301.0,
+    "OrganicCarbon": 331.0,
+    "Sand": 403.0,
+    "SoilPH": 6.3,
+    "State": "Andhra Pradesh"
+  },
+  "SUKMA": {
+    "Clay": 284.0,
+    "OrganicCarbon": 299.0,
+    "Sand": 400.0,
+    "SoilPH": 5.9,
+    "State": "Chhattisgarh"
+  },
+  "SULTANPUR": {
+    "Clay": 281.0,
+    "OrganicCarbon": 203.0,
+    "Sand": 338.0,
+    "SoilPH": 7.5,
+    "State": "Uttar Pradesh"
+  },
+  "SUNDARGARH": {
+    "Clay": 368.0,
+    "OrganicCarbon": 291.0,
+    "Sand": 262.0,
+    "SoilPH": 6.5,
+    "State": "Odisha"
+  },
+  "SUPAUL": {
+    "Clay": 273.0,
+    "OrganicCarbon": 253.0,
+    "Sand": 315.0,
+    "SoilPH": 6.8,
+    "State": "Bihar"
+  },
+  "SURAJPUR": {
+    "Clay": 412.0,
+    "OrganicCarbon": 220.0,
+    "Sand": 147.0,
+    "SoilPH": 7.4,
+    "State": "Chhattisgarh"
+  },
+  "SURENDRANAGAR": {
+    "Clay": 317.0,
+    "OrganicCarbon": 195.0,
+    "Sand": 374.0,
+    "SoilPH": 7.4,
+    "State": "Gujarat"
+  },
+  "SURGUJA": {
+    "Clay": 447.0,
+    "OrganicCarbon": 225.0,
+    "Sand": 195.0,
+    "SoilPH": 7.2,
+    "State": "Chhattisgarh"
+  },
+  "SURYAPET": {
+    "Clay": 297.0,
+    "OrganicCarbon": 210.0,
+    "Sand": 393.0,
+    "SoilPH": 6.9,
+    "State": "Telangana"
+  },
+  "TAMENGLONG": {
+    "Clay": 318.0,
+    "OrganicCarbon": 528.0,
+    "Sand": 350.0,
+    "SoilPH": 5.0,
+    "State": "Manipur"
+  },
+  "TARN TARAN": {
+    "Clay": 257.0,
+    "OrganicCarbon": 196.0,
+    "Sand": 347.0,
+    "SoilPH": 8.1,
+    "State": "Punjab"
+  },
+  "TAWANG": {
+    "Clay": 180.0,
+    "OrganicCarbon": 513.0,
+    "Sand": 493.0,
+    "SoilPH": 6.1,
+    "State": "Arunachal Pradesh"
+  },
+  "TEHRI GARHWAL": {
+    "Clay": 248.0,
+    "OrganicCarbon": 451.0,
+    "Sand": 336.0,
+    "SoilPH": 5.7,
+    "State": "Uttarakhand"
+  },
+  "TENKASI": {
+    "Clay": 319.0,
+    "OrganicCarbon": 333.0,
+    "Sand": 417.0,
+    "SoilPH": 6.6,
+    "State": "Tamil Nadu"
+  },
+  "THANJAVUR": {
+    "Clay": 349.0,
+    "OrganicCarbon": 299.0,
+    "Sand": 355.0,
+    "SoilPH": 7.4,
+    "State": "Tamil Nadu"
+  },
+  "THE NILGIRIS": {
+    "Clay": 306.0,
+    "OrganicCarbon": 438.0,
+    "Sand": 364.0,
+    "SoilPH": 6.3,
+    "State": "Tamil Nadu"
+  },
+  "THENI": {
+    "Clay": 329.0,
+    "OrganicCarbon": 291.0,
+    "Sand": 418.0,
+    "SoilPH": 6.8,
+    "State": "Tamil Nadu"
+  },
+  "THIRUVALLUR": {
+    "Clay": 325.0,
+    "OrganicCarbon": 298.0,
+    "Sand": 374.0,
+    "SoilPH": 7.0,
+    "State": "Tamil Nadu"
+  },
+  "THIRUVARUR": {
+    "Clay": 302.0,
+    "OrganicCarbon": 317.0,
+    "Sand": 346.0,
+    "SoilPH": 6.7,
+    "State": "Tamil Nadu"
+  },
+  "THOOTHUKUDI": {
+    "Clay": 330.0,
+    "OrganicCarbon": 273.0,
+    "Sand": 425.0,
+    "SoilPH": 7.7,
+    "State": "Tamil Nadu"
+  },
+  "THOUBAL": {
+    "Clay": 292.0,
+    "OrganicCarbon": 348.0,
+    "Sand": 317.0,
+    "SoilPH": 5.6,
+    "State": "Manipur"
+  },
+  "TIKAMGARH": {
+    "Clay": 253.0,
+    "OrganicCarbon": 166.0,
+    "Sand": 332.0,
+    "SoilPH": 7.3,
+    "State": "Madhya Pradesh"
+  },
+  "TINSUKIA": {
+    "Clay": 264.0,
+    "OrganicCarbon": 385.0,
+    "Sand": 418.0,
+    "SoilPH": 5.2,
+    "State": "Assam"
+  },
+  "TIRAP": {
+    "Clay": 310.0,
+    "OrganicCarbon": 499.0,
+    "Sand": 430.0,
+    "SoilPH": 5.2,
+    "State": "Arunachal Pradesh"
+  },
+  "TIRUNELVELI": {
+    "Clay": 329.0,
+    "OrganicCarbon": 266.0,
+    "Sand": 388.0,
+    "SoilPH": 7.0,
+    "State": "Tamil Nadu"
+  },
+  "TIRUPATHUR": {
+    "Clay": 284.0,
+    "OrganicCarbon": 263.0,
+    "Sand": 387.0,
+    "SoilPH": 6.8,
+    "State": "Tamil Nadu"
+  },
+  "TIRUPPUR": {
+    "Clay": 291.0,
+    "OrganicCarbon": 231.0,
+    "Sand": 445.0,
+    "SoilPH": 7.1,
+    "State": "Tamil Nadu"
+  },
+  "TONK": {
+    "Clay": 249.0,
+    "OrganicCarbon": 185.0,
+    "Sand": 451.0,
+    "SoilPH": 7.4,
+    "State": "Rajasthan"
+  },
+  "TUENSANG": {
+    "Clay": 284.0,
+    "OrganicCarbon": 428.0,
+    "Sand": 336.0,
+    "SoilPH": 5.4,
+    "State": "Nagaland"
+  },
+  "TUMKUR": {
+    "Clay": 326.0,
+    "OrganicCarbon": 198.0,
+    "Sand": 479.0,
+    "SoilPH": 7.1,
+    "State": "Karnataka"
+  },
+  "TUTICORIN": {
+    "Clay": 324.0,
+    "OrganicCarbon": 290.0,
+    "Sand": 349.0,
+    "SoilPH": 7.1,
+    "State": "Tamil Nadu"
+  },
+  "UDALGURI": {
+    "Clay": 264.0,
+    "OrganicCarbon": 299.0,
+    "Sand": 410.0,
+    "SoilPH": 5.5,
+    "State": "Assam"
+  },
+  "UDAM SINGH NAGAR": {
+    "Clay": 248.0,
+    "OrganicCarbon": 545.0,
+    "Sand": 384.0,
+    "SoilPH": 5.8,
+    "State": "Uttarakhand"
+  },
+  "UDHAMPUR": {
+    "Clay": 283.0,
+    "OrganicCarbon": 445.0,
+    "Sand": 320.0,
+    "SoilPH": 6.0,
+    "State": "Jammu and Kashmir"
+  },
+  "UKHRUL": {
+    "Clay": 317.0,
+    "OrganicCarbon": 404.0,
+    "Sand": 293.0,
+    "SoilPH": 5.4,
+    "State": "Manipur"
+  },
+  "UMARIA": {
+    "Clay": 380.0,
+    "OrganicCarbon": 227.0,
+    "Sand": 226.0,
+    "SoilPH": 6.8,
+    "State": "Madhya Pradesh"
+  },
+  "UNA": {
+    "Clay": 203.0,
+    "OrganicCarbon": 319.0,
+    "Sand": 481.0,
+    "SoilPH": 6.7,
+    "State": "Himachal Pradesh"
+  },
+  "UNAKOTI": {
+    "Clay": 262.0,
+    "OrganicCarbon": 351.0,
+    "Sand": 368.0,
+    "SoilPH": 5.2,
+    "State": "Tripura"
+  },
+  "UNNAO": {
+    "Clay": 277.0,
+    "OrganicCarbon": 218.0,
+    "Sand": 352.0,
+    "SoilPH": 7.4,
+    "State": "Uttar Pradesh"
+  },
+  "UPPER SIANG": {
+    "Clay": 212.0,
+    "OrganicCarbon": 346.0,
+    "Sand": 425.0,
+    "SoilPH": 5.5,
+    "State": "Arunachal Pradesh"
+  },
+  "UPPER SUBANSIRI": {
+    "Clay": 299.0,
+    "OrganicCarbon": 374.0,
+    "Sand": 336.0,
+    "SoilPH": 5.2,
+    "State": "Arunachal Pradesh"
+  },
+  "UTTAR KANNAD": {
+    "Clay": 356.0,
+    "OrganicCarbon": 191.0,
+    "Sand": 308.0,
+    "SoilPH": 7.8,
+    "State": "Karnataka"
+  },
+  "UTTAR KASHI": {
+    "Clay": 248.0,
+    "OrganicCarbon": 545.0,
+    "Sand": 384.0,
+    "SoilPH": 5.8,
+    "State": "Uttarakhand"
+  },
+  "UTTARA KANNADA": {
+    "Clay": 275.0,
+    "OrganicCarbon": 358.0,
+    "Sand": 453.0,
+    "SoilPH": 5.6,
+    "State": "Karnataka"
+  },
+  "VAISHALI": {
+    "Clay": 285.0,
+    "OrganicCarbon": 235.0,
+    "Sand": 325.0,
+    "SoilPH": 7.0,
+    "State": "Bihar"
+  },
+  "VALSAD": {
+    "Clay": 393.0,
+    "OrganicCarbon": 285.0,
+    "Sand": 346.0,
+    "SoilPH": 7.0,
+    "State": "Gujarat"
+  },
+  "VELLORE": {
+    "Clay": 310.0,
+    "OrganicCarbon": 305.0,
+    "Sand": 386.0,
+    "SoilPH": 6.1,
+    "State": "Tamil Nadu"
+  },
+  "VIDISHA": {
+    "Clay": 320.0,
+    "OrganicCarbon": 183.0,
+    "Sand": 224.0,
+    "SoilPH": 7.5,
+    "State": "Madhya Pradesh"
+  },
+  "VIJAYAPURA": {
+    "Clay": 302.0,
+    "OrganicCarbon": 208.0,
+    "Sand": 421.0,
+    "SoilPH": 7.5,
+    "State": "Karnataka"
+  },
+  "VIKARABAD": {
+    "Clay": 337.0,
+    "OrganicCarbon": 193.0,
+    "Sand": 376.0,
+    "SoilPH": 7.0,
+    "State": "Telangana"
+  },
+  "VIRUDHUNAGAR": {
+    "Clay": 347.0,
+    "OrganicCarbon": 279.0,
+    "Sand": 389.0,
+    "SoilPH": 7.5,
+    "State": "Tamil Nadu"
+  },
+  "VISAKHAPATANAM": {
+    "Clay": 327.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 343.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "VIZIANAGARAM": {
+    "Clay": 291.0,
+    "OrganicCarbon": 269.0,
+    "Sand": 383.0,
+    "SoilPH": 6.2,
+    "State": "Andhra Pradesh"
+  },
+  "WANAPARTHY": {
+    "Clay": 303.0,
+    "OrganicCarbon": 190.0,
+    "Sand": 405.0,
+    "SoilPH": 6.9,
+    "State": "Telangana"
+  },
+  "WARANGAL": {
+    "Clay": 327.0,
+    "OrganicCarbon": 244.0,
+    "Sand": 343.0,
+    "SoilPH": 7.1,
+    "State": "Andhra Pradesh"
+  },
+  "WARANGAL URBAN": {
+    "Clay": 331.0,
+    "OrganicCarbon": 219.0,
+    "Sand": 370.0,
+    "SoilPH": 6.9,
+    "State": "Telangana"
+  },
+  "WARDHA": {
+    "Clay": 395.0,
+    "OrganicCarbon": 192.0,
+    "Sand": 207.0,
+    "SoilPH": 7.3,
+    "State": "Maharashtra"
+  },
+  "WASHIM": {
+    "Clay": 528.0,
+    "OrganicCarbon": 186.0,
+    "Sand": 234.0,
+    "SoilPH": 7.2,
+    "State": "Maharashtra"
+  },
+  "WAYANAD": {
+    "Clay": 330.0,
+    "OrganicCarbon": 356.0,
+    "Sand": 413.0,
+    "SoilPH": 5.6,
+    "State": "Kerala"
+  },
+  "WEST GARO HILLS": {
+    "Clay": 279.0,
+    "OrganicCarbon": 368.0,
+    "Sand": 399.0,
+    "SoilPH": 4.8,
+    "State": "Meghalaya"
+  },
+  "WEST GODAVARI": {
+    "Clay": 286.0,
+    "OrganicCarbon": 303.0,
+    "Sand": 372.0,
+    "SoilPH": 6.7,
+    "State": "Andhra Pradesh"
+  },
+  "WEST JAINTIA HILLS": {
+    "Clay": 286.0,
+    "OrganicCarbon": 434.0,
+    "Sand": 371.0,
+    "SoilPH": 5.3,
+    "State": "Meghalaya"
+  },
+  "WEST KAMENG": {
+    "Clay": 364.0,
+    "OrganicCarbon": 369.0,
+    "Sand": 260.0,
+    "SoilPH": 5.3,
+    "State": "Arunachal Pradesh"
+  },
+  "WEST KARBI ANGLONG": {
+    "Clay": 326.0,
+    "OrganicCarbon": 327.0,
+    "Sand": 332.0,
+    "SoilPH": 5.4,
+    "State": "Assam"
+  },
+  "WEST KHASI HILLS": {
+    "Clay": 279.0,
+    "OrganicCarbon": 450.0,
+    "Sand": 415.0,
+    "SoilPH": 4.9,
+    "State": "Meghalaya"
+  },
+  "WEST SIANG": {
+    "Clay": 287.0,
+    "OrganicCarbon": 382.0,
+    "Sand": 353.0,
+    "SoilPH": 5.4,
+    "State": "Arunachal Pradesh"
+  },
+  "WEST SINGHBHUM": {
+    "Clay": 389.0,
+    "OrganicCarbon": 296.0,
+    "Sand": 347.0,
+    "SoilPH": 6.1,
+    "State": "Jharkhand"
+  },
+  "WEST TRIPURA": {
+    "Clay": 329.0,
+    "OrganicCarbon": 284.0,
+    "Sand": 305.0,
+    "SoilPH": 5.4,
+    "State": "Tripura"
+  },
+  "WOKHA": {
+    "Clay": 318.0,
+    "OrganicCarbon": 383.0,
+    "Sand": 325.0,
+    "SoilPH": 5.2,
+    "State": "Nagaland"
+  },
+  "YADADRI": {
+    "Clay": 360.0,
+    "OrganicCarbon": 189.0,
+    "Sand": 393.0,
+    "SoilPH": 7.0,
+    "State": "Telangana"
+  },
+  "YADAGIRI": {
+    "Clay": 344.0,
+    "OrganicCarbon": 188.0,
+    "Sand": 371.0,
+    "SoilPH": 7.0,
+    "State": "Karnataka"
+  },
+  "YAMUNANAGAR": {
+    "Clay": 230.0,
+    "OrganicCarbon": 337.0,
+    "Sand": 397.0,
+    "SoilPH": 7.0,
+    "State": "Haryana"
+  },
+  "YAVATMAL": {
+    "Clay": 429.0,
+    "OrganicCarbon": 209.0,
+    "Sand": 272.0,
+    "SoilPH": 7.0,
+    "State": "Maharashtra"
+  },
+  "ZUNHEBOTO": {
+    "Clay": 317.0,
+    "OrganicCarbon": 463.0,
+    "Sand": 309.0,
+    "SoilPH": 5.1,
+    "State": "Nagaland"
+  }
+}
